@@ -806957,6 +806957,108 @@
         "size": 0,
         "version": null
     },
+    "70010000119718": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6c7ede6b1ab58d615fbd4d6bc74f906303cc31b1ab77d1def299a38ba4dd4c8c.jpg",
+        "category": [
+            "Simulation",
+            "Stratégie",
+            "Jeu de rôles"
+        ],
+        "description": "L'histoire se déroule dans le monde souterrain, un royaume gouverné par des démons.\nÉgarée avec ses camarades de classe dans ce monde infesté de démons, la protagoniste Lemuria part à la conquête du monde souterrain pour les sauver.\nManiant les mystérieuses « gemmes » dispersées dans le monde souterrain, elle s'engage dans un combat contre des ténèbres toujours plus profondes...\n\nVivid World, deuxième roguelike de formation d'équipe de la série, est un auto-battler dans lequel vous rassemblez des alliés transformés en gemmes pour combattre à leurs côtés.\nAvec des personnages hauts en couleur entièrement repensés depuis le précédent opus, formez votre propre équipe ultime et partez à la conquête des donjons !\n\n◆Une formation d'équipe encore plus approfondie\nRassemblez et renforcez des gemmes identiques pour augmenter votre puissance de façon explosive grâce aux buffs et aux synergies !\nDe plus, ce nouvel opus introduit les « orbes », équipables individuellement sur chaque unité, et les « Compétences d’Union », des techniques combinées,\nainsi que de nombreuses autres nouveautés : les possibilités de formation d'équipe sont infinies !\n\n◆Des combats stratégiques\nLes combats se déroulent automatiquement. Contrôlez la protagoniste Lemuria et soutenez le combat avec des « gemmes ».\nLes gemmes peuvent aussi être renforcées grâce à la « Combinaison de gemmes » : selon la façon dont vous les développez, vos options de combat s'élargissent encore !\nProfitez de combats stratégiques offrant une grande liberté !\n\n◆Une gestion des ressources qui met votre intelligence à l'épreuve\nLes alliés qui combattent pour vous ne sont, la plupart du temps, que de simples gemmes. Et des gemmes, cela s'achète et se vend, naturellement.\nAchetez toutes sortes de gemmes, ou fusionnez des gemmes identiques pour les renforcer. La façon d'utiliser vos ressources ne dépend que de vous.\nMais soyez prudent. Si vous êtes trop avide, les donjons du monde souterrain pourraient vous engloutir en un instant...\n\n◆Un monde enveloppé de mystère\nDes mystères se cachent dans le monde souterrain, où se déroule l'histoire.\nIls seront révélés peu à peu à mesure que vous conquerrez les donjons et échangerez avec les habitants du monde souterrain.\n\nQui sont ces alliés transformés en gemmes ?\nEt qui les a emprisonnés dans ces gemmes ?\nAventurez-vous plus profondément dans le monde souterrain : vous pourriez bien percer leur secret... ?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ee39beb20e2ffa964a2540d6e81a39f3e690e04309f043101be8f427e85f6ead.jpg",
+        "id": "01001700241E4000",
+        "intro": "Suite de Vivid Knight, Vivid World est un roguelike de formation d'équipe ! Maîtrisez la Gemma Magica de Lemuria pour conquérir des donjons inconnus.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Vivid World",
+        "nsuId": 70010000119718,
+        "numberOfPlayers": 1,
+        "publisher": "Asobism",
+        "rating": 12,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8bc3557193a6cdc5362b58ccd2b537aed513acbc19219071d638c5842b93f8f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e914c8d41e565783a031bd417f2a782ef82f4cb6bad1903f12ffbcc476e267dc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cc87d8ebdd146de6af3f5943f362c824a2da001f7e89e93923f9ab3e5b3a86ff.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb8a38e9c5dba16eb63c2f381d1eaba05f62cb0091b334575de96262f55fd5d4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb25f9e8fbee87d62a26c8f949df56b21cde3ddd9883381ad30407c62cb37d81.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e41cc8ed7949f832be3a4d6215bdbd57e92279f240750c3c6b2650c9ce38f352.jpg"
+        ],
+        "size": 975175680,
+        "version": null
+    },
+    "70010000119724": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6c7ede6b1ab58d615fbd4d6bc74f906303cc31b1ab77d1def299a38ba4dd4c8c.jpg",
+        "category": [
+            "Simulation",
+            "Stratégie",
+            "Jeu de rôles"
+        ],
+        "description": "L'histoire se déroule dans le monde souterrain, un royaume gouverné par des démons.\nÉgarée avec ses camarades de classe dans ce monde infesté de démons, la protagoniste Lemuria part à la conquête du monde souterrain pour les sauver.\nManiant les mystérieuses « gemmes » dispersées dans le monde souterrain, elle s'engage dans un combat contre des ténèbres toujours plus profondes...\n\nVivid World, deuxième roguelike de formation d'équipe de la série, est un auto-battler dans lequel vous rassemblez des alliés transformés en gemmes pour combattre à leurs côtés.\nAvec des personnages hauts en couleur entièrement repensés depuis le précédent opus, formez votre propre équipe ultime et partez à la conquête des donjons !\n\n◆Une formation d'équipe encore plus approfondie\nRassemblez et renforcez des gemmes identiques pour augmenter votre puissance de façon explosive grâce aux buffs et aux synergies !\nDe plus, ce nouvel opus introduit les « orbes », équipables individuellement sur chaque unité, et les « Compétences d’Union », des techniques combinées,\nainsi que de nombreuses autres nouveautés : les possibilités de formation d'équipe sont infinies !\n\n◆Des combats stratégiques\nLes combats se déroulent automatiquement. Contrôlez la protagoniste Lemuria et soutenez le combat avec des « gemmes ».\nLes gemmes peuvent aussi être renforcées grâce à la « Combinaison de gemmes » : selon la façon dont vous les développez, vos options de combat s'élargissent encore !\nProfitez de combats stratégiques offrant une grande liberté !\n\n◆Une gestion des ressources qui met votre intelligence à l'épreuve\nLes alliés qui combattent pour vous ne sont, la plupart du temps, que de simples gemmes. Et des gemmes, cela s'achète et se vend, naturellement.\nAchetez toutes sortes de gemmes, ou fusionnez des gemmes identiques pour les renforcer. La façon d'utiliser vos ressources ne dépend que de vous.\nMais soyez prudent. Si vous êtes trop avide, les donjons du monde souterrain pourraient vous engloutir en un instant...\n\n◆Un monde enveloppé de mystère\nDes mystères se cachent dans le monde souterrain, où se déroule l'histoire.\nIls seront révélés peu à peu à mesure que vous conquerrez les donjons et échangerez avec les habitants du monde souterrain.\n\nQui sont ces alliés transformés en gemmes ?\nEt qui les a emprisonnés dans ces gemmes ?\nAventurez-vous plus profondément dans le monde souterrain : vous pourriez bien percer leur secret... ?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ee39beb20e2ffa964a2540d6e81a39f3e690e04309f043101be8f427e85f6ead.jpg",
+        "id": "04002FE02758C000",
+        "intro": "Suite de Vivid Knight, Vivid World est un roguelike de formation d'équipe ! Maîtrisez la Gemma Magica de Lemuria pour conquérir des donjons inconnus.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Vivid World",
+        "nsuId": 70010000119724,
+        "numberOfPlayers": 1,
+        "publisher": "Asobism",
+        "rating": 12,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/094bc0c57bad281dffe1f830da945318c83514fad99599f665bd62cdba5e972e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e70d7379621bdf4fa5b09c4e4628a22cc961ee7df13cc298a5b159d48f529141.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c3132271cea453f80962f4358c25960cda920843b57fcaf052587315f049ae02.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69e8d75ef2f71dd0785e55458b5f0d4e99cdfbdff509f88cfd7b0ed92b46650c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aa7a9635522a32c12274f6797c0fe87e1671e316a0fc220292398a735b03cb5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/00511f07d8cc592fdcec8444960e2d49fc508ec5351647f3e60f2afbad577b7b.jpg"
+        ],
+        "size": 1048576000,
+        "version": null
+    },
     "70010000119730": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f00f856e45d7d1b5afb94c7e66a63e56ebdfbf8cf21a84bd3cba1e12a044b9e6.jpg",
         "category": [
@@ -843988,6 +844090,54 @@
         "size": 565182464,
         "version": null
     },
+    "70010000127637": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b0fa365e1edf0841f2867686af594162dee68f4c9041c847a44b47894855dc06.jpg",
+        "category": [
+            "Musique",
+            "Arcade",
+            "Action",
+            "Jeu de société"
+        ],
+        "description": "Dans Samba Rhythm, la musique envahit la piste de danse ! Suivez le rythme des chansons, appuyez sur les boutons dans le bon ordre et montrez vos talents tandis que les danseurs et les danseuses se déhanchent au son entraînant de la samba.\n\nGardez un œil sur les flèches qui apparaissent à l'écran et appuyez sur les bons boutons au bon moment pour rester dans le rythme et obtenir des scores toujours plus élevés. Chaque séquence est une nouvelle occasion de mettre à l'épreuve votre coordination, vos réflexes et vos talents de danseur.\n\nAvec ses graphismes hauts en couleur, ses personnages attachants et son ambiance festive, Samba Rhythm transforme chaque partie en une véritable fête musicale.\n\nSentez le rythme, suivez la cadence et montrez que vous avez la samba dans la peau !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a3dbdd10da512fe415083dce7e9ec017bdf07dec78e731949f8e6112d60b3874.jpg",
+        "id": "010014D02897E000",
+        "intro": "Laissez-vous emporter par le rythme de la samba et préparez-vous à vivre une expérience musicale pleine d'énergie, de couleurs et de fun !",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans"
+        ],
+        "name": "Samba Rhythm",
+        "nsuId": 70010000127637,
+        "numberOfPlayers": 1,
+        "publisher": "Nerd Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270104,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a72860465369544ebef2281fa7a99f17593c19919765302584e3a58fd2da26a7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9065c4f00d28104d76891df22aa5b752b4b817efdabdc7895445e18b4fdda9d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d607ddb8e6a1534c32d6cc9fbda38d98fd4d2a179b5fbcadccf38a386451af78.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4d6ebbb06abbe1db8af7d29f7465a3f6bfa301f21da5a7def4098746e28d61f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/940e617e55ed8c7b30553bba8383a1f720c0cd317179363db60bd66bac0ac39f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5f8d19f750305dfd02147014132d871d07c2def2cb56dcdac0e794b50344228.jpg"
+        ],
+        "size": 163577856,
+        "version": null
+    },
     "70010000127662": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e8dd809e15f5e5dbe48b95af1fdf239f36efe4f0f5ec9e876322cb9e72646c91.jpg",
         "category": [
@@ -869397,6 +869547,46 @@
         "size": 243269632,
         "version": null
     },
+    "70010000134699": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5134b1b9ad15ad488de63156ba39350c9c295c2bbf1e1e139a6b362964ac6c74.jpg",
+        "category": [
+            "Simulation",
+            "Stratégie"
+        ],
+        "description": "Unleash \"Anything Goes\" Combos with Card Power\nCharge up for devastating one-shot kills!\nGenerate cards for relentless combo attacks!\n\n•Positional Elements Bring New Strategy\nMany cards affect specific ranges, making character positioning crucial!\nMove to dodge enemy attacks.\n\n•Unique Cards That Define Your Deck\nIn addition to cards that provide an immediate effect, there are also cards with lasting effects, as well as cards that can negate enemy actions!\n\n•Two Characters, Two Playstyles\nChoose your hero from two distinct characters, each with their own unique gameplay style.\nDive into the dungeon!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0b1513c4b242653df38ce86d3af83ba59b2042f638baddc99239b552d85e1f87.jpg",
+        "id": "0100F6D029BFA000",
+        "intro": "Blending the depth of a full-fledged card game with roguelike deck-building!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "DUNGEON ARTIFACT",
+        "nsuId": 70010000134699,
+        "numberOfPlayers": 1,
+        "publisher": "ENTERGRAM",
+        "rating": 7,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2dd3eeae439c07e0478942db55eacc0bfb60f01d06e29fdc672f440bc2f27228.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/925956ebd6de78958d1038cf2991453ac5114f1c5e46e581a35192c489fb39fd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/022ca4a64583997ecbe19a83c8a76e9b1dac5f75f401e50a324b9b5caebdea95.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/958de2bc39b3daee63d56cd1c5ea1dbd4adb74b2682899b236bab46e7b8d1e7b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bd96954c04572381a3330ddc07ffa71d4fd977f487728049287264036b1d7b85.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bf3e8da4c461a01c338fee79b912a1654416e327e3b93558a9f55248e0eda192.jpg"
+        ],
+        "size": 330301440,
+        "version": null
+    },
     "70010000134705": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6fb2f0c3cc1867c21ac6315c120ce54c8feaa7edcc6142522a7b122fa1712520.jpg",
         "category": [
@@ -873899,6 +874089,50 @@
         "size": 4070572032,
         "version": null
     },
+    "70010000136580": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/25f4cb44f0666edeb1b6fb10d61d4af1a13d659d9272033843783bafab9d2e2d.jpg",
+        "category": [
+            "Action",
+            "Aventure",
+            "Jeu de rôles"
+        ],
+        "description": "Voici le deuxième volet de la série « Retro Game Selection » de Sunsoft !\nCette collection rassemble certains des titres rétro les plus mémorables de Sunsoft, sortis dans les années 1980 ; des grands succès aux pépites méconnues, connues uniquement des fans les plus passionnés.\n\nUtilisez les nouvelles fonctionnalités de sauvegarde et de retour en arrière pour enfin venir à bout de ce jeu qui vous a toujours résisté par le passé.\nLa collection inclut également un mode « Galerie » proposant des documents rares issus des jeux originaux, tels que des illustrations conceptuelles, des prospectus promotionnels, et bien plus encore. Des contenus inédits, introuvables ailleurs !\n\n【Titres inclus】\nSuper Arabian\nLe premier jeu de Sunsoft sur console de salon, sorti en 1985. Dans ce jeu d'action, le héros se lance dans une quête pour secourir une princesse enlevée.\nÉliminez vos ennemis tout au long de votre progression et récupérez toutes les jarres magiques. Terrassez plusieurs adversaires simultanément pour vous transformer en l'invincible « Super Arabian » !\n\nIkki\nUn jeu d'action atypique, devenu un classique culte — apprécié précisément pour ses défauts — et jouable jusqu'à deux personnes simultanément. Gonbe, un jeune fermier, ne supporte plus les lourds impôts imposés à son village et finit par mener la révolte. Collectez toutes les pièces d'or et les boulettes de riz, puis capturez le magistrat local ! Vive Ikki !\n\nThe Mystery of Atlantis\nUn jour, la mystérieuse île de l'Atlantide surgit soudainement des flots. Le protagoniste part pour l'Atlantide, à la recherche de son maître disparu.\nUn jeu d'action à la difficulté élevée, composé de pas moins de 100 niveaux. Si vous n'aviez pas réussi à le terminer à l'époque, profitez des fonctions de sauvegarde et de retour en arrière pour, cette fois, percer enfin le mystère de l'Atlantide !\n\nMaharaja\nUn jeu de rôle (RPG) d'aventure, véritable pépite méconnue de Sunsoft, sorti en 1989. Lors d'un voyage en Inde, vous découvrez un mystérieux coffret en bois, ardemment recherché par le roi Maharaja. Cette découverte vous entraîne dans un conflit qui finira par déterminer le destin du monde entier...",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb88756c62bad7496e844cc3a646f3d4a9025cf5265bcd2458adf0b037a6bbab.jpg",
+        "id": "010027502A090000",
+        "intro": "Le « kusoge » (mauvais jeu) original est de retour ! Élucidez les mystères !",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "SUNSOFT is Back! Retro Game Selection 2",
+        "nsuId": 70010000136580,
+        "numberOfPlayers": 2,
+        "publisher": "SUNSOFT",
+        "rating": 7,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7a6dfd0a60ad111a16e422a1d61461f57821b48835611fd9323e058bfdc13601.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0223c6f43283548962040a61dfc80c6d231552cd8adba149ca783fb4e02873ae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/062a0dfe8defb3f1997cbda7b0be0676da677fe3a44985f3a42d86f5610c703d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b00e1afc790473e473dac273f24098a30de682ac6c5f0acc9fde5f1e1af1ffb2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/508d08360d586db6c835c34218f92d74da6a8bdc98ef9a9d2627f14270728d8c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e941db6a672eae1d8c1705bff52e92fdd2ca57e0b3ee2d07d3658c793da27b4e.jpg"
+        ],
+        "size": 332398592,
+        "version": null
+    },
     "70010000136604": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/527ec08769f74875de26e3720d24e364feacd4b8ff6fd69a2239cdba4f71d75c.jpg",
         "category": [
@@ -875782,6 +876016,53 @@
             "https://img-eshop.cdn.nintendo.net/i/571ba5e59a06ec6ae43c9175cf39f13b2bfde449b06067e861c3a5479b9337da.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70010000137390": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/26280197384dfb9b54cbf1285e81820c7bc158d2e353d9937d6eb8a45807dde3.jpg",
+        "category": [
+            "Arcade",
+            "Réflexion",
+            "Stratégie"
+        ],
+        "description": "Entrez dans le monde darwinien d’une cellule galactique.\nAbsorbez des organismes plus petits pour grandir — mais attention aux prédateurs plus grands ! Pour vous déplacer, vous devez expulser de la matière, ce qui vous fait rétrécir. De cet équilibre délicat naît un voyage à travers des terrains flottants, des boîtes de Petri compétitives, de vastes systèmes solaires et bien plus encore.\n\nLauréat de multiples prix Jeu de l’année, Osmos allie gameplay physique unique, visuels somptueux et bande-son ambient envoûtante.\n\nPrêt à évoluer ?\n\nRécompenses :\n\nÉlu Editor’s Choice par Google, Wired, Macworld, IGN, GameTunnel, et plus\n\n#1 Meilleur jeu mobile — IGN\n\nJeu de l’année — Create Digital Music\n\nMeilleur jeu — IndieCade\n\nVision Award + 4 nominations IGF — Independent Games Festival\n\nCaractéristiques :\n\n72 niveaux répartis dans 8 mondes distincts\n\nBande-son électronique récompensée (Loscil, Gas, High Skies, Biosphere, Julien Neto, etc.)\n\nContrôles multitouch fluides : glissez pour distordre le temps, touchez pour expulser de la matière, pincez pour zoomer\n\nMode Arcade à rejouabilité infinie avec niveaux aléatoires\n\nDistorsion temporelle : ralentissez pour déjouer des adversaires agiles ou accélérez pour relever le défi\n\nAvis sur Osmos :\n\n« L’expérience ambient ultime. » — Gizmodo\n« Sans aucun doute, un chef-d’œuvre. » — GameAndPlayer.net\n« Design astucieux et intuitif… visuels sublimes. » — Slide To Play (4/4 ★, Incontournable)\n« Une expérience belle et captivante. » — IGN\n« Paisible mais diaboliquement complexe. » — Macworld (5/5 ★, Editor’s Choice)\n\nBon osmoting !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ea83831da2ddf86e487f95127134b55a0f32120a95d48dfe6eedaf4d1cf5dfa5.jpg",
+        "id": "0100D6B029C90000",
+        "intro": "Absorber ou être absorbé, tel est l'enjeu !",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hans"
+        ],
+        "name": "Osmos",
+        "nsuId": 70010000137390,
+        "numberOfPlayers": 1,
+        "publisher": "Off-Peak Engineer",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/6ef71358c217e9847f254d188ac087204c72b5a442a20ce7892329dda70d5759.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f68ec976394377fc58a1d74856577347d68d87e31f299d80c648f86ebe7df7ea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd765f0b6dd3314fada6b7622d087e165e692ce7a4fc2d417d21f654b7198b67.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3be61c51e561be5868a375e9fbe65d6c4d919ee5a74ebe68684f6fc92f10445e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/61ba43df3337b0e8b5cfce09f62e14326ad7b9bbd60a997b143178fa3a90157c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6e1860278879a946a2e71cdbc919f77dd895d9516894bb171513d5e7fe2a268f.jpg"
+        ],
+        "size": 175112192,
         "version": null
     },
     "70010000137396": {
@@ -879757,6 +880038,46 @@
             "https://img-eshop.cdn.nintendo.net/i/627746d3db880f3c7089cfb4181bf819b7853c2cd035fead3c3886d02dcdd8b7.jpg"
         ],
         "size": 178257920,
+        "version": null
+    },
+    "70010000138814": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8bd01f223b1e75fb501453f39e0ddf934032bd9320f5d0b8471376c03fc5136e.jpg",
+        "category": [
+            "Simulation",
+            "Réflexion",
+            "Stratégie",
+            "Style de vie"
+        ],
+        "description": "Bienvenue dans une adorable petite boutique de jouets où des centaines de jouets attendent une seconde jeunesse !\n\nPréparez-vous à retrousser vos manches et à leur offrir une nouvelle vie ! Lavez, frottez, dépoussiérez, aspirez, polissez et séchez toutes sortes de jouets. Des ours en peluche tout doux aux robots colorés, en passant par les canards en caoutchouc de toutes formes et de tous styles, il y en a pour tous les goûts. Certains ont besoin d'un petit nettoyage, d'autres d'un bon lavage, mais chaque jouet a son propre charme qui ne demande qu'à briller à nouveau !\n\nQuel plaisir de voir un jouet poussiéreux et usé se transformer en un objet ravissant ! Ravivez ses couleurs, enlevez la saleté et faites ressortir tous les petits détails.\n\nUne fois chaque jouet propre et frais, trouvez-lui la place idéale sur vos étagères ! Organisez votre collection, créez de jolies présentations et regardez votre boutique se remplir peu à peu de jouets magnifiquement rafraîchis.\n\nUn jouet à la fois, une transformation gratifiante à la fois. Parviendrez-vous à leur donner à tous une nouvelle allure ?\n\nRedonnez-leur leur charme, complétez votre collection et faites briller chaque étagère !\n\nCARACTÉRISTIQUES PRINCIPALES :\n- Découvrez et restaurez 335 jouets uniques !\n- Lavez, frottez, séchez et réparez des jouets de toutes formes et de toutes tailles.\n- Redonnez vie à chaque jouet grâce à un processus de restauration gratifiant.\n- Exposez vos jouets restaurés sur des étagères et créez vos propres mises en scène.\n- Débloquez de nouvelles décorations et ornements au fur et à mesure que vous complétez votre collection.\n- Personnalisez votre boutique et transformez-la en un espace chaleureux et coloré rempli de jouets restaurés !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/45879d57653eb3c785596c01f7359b1073561bb0eea9eb19eef1dc72dcf53815.jpg",
+        "id": "010010C02A770000",
+        "intro": "Lave-le. Nettoie-le. Séche-le. Fais-le briller !\nUne aventure de relooking de jouet douce et satisfaisante !",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Toy Wash",
+        "nsuId": 70010000138814,
+        "numberOfPlayers": 1,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d660ee03c7516483fca0f8e9f946efe047069d76b429e89b1a3c442d0c62f215.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/108f14aa7c573561b89207bb601a67338a48a769624ae3cfc891ae6ebee5d7f0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b410beb52f199965626ad2ce0fa2ba609f4884fadd92c5e530cd1ac1f1e03ba1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/73c7cb92c8e284a27c6c92073018ca6e658c9ae1a01f46fc4ea257ec80e7fce2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/41d04ca143991041f60a19aa0f31b5a8ac316f5bcf4a5b7a4bcd49663d4672d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bf60db11febb049021dc264b21ef1f320c8585f61e46b361fd4d7e5fc225b174.jpg"
+        ],
+        "size": 567279616,
         "version": null
     },
     "70010000138840": {
@@ -886817,6 +887138,53 @@
         "size": 351272960,
         "version": null
     },
+    "70010000141372": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/418c3802bf4d355526f3080a647b209ad1cc5263ba7724f9778114672bdce31c.jpg",
+        "category": [
+            "Action",
+            "Arcade",
+            "Jeu de tir",
+            "Autre"
+        ],
+        "description": "Rogue Flight est un jeu de combat spatial d'arcade à couper le souffle inspiré du style emblématique des séries animées prestigieuses des années 80 et 90. Plongez dans un jeu d'action d'arcade hautement stylisé qui offre de nombreuses améliorations de vaisseau spatial, plusieurs modes de jeu et de multiples trames narratives.\n\nCela fait 3 ans que le monde a brûlé. La cause en était ARGUS, le système de surveillance interstellaire contrôlant les Forces Armées Solaires.\n\nDans un centre secret, profondément enfoui sous la surface de la Terre, les derniers vestiges de l'humanité se préparent à lancer une contre-attaque audacieuse.\n\nPrenez le contrôle d'un chasseur spatial de pointe et affrontez les hordes ennemies dans une ultime tentative pour détruire ARGUS et restaurer la paix au sein du système Sol.\n\n>> Un style graphique des vidéos analogiques des années 80-90 inspiré de l'âge d'or des séries animées prestigieuses.\n>> Un jeu d'action d'arcade hautement stylisé qui va à 100 à l'heure et se divise en 9 niveaux uniques qui s'étendent sur tout le système Sol.\n>> Usez d'incroyables figures acrobatiques aériennes couplées à un éventail vertigineux d'armes différentes.\n>> Vivez une trame narrative complexe aux fins multiples.\n>> Faites votre choix parmi l'arcade classique et des modes de jeu roguelite à débloquer, qui engendrent de plus gros risques pour des récompenses encore plus importantes.\n>> Personnalisez votre vaisseau avec plus de 100 couleurs à débloquer, ainsi que 24 badges aux multiples combinaisons de couleurs et de styles.\n>> Personnalisez votre attirail parmi plus de 40 designs de vaisseaux et 40 armes à débloquer et améliorer qui sont répartis en plusieurs catégories.\n>> La bande originale rassemble le duo renommé de la musique de jeux vidéo et de la conception sonore Fat Bard, la musique additionnelle de Rinn et le générique original chanté par la magnifique voix de l'artiste de J-Pop Itoki Hana.\n>> Des bonus, des récompenses et bien d'autres choses à débloquer !\n>> De nombreux niveaux de difficulté pour tous types de joueurs.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/56acc0cd2df0f49156661b0d8947c9a36565244e9f635b9bd3467ad07e363f29.jpg",
+        "id": "040059502AD62000",
+        "intro": "Un jeu de combat spatial d'arcade incroyable inspiré de séries animées.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Rogue Flight",
+        "nsuId": 70010000141372,
+        "numberOfPlayers": 1,
+        "publisher": "Perpetual Europe",
+        "rating": 7,
+        "ratingContent": [
+            "Violence implicite",
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e89897629ab8b54db849f591b8eea1bbafbaf785ed6ef1167038f867e57f1e5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/372183dc9b73576701ec636c3bd577d4f0bd9c298680c16c2044304a8da3566d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af8646374b977dfe4b2b0216c05fca94a7e42044546ccb66de57bc2800f467a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1ffc9e3d1cd1039f843e0548ac2a3501ce4d187184b1d93add9b7b0254bc112.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b9057ccea926e0e66329df9fabba952e8cacaa46fc37cd013a61ed21b10e06eb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6f0556c7ee949fb9ffe1d5fa8a3c7706e059a0d18def0a20019ec672039021e9.jpg"
+        ],
+        "size": 2097152000,
+        "version": null
+    },
     "70010000141413": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b0ba9b904d00d804ececf20a094607d24fba6fdaedd8d9854b2a7c664818df77.jpg",
         "category": [
@@ -887555,6 +887923,53 @@
             "https://img-eshop.cdn.nintendo.net/i/33b78537327bdb040cb7efc84379ae26662501712f350d1f8198206a23546d1d.jpg"
         ],
         "size": 200278016,
+        "version": null
+    },
+    "70010000141787": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/36c171fc17f1fe0bc3ac30d23da0b922c6eb1a280c91d705efd13940aac0ce9a.jpg",
+        "category": [
+            "Arcade",
+            "Simulation"
+        ],
+        "description": "Un appareil photo, des chats curieux et des abonnés à conquérir. Snap the Cat est un jeu incrémental relaxant dans lequel chaque photo fait grandir ton compte dans le jeu.\n\nPrends des photos pour gagner des likes, améliore ton matériel et débloque de nouvelles aptitudes dans l’arbre de compétences. En gagnant des abonnés, tu pourras aussi gagner de l’argent dans le jeu grâce à ton compte.\n\nExplore au moins huit biomes et collectionne plus de 40 chats et plus de 25 tenues. Chaque pack contient une récompense. Habille ton chat préféré et découvre quelle photo récoltera le plus de likes !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9101cededa41868543ba33f8ade8b92c10780b4bfc70ab780141e779a4375ec0.jpg",
+        "id": "01005FD02AEA8000",
+        "intro": "Photographie des chats.\nGagne des likes et des abonnés.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Snap the Cat",
+        "nsuId": 70010000141787,
+        "numberOfPlayers": 1,
+        "publisher": "PRIME",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c0528c42e489327b89e7b55c71cc19e966fcbae4f4625cedeb28642aba3c6fb6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb74fa6335ea9d2e5bbd7b2f6ced07efc821ff214eda277684bc31dce37c045a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/34ed641a2d660c14577d394e84a1099820c6796a5c80cbab202fa8bf12fa3d4d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1fcd7d21d0fb383205753e62e54e34d414ec6993a8c5b4dda509d1f6597f3dba.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1956d7c01d7bd05e609fec503d6802d346c7fc41d3d5eb501703391c672c36d9.jpg"
+        ],
+        "size": 206569472,
         "version": null
     },
     "70010000141820": {
@@ -889253,6 +889668,58 @@
         "size": 103809024,
         "version": null
     },
+    "70010000142885": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bfe88e2f036842b31784f14894166a8d46fa2ca9291f09c1ddee90e3d1b3d337.jpg",
+        "category": [
+            "Simulation",
+            "Aventure"
+        ],
+        "description": "Votre tampon décide qui s'en sort.\n\nNovembre 2041. La météorite Wormwood (Absinthe) frappera la Terre dans 12 jours, et les derniers vaisseaux d'évacuation embarquent. Dans BOARDING DENIED, vous êtes le fonctionnaire du Guichet d'embarquement 7 : vérifiez billet, identité, certificat médical et dossier professionnel, puis tamponnez BOARD (EMBARQUE) ou DENIED (REFUSÉ). Chaque tampon est une vie.\n\nLes places sont comptées, les règles changent chaque jour, et les gens de la file supplieront, soudoieront et menaceront pour passer.\n\nVÉRIFIEZ CHAQUE DOCUMENT\nComparez billets, pièces d'identité, certificats médicaux et dossiers professionnels. Le compteur Geiger, le thermomètre, la seringue d'analyse et le scanner révèlent ce que la paperasse cache.\n\n12 JOURS, 12 VAISSEAUX\nChaque jour amène un vaisseau différent, avec sa destination et ses règles : une colonie agricole sur Mars, une chambre forte scientifique, le vaisseau d'une secte, une croisière de luxe d'entreprise, un vaisseau-hôpital, celui de la loterie, une arche d'enfants vers Titan et « La Última ».\n\nLA FILE SUPPLIE, SOUDOIE, MENACE\nAu guichet, on vous implore, on glisse des billets et on vous menace. Le chantage et la corruption s'infiltrent depuis le Guichet 6. Qui croyez-vous, et que serez-vous prêt à accepter ?\n\nUNE FAMILLE À NOURRIR\nChaque nuit, payez nourriture, médicaments et chauffage pour votre famille, ou économisez pour leur acheter une place. Les bonnes décisions rapportent de l'argent, les erreurs coûtent des amendes.\n\nDES HISTOIRES QUI SE CROISENT\nUn médecin qui vend de faux certificats, une journaliste qui traque les listes, des jumeaux au secret bien gardé : des personnages récurrents dont les histoires se croisent d'un jour à l'autre. Plusieurs fins selon ceux que vous avez laissés embarquer.\n\nROUILLE ET OS\nPixel art sale et détaillé au ton apocalyptique, personnages vivants avec une touche d'inquiétante étrangeté, cendres qui tombent les derniers jours, menus faits de formulaires et de tampons, et bande originale synthétisée originale.\n\nTendu, moral et d'un humour noir bureaucratique, BOARDING DENIED, c'est la paperasse à la fin du monde.\n\nQui obtient une place, et qui reste à regarder le ciel ?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d475d42c2c967ce88990060821a0c657f150b7e5a1fd7d8c3d51790fedc278b.jpg",
+        "id": "0100B0102B11A000",
+        "intro": "Le monde finit dans 12 jours. Tamponnez BOARD ou DENIED : qui embarque ?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "BOARDING DENIED",
+        "nsuId": 70010000142885,
+        "numberOfPlayers": 1,
+        "publisher": "Pigeon-G",
+        "rating": 7,
+        "ratingContent": [
+            "Peur",
+            "Violence implicite",
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/38dadd0618a1f6d0eae8c7f3d8570f9b65b5541286435486f6b06799e2dd1243.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bb52cd76e5118e685d63c46923909a66ed1090c210a31be78b1bef9ba3e1291e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d2ad797b8dc965cd6a513785dfea0bf6769e2e1be7477fec54a3ba5555a6fa8c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/96d333e1d6edca0320368fda731cca23bd7f80a4d1daa91409c0bdd84f80fbc8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a898b138e655102d790c30387d857c792ccd5be4156b8948b38dbb0fd5f8a74.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/74fb35fd8899bf0a7f46b77654fdb7fb763cec2f9a6d16417cd434431b8c698a.jpg"
+        ],
+        "size": 244318208,
+        "version": null
+    },
     "70010000142897": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/20d4489c70a45927a7d1351e29166e5e47145933f8cd4df77d49719d02930c1b.jpg",
         "category": [
@@ -889738,6 +890205,57 @@
             "https://img-eshop.cdn.nintendo.net/i/d0dda3ed67910fc8c6a37fcff87c50c74eb650954bf127c52e8c9abea4d59d0e.jpg"
         ],
         "size": 291504128,
+        "version": null
+    },
+    "70010000143607": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0272acb4e59dba97de4a1b095ec3d36f0f8194aabd2d9beded34247d7f8d2946.jpg",
+        "category": [
+            "Réflexion",
+            "Jeu de société",
+            "Action",
+            "Jeu de plateau"
+        ],
+        "description": "■ COMMENT JOUER\n・Votre train avance tout seul et peint chaque case qu'il traverse\n・Les cases peuvent être repeintes. Peignez, faites-vous repeindre, et reprenez-les !\n・Échangez deux cases voisines d'une même face pour poser des rails devant votre train\n・Chaque échange consomme la jauge. Elle se recharge avec le temps, et plus vite quand votre train roule sur votre couleur\n・Si les rails ne sont pas raccordés, votre train déraille et s'arrête un moment\n・Quand le temps est écoulé, chaque train explose et peint les cases autour de lui. Votre dernière chance de renverser la partie !\n\n■ TROIS MODES\n・Fête : des objets comme Fruit, Turbo, Rouleau et Ressort, et des événements comme la Grande rotation, les chutes de pierres, tourbillons et averses. Tout peut arriver jusqu'au bout\n・Compétitif : ni objets ni événements. Seule compte votre façon de raccorder les rails\n・Tout peindre : un contre-la-montre en solo pour peindre toutes les cases du cube. Choisissez la taille du cube\n\n■ SEUL, À DEUX OU EN LIGNE\n・Un joueur : affrontez 1 à 3 IA. Choisissez leur nombre, leur niveau et la carte (Facile, Normal, Difficile)\n・Deux joueurs : écran partagé sur une seule console Nintendo Switch, avec un Joy-Con chacun. Vous pouvez aussi ajouter des IA\n・Jeu en ligne : jusqu'à 4 joueurs. Lancez une partie rapide, ou partagez un code pour jouer entre amis dans la même salle. En partie rapide Fête, l'IA occupe les places libres s'il manque des joueurs\n\n■ CINQ THÈMES\n・Des décors et des cubes façon diorama, réalistes mais chaleureux. Changez selon votre humeur, ou laissez le hasard choisir\n・Jouet, comme un bricolage en carton, Ville de nuit illuminée sous la lune, Bonbons, sucrés et gourmands, Ville enneigée sous un manteau blanc, et Plage au couchant, où la mer rougeoie\n\nPremière partie ? Le tutoriel vous apprend à jouer en pratique.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/35ed1ba9cf08d49ec5063a9a0583dcac66f37ccbcffce1612782ed7f2ddd6153.jpg",
+        "id": "0100BC102B09E000",
+        "intro": "Reliez les rails, roulez !\nPeignez le plus pour gagner !\nIA, 2 en local, 4 en ligne !",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Colorail",
+        "nsuId": 70010000143607,
+        "numberOfPlayers": 2,
+        "publisher": "STUDIO FRONTIER",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ad8a650ca4b4c56d3c55a67264645b572c4975748561045f64a1f039bd5bbf61.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/33a1f4d942b1b34672713137be2d8fafa61e0ce420c9083113697c6a7891c988.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cba00f381abed5274e3ac46f7714fb3132adc0d7425cacd41ca9191082da3e28.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/01bd0049b5d782247b26f0cef5ba807d7e1a7d7c4326b218037060bd169d1030.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/500c00f89b5a95c27c8e8ac69f33b4cfc62bc3c7177e4f4754d3e70b3b84292b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7e08a5ca56cbc485ed89f44382c9f57c24ece994a4ff80209b115084e10ba520.jpg"
+        ],
+        "size": 317718528,
         "version": null
     },
     "70010000143624": {
@@ -930118,6 +930636,34 @@
         "rightsId": null,
         "screenshots": null,
         "size": 0,
+        "version": null
+    },
+    "70030000026571": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "DUNGEON ARTIFACT Démo",
+        "nsuId": 70030000026571,
+        "numberOfPlayers": null,
+        "parentId": "0100F6D029BFA000",
+        "publisher": null,
+        "rating": 7,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 1041235968,
         "version": null
     },
     "70050000000122": {
@@ -1333161,6 +1333707,62 @@
         "size": 0,
         "version": null
     },
+    "70050000086224": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2c0f6883188183174a91a99589262409032c5d0390f7ff11e40ed875de5d6eed.jpg",
+        "category": null,
+        "description": "Retrouvez des mélodies classiques familières avec Classics on Screen, un contenu additionnel pour Joy Piano: Step by Step.\n\nCinq œuvres de Mozart, Beethoven et Chopin sont proposées dans de courts arrangements pour piano. Chaque œuvre comprend un exercice pour la main droite et un pour les deux mains, soit 10 exercices supplémentaires.\n\nŒuvres incluses :\n• Mozart : Les Noces de Figaro – Sull’aria\n• Mozart : Requiem – Lacrimosa\n• Beethoven : Symphonie n° 7 – Allegretto\n• Chopin : Concerto pour piano n° 1 – Romance\n• Chopin : Ballade n° 1 – Premier thème\n\nApprenez la mélodie à la main droite, puis essayez de jouer à deux mains. Progressez à votre rythme, en complément des exercices du jeu principal.\n\nNécessite Joy Piano: Step by Step (vendu séparément) et la mise à jour 1.1.0 ou ultérieure. Ce contenu comprend de courts arrangements pour piano, et non des interprétations intégrales ou des enregistrements de bandes originales de films.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01001AF02B3DF001",
+        "ids": [
+            "01001AF02B3DF001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Classics on Screen",
+        "nsuId": 70050000086224,
+        "numberOfPlayers": null,
+        "publisher": "GaniTani",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000086230": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d2d345d8271b75b3370e7e26a37dc7a8f027783016da7f9b99f4c8d59120bf20.jpg",
+        "category": null,
+        "description": "Découvrez les mélodies de ballet de Tchaïkovski dans de courts arrangements pour piano avec Dancing Classics, un contenu additionnel pour Joy Piano: Step by Step.\n\nCe pack comprend cinq œuvres, chacune avec un exercice pour la main droite et un pour les deux mains, soit 10 exercices supplémentaires.\n\nŒuvres incluses :\n• La Belle au bois dormant – Valse\n• Casse-Noisette – Marche\n• Danse de la Fée Dragée\n• Trépak – Danse russe\n• Valse des fleurs\n\nApprenez la mélodie à la main droite, puis essayez les deux mains. Pratiquez à votre rythme.\n\nNécessite Joy Piano: Step by Step (vendu séparément) et la mise à jour 1.1.0 ou ultérieure. Ce contenu comprend de courts arrangements pour piano, et non des interprétations intégrales ou des enregistrements orchestraux.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01001AF02B3DF002",
+        "ids": [
+            "01001AF02B3DF002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Dancing Classics",
+        "nsuId": 70050000086230,
+        "numberOfPlayers": null,
+        "publisher": "GaniTani",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
     "70070000000042": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce3c1704bd3d5d67e13ba6a31d77ade24abefad16bf810477905d982e225fdc2.jpg",
         "category": null,
@@ -1522476,6 +1523078,208 @@
             "https://img-eshop.cdn.nintendo.net/i/2145545ef74cfeff08d3b6a315414555b5eba5f625eaef0a9505bcda0eea1691.jpg"
         ],
         "size": 930086912,
+        "version": null
+    },
+    "70070000042751": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02cc5361360fd1699a196746b5d2b434ec60a52c22aca6c102eeae3a132a4be0.jpg",
+        "category": null,
+        "description": "Découvrez Metal Garden et Hypogea dans ce bundle ! Deux jeux aillant pour thème principal l'exploration de mégastructure abandonnées. Que vous soyez amateur de plateformes avec Hypogea, amateur de shooter à la première personne avec Metal Garden, ou si vous aimez les jeux atmosphériques dans un style retro des années 2000; vous trouverez votre bonheur dans ce bundle !\n\nMetal Garden :\nParcourez une mégastructure envahie par la végétation et découvrez ce qui se cache au-delà. Metal Garden est un FPS solo court et envoûtant qui peut être terminé en une seule fois (une à trois heures).\n\nExplorez les vestiges architecturaux d'époques récentes ou révolues, rencontrez des factions mystérieuses et puissantes qui ont émergé à l'intérieur de la mégastructure, et combattez divers ennemis dans cette campagne FPS dense et intense.\n\nHypogea :\nHypogea est un court jeu de plateforme 3D d'atmosphère où vous incarnez un automate tentant de s'échapper d'une mégastructure souterraine abandonnée.\n\nTraversez de mystérieuses structures à l'aide de votre bâton à crochet pour sauter à la perche, grimper, vous balancer, vous rattraper aux rebords et bien plus.\nExplorez les sombres cavernes et couloirs d'un énigmatique complexe sous-terrain aux graphismes inspirés des jeux des années 2000.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Découvrez deux jeux atmosphériques aillant pour thème principal l'exploration de mégastructure abandonnées, inspirés de titres des années 2000.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Metal Garden + Hypogea Bundle",
+        "nsuId": 70070000042751,
+        "numberOfPlayers": null,
+        "publisher": "Source Macchiato",
+        "rating": 12,
+        "ratingContent": [
+            "Violence modérée"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/78b2ca49eb8330a775cec96d1312e4f384bd3dd1769aeb07e228b9b6abc674e7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5fab034561e98fefc34f1a461faacc2b7d48a39c75f22822ef965a415cd187a1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fdea5292bb7d43cdd29a82a0312e97cb6b8f77cdf56f727ba563120ee6e57473.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0468d8acb23ab93799a629811ae499937e515f423fcc32c098f00aa40e181980.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bb603100f924c8192c6d84e2c515c497257e2e1113599df41eb58179ac63b79.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/938dd83f1ad8e9d669d478f4078ac8dbc2f59432374214ccc508dd2084ad3cb9.jpg"
+        ],
+        "size": 1672478720,
+        "version": null
+    },
+    "70070000042770": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88ef545a0c0690faa973a0d5823764eedf68b7435b8746a747ac8137d8a94633.jpg",
+        "category": null,
+        "description": "Transformez les espaces en désordre en lieux impeccables et savourez la satisfaction d'un travail parfaitement accompli. Relevez des défis de nettoyage, utilisez des outils professionnels et transformez chaque endroit grâce à la précision, aux efforts et au souci du détail.\n\nHouse Cleaning Simulator\nIncarnez un nettoyeur professionnel et remettez les maisons, les bureaux et d'autres lieux dans un état impeccable. Éliminez la saleté, lavez les surfaces, ramassez les déchets et rangez les objets à l'aide de différents outils de nettoyage. Gagnez de l'argent, améliorez votre équipement et relevez des défis toujours plus difficiles à mesure que vous perfectionnez vos compétences.\n\nHouse Cleaning Simulator - Cleaning Adventures Vol. 2\nProlongez votre aventure de nettoyage avec 5 niveaux supplémentaires. Découvrez de nouveaux environnements, relevez davantage de défis de nettoyage et continuez à transformer les espaces en désordre en lieux parfaits.\n\nProfitez d'une expérience de nettoyage enrichie, remplie de tâches satisfaisantes, de nouveaux défis et d'occasions de démontrer vos compétences. Chaque espace mérite une propreté irréprochable !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Maîtrisez l'art du nettoyage et redonnez vie à chaque environnement.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "House Cleaning Simulator - Cleaning Journey Part II Bundle",
+        "nsuId": 70070000042770,
+        "numberOfPlayers": null,
+        "publisher": "PlayForFun",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/943c060e0be5a1d139c9cad00d76da3510e84f8de46672d4cf5df73900386a6f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d86ec61d89a241f1afcadc362c74e9c5d87430caa70bb005189ad7eee2ee72aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb2c81564f3c0279c64b3ee731edfb3f4282dd177a5933aa48613e80cbbae68e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4a3130ee958a6d48eac737d7daf2f93b2f8769daa493b76aacfbab858ec4704d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/00a146e3f0c8fa56f198e9ea4fee56770d92ad764071534a6f1543b44c71d57d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f4203a5a9245a4bd9ac6d2bf21405c698e907df02dec348f850c49b8b767cc9c.jpg"
+        ],
+        "size": 1355808768,
+        "version": null
+    },
+    "70070000042800": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/257291bceb72eee92a61cc40105c025596234b9ab1f23ec62dac39b86fa99cdc.jpg",
+        "category": null,
+        "description": "Préparez-vous à relever le défi ultime de survie à bord d'un paquebot légendaire. Explorez des environnements immersifs, affrontez des conditions dangereuses et faites en sorte que chaque décision compte dans votre lutte pour échapper au navire en train de sombrer.\n\nContenu inclus :\n1. Titanic Survival Simulator - Vivez une lutte désespérée pour survivre à bord du Titanic en train de sombrer, où chaque seconde compte et chaque choix peut changer votre destin.\n\n2. Titanic Survival Simulator Survivor Boost - Augmentez votre endurance de 100 à 200, vous permettant d'explorer davantage le navire et de surmonter les défis à venir.\n\nAffrontez la catastrophe avec une endurance accrue et découvrez de nouvelles possibilités dans cette course à la survie. Réussirez-vous à vous échapper avant que le Titanic ne disparaisse sous les vagues ?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explorez ce paquebot légendaire et repoussez vos limites dans une course à la survie.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Titanic Survival Simulator Escape the Depths",
+        "nsuId": 70070000042800,
+        "numberOfPlayers": null,
+        "publisher": "SUCCESS GAMES",
+        "rating": 12,
+        "ratingContent": [
+            "Horreur"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/84c7d2c73bc1d196a425c1d331245b3f3d9d4c0f7f56555a3231dd15b8d58ae5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8b92b6d85703fc3154d9563b3713f6f79cb780887760de3af94d506dc31d682f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fc79dd471121abfe1a30d3ab16d7d909ba8e18b35e33c9c3e4b99501a1b384cd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/37b82f51f726eab627ec116b53644c0220d96b77ca07d687824177db5a143ad2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/57cdf66a135e886e332e484a1a9de46f6d847db9130096994990dfc99c4afa8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3d5a8d7c4dff410679e80eb138d77005c3688dbfea03786be400fa9d3cecffe7.jpg"
+        ],
+        "size": 1674575872,
+        "version": null
+    },
+    "70070000042853": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3e85e7a42967ff85910a785af89220391b1516ee335120b49737b497c01cd70e.jpg",
+        "category": null,
+        "description": "Plongez dans un labyrinthe terrifiant où chaque couloir dissimule de nouveaux dangers et où chaque ombre pourrait cacher un cauchemar. Explorez des environnements inquiétants, affrontez des créatures terrifiantes et trouvez votre chemin à travers un labyrinthe sans fin où la survie n'est jamais garantie.\n\nCe bundle comprend :\n• ESCAPE – BACKROOMS HORROR (Jeu de base) - Entrez dans un monde inquiétant composé de couloirs interminables, de lumières vacillantes et de rencontres terrifiantes. Explorez un labyrinthe changeant, découvrez des lieux mystérieux et utilisez votre caméscope pour capturer les horreurs qui vous entourent. Cachez-vous des créatures dangereuses, traversez des environnements angoissants et cherchez un moyen de sortir de ce cauchemar.\n\n• ESCAPE - BACKROOMS HORROR: Eternal Light (DLC) - Gardez les ténèbres à distance grâce à une lampe torche qui ne tombe jamais à court d'énergie. Ce DLC vous fournit une lampe torche à énergie illimitée ou améliore automatiquement celle que vous possédez déjà, vous permettant d'explorer les Backrooms avec une source de lumière constante.\n\n• ESCAPE - BACKROOMS HORROR: Energy Reserve (DLC) - Améliorez votre endurance grâce à une consommation d'énergie réduite de 50 % lorsque vous courez et sautez. Déplacez-vous plus longtemps dans le labyrinthe, réagissez aux menaces inattendues et tirez le meilleur parti de chaque tentative d'évasion.\n\nAffrontez l'inconnu, gérez vos ressources et plongez toujours plus profondément dans le cauchemar. Grâce à un meilleur éclairage et à une consommation d'énergie réduite, votre périple dans les Backrooms devient un peu plus facile à gérer, mais les horreurs qui s'y cachent restent implacables.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Survivez à des rencontres terrifiantes avec une endurance accrue et une lumière sans fin.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "ESCAPE - BACKROOMS HORROR: Maze of Terror",
+        "nsuId": 70070000042853,
+        "numberOfPlayers": null,
+        "publisher": "BitToBit Publisher",
+        "rating": 16,
+        "ratingContent": [
+            "Horreur"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/45fa4ec49a528630d9d4b5ed05a01a258148305140fd9b8cb42ecba4bee8401c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/317bda21116754aa976e2a03d421ce7efe61e150f2c0132a57637c9ce3e26a37.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df198bb0c46b3042c5e99aa106f459d70c012ed32841ba89f1ce28ff92679fe1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3c1662bc6a4ccf6d5895c51a2a45b9a12e8bd50372862b1bdbc1ac0ccdee223f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e8e58e572afe9c51424bcb468e5deeed6765ea1db4ab1eaf893bc87ceb2d6b86.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/821da9c80c457b9b6d6a678d2f3a89caf0fd5c1bfe429a6d6c34aadd34964d09.jpg"
+        ],
+        "size": 4402970624,
+        "version": null
+    },
+    "70070000042951": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/363b54523f69790437900fda4ba36a0931d008cf40e07022276365ac530b74ef.jpg",
+        "category": null,
+        "description": "Ce pack comprend le jeu principal et les DLC suivants.\n\n« GROOVE COASTER FUTURE PERFORMERS »\n■ Une fusion saisissante de musique et d'images\nGroove Coaster est un jeu de rythme où vous jouez en dévalant des pistes qui tournent au rythme de la musique.\n\nGrâce à des effets sonores et lumineux dynamiques, vous vous sentirez complètement immergé, comme si vous étiez plongé dans un monde musical et que vous y jouiez !\n\n■Visuels améliorés\nPour la première fois dans la série, l'écran de jeu est entièrement horizontal, vous permettant de plonger dans l'univers musical !\n\nL'expression visuelle a été grandement améliorée, et certaines chansons incluent même des scènes tirées des clips originaux !\n\n■ Deux styles de jeu au choix\nVous pouvez choisir entre deux styles de jeu différents, adaptés à votre niveau !\nNiveau basique : Jouez tranquillement avec quatre types de notes, idéal pour les débutants.\nNiveau avancé : Relevez le défi avec neuf types de notes, idéal pour les vétérans des jeux de rythme et les fans de la série classique en quête d'une expérience plus riche et enrichissante !\n\n■Un « Mode Histoire » entièrement doublé avec un casting de stars\nPour la première fois dans la série, profitez d'un mode Histoire luxueux et entièrement doublé !\n\nPersonnages principaux\n- Sendou Kakeru (Voix : Kawashima Reiji/Artiste de la chanson thème : Somari)\n- Himekawa Aria (Voix : Sakura Ayane/Artiste de la chanson thème : 40mP)\n- Fwuff (Voix : Shirakami Fubuki / Artiste de la chanson thème : NayutalieN)\n- Sharsha (Voix : Sakura Miko / Artiste de la chanson thème : Satsuki & Karasuyasabou)\n\n■ Inclut de nombreuses chansons populaires d'anime, de Vocaloid et bien plus encore !\nEn plus des pistes originales, le jeu propose une grande variété de chansons populaires de différents genres !\n- Ex-Otogibanashi (Anime ver.) / ryo (supercell), Runami Yachiyo (cv.Hayami Saori)\n- World is Mine CPK! Remix (Kaguya&Runami Yachiyo ver.) / ryo (supercell), Kaguya (cv.Natsuyoshi Yuko), Runami Yachiyo (cv.Hayami Saori)\n- ray (Cosmic Princess Kaguya! Version) / Kaguya (cv: Natsuyoshi Yuko), Runami Yachiyo (cv: Hayami Saori)\n- Idol / YOASOBI\n- Bling-Bang-Bang-Born / Creepy Nuts\n- Hai Yorokonde / Kocchi no Kento\n- BOW AND ARROW / Yonezu Kenshi\n- Demons Banquet / Tomonari Sora\n- Good-Bye Declaration / Chinozo\n- KING / Kanaria\n- Mesmerizer / Satsuki\n- God-ish / PinocchioP\n- Lagtrain / inabakumori\n- Override / Yoshida Yasei\n- ROKI / Mikito P\n- Kyu-kurarin / Iyowa\n- Bibbidiba / Hoshimachi Suisei\n- Catcher in the Ui / Shigure Ui\n- Heart Pie Dancehall / HIMEHINA\n…et bien d'autres chansons populaires !\n\n\"UNDERTALE Music+Character Pack\"\nCe DLC ajoute 6 chansons populaires d'« UNDERTALE », 1 arrangement de ZUNTATA et 6 avatars !\n\nCe pack contient les éléments suivants.\n\n■ Chansons (7 titres)\n- Bonetrousle / Toby Fox\n- Death by Glamour / Toby Fox\n- ASGORE / Toby Fox\n- Hopes and Dreams / Toby Fox\n- Battle Against a True Hero / Toby Fox\n- MEGALOVANIA / Toby Fox\n- Amalgam True Lab REMIX / Toby Fox、Arranged by Tsuchiya Shohei\n\n■Avatars\n- SOUL\n- Human\n- Papyrus\n- Sans\n- Annoying Dog\n- Flowey\n\nUne fois le contenu téléchargeable installé, les morceaux seront immédiatement jouables en mode Performance ! Ils seront également ajoutés à des zones spécifiques en tant que morceaux de défi dans le mode Histoire.\n\nLes avatars seront également disponibles dès l'installation du contenu téléchargeable.\n\nRemarque : ce contenu téléchargeable ne comprend aucune mission scénarisée.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Il s'agit d'un ensemble contenant « GROOVE COASTER FUTURE PERFORMERS » et le DLC « UNDERTALE Pack ».",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "\"GROOVE COASTER FUTURE PERFORMERS\" + \"UNDERTALE Music+Character Pack\" Set",
+        "nsuId": 70070000042951,
+        "numberOfPlayers": null,
+        "publisher": "TAITO",
+        "rating": 3,
+        "ratingContent": [
+            "Achats intégrés"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4589b02649165c9275bb4b8a3e86166eae51c3e42d6de527496bf6d1f9489879.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d6d0865d227211f79d7aa2d0b4643987d1a57e23d71be45e88e5a59f880600ad.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3143c00c5071fca3c8bcedbc6085be3416c3502a86bc3a8f19c5dec6dff3ce08.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ce29acb0eeb95022d1545a594e3a4570b4014f50112c08ed2a690490f8b09787.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/667ab56251af0469f1ad414c8af1d968e79c119817acc3910ea5e70d3d6092f2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6cde8167a92b4c615758878cf6466cb3ff3703ccf1780167e6a61ff911a9fb94.jpg"
+        ],
+        "size": 9676259328,
+        "version": null
+    },
+    "70070000042953": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1c74be4d9bd4a94f91cd848699eeb17b1d7132376da36490805832cac0113444.jpg",
+        "category": null,
+        "description": "Fais travailler ta tête et organise des liquides colorés pour résoudre des casse-têtes uniques !\n\nMaîtrise l'art du tri de l'eau et hisse-toi au sommet comme un champion ! Déplace l'eau de façon stratégique jusqu'à ce que chaque couleur soit séparée et prouve tes talents de résolution de casse-têtes !\n\nCaractéristiques :\n- affronte plus de 7700 niveaux !!!\n- débloque 18 nouveaux tubes, 8 nouveaux fonds d'écran et 10 nouveaux bouchons !\n- utilise des bonus supplémentaires : 35 indices, 25 annulations et 10 tubes supplémentaires\n- joue dans trois modes de jeu : classique, chronométré et difficile\n- affronte un ami en multijoueur local !\n- offre à ton cerveau un excellent entraînement\n- utilise des power-ups : indices, retour en arrière et tubes supplémentaires\n- dépense 100 000 pièces supplémentaires dans l'onglet de personnalisation !\n- collecte des clés et ouvre des coffres à récompenses\n\nPlonge dans le défi qui consiste à trier l'eau dans des tubes en gardant le même liquide coloré sur le dessus. Souviens-toi : les tubes ne doivent pas être pleins pour que l'eau puisse y entrer. Planifie bien tes mouvements pour éviter de perdre !\n\nTermine des milliers de niveaux dans 3 modes différents :\n• Classique - un mode standard dans lequel tu peux te détendre\n• Chronométré - bouge vite et termine le niveau dans le temps imparti\n• Difficile - réfléchis à chacun de tes mouvements, car tu n'en as qu'un nombre limité\n\nProfite de ce défi cérébral haut en couleur, seul ou contre un ami !",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "C’est le moment de montrer à quel point tu es intelligent ! Mets à l’épreuve tes talents de réflexion dans ce jeu de tri de liquides !",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Color Water Sort: Chill Edition",
+        "nsuId": 70070000042953,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 3,
+        "ratingContent": [
+            "Achats intégrés"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3081ea158f6637817e027c16c5251b1a405d314524cf0db09911384d05ee4f0a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1273cc23ff959b2f67da3feb7774a911cbd1688c02595fcc319086b5b89b8d33.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/954b38b949735c657d14e3e89637a2886defa1ace2d282649369cec00ef92674.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/26a804fe71057dd1fdf937a037d1b679a657c213d5835089addd1780c36307b5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6d78bd2e2ddfdfcc5c4d05a37da435edc260455f94c795b677b352e72e9bf037.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f028118cfe80fa57c93fcc62060e3f8e3a55b77874e36653839cf58baeaff3ef.jpg"
+        ],
+        "size": 109051904,
         "version": null
     },
     "70070000043317": {

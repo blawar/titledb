@@ -23789,7 +23789,7 @@
             "https://img-eshop.cdn.nintendo.net/i/18fcd95ab25405609f5960d6af95f5c444ad4baf84dad3cc9e352c7814bae772.jpg",
             "https://img-eshop.cdn.nintendo.net/i/de06941412629a7e8a41601a04ddeacb8e5d391c791ce1b77143c02bf6e883b4.jpg"
         ],
-        "size": 1561329664,
+        "size": 1563426816,
         "version": null
     },
     "70010000126335": {
@@ -40555,6 +40555,40 @@
             "https://img-eshop.cdn.nintendo.net/i/94d4b1c40d3d4d968545b77b372f1e8edb840d7f30be90af0ccd1fbcba7d3e7a.jpg"
         ],
         "size": 143654912,
+        "version": null
+    },
+    "70010000135356": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88825bbaa0d104c5f9283e8e76ba571705eeac0c5a09da085d70cebb0296ee1a.jpg",
+        "category": [
+            "Music"
+        ],
+        "description": "Feel the rhythm and let the music guide every move in this exciting rhythm game where precision, timing, and quick reflexes are the keys to success. Follow the beat, hit every note with perfect accuracy, and challenge yourself across a variety of energetic tracks.\n\nEach song offers a unique rhythm pattern designed to test your coordination and sense of timing. As the music becomes faster and more complex, you'll need to stay focused, maintain your combo, and strive for the highest score.\n\nWhether you're a newcomer to rhythm games or a seasoned music game fan, intuitive controls and progressively challenging songs make every performance both fun and rewarding.\n\nMaster every track, improve your accuracy, and become the ultimate rhythm champion.\n\nFeatures:\n\nFast-paced rhythm gameplay focused on timing and precision.\nA variety of energetic music tracks to master.\nChallenging note patterns that test your reflexes.\nBuild combos and achieve high scores with perfect performances.\nEasy-to-learn controls suitable for players of all skill levels.\nReplay your favorite songs to improve your timing and beat your best scores.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1a34cad8c5190fa83be3ba855cb41d3ac0c8748f3e4029335265df48bc617339.jpg",
+        "id": "0100315029DAA000",
+        "intro": "Feel the rhythm and hit every beat as you test your timing across a variety of energetic songs in this fast-paced music game.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Rhythm Flow",
+        "nsuId": 70010000135356,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": null,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20260910,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/199b783e23a75bf74de77f03c2bdc46382e26c0eb5c62583b8987be24be4ebdf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e7e1d47264da8b9da3935aafa7753500b7497ebba69142500d8e3c595ad2829c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76fbe3a1395dfc3277895d0e8408f56561990cd97c27805eb3dcedb231abc3fc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8fedf7c292de2d65355aae42638684cc65de76e9f40493495845bd999a3c64c5.jpg"
+        ],
+        "size": 92274688,
         "version": null
     },
     "70010000135366": {
