@@ -524337,7 +524337,7 @@
             "https://img-eshop.cdn.nintendo.net/i/6b574165aa6460480eb7c6c44ae4da7c51b1f80390e602cb1f3eda91ee55983a.jpg",
             "https://img-eshop.cdn.nintendo.net/i/030d4ca630f931318020e48e946bd7cc25b0db09bd63f9b066a20b4866d681a4.jpg"
         ],
-        "size": 3776970752,
+        "size": 3778019328,
         "version": null
     },
     "70010000098491": {
@@ -683983,6 +683983,51 @@
         "size": 173015040,
         "version": null
     },
+    "70010000132788": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dbb63d9aa0ba3ce93b3ab9d2abd31bf4d57b6b5316af607aedffb2fa46baa34a.jpg",
+        "category": [
+            "ストラテジー",
+            "ロールプレイング",
+            "アドベンチャー",
+            "テーブル"
+        ],
+        "description": "虚妄の箱庭は、スリル満点で疾走感あふれるローグライクカードゲームです。無敵のポーン軍団を率い、超強力なコンボを叩き込んで、無限の可能性を切り拓きましょう！\n\n多彩な戦略を自由に組み合わせよう\n• 止められないポーンの軍団を作り、ステータスを強化して、最強クラスのボスを打ち倒そう！\n• 能力をつなげてド派手なコンボを発動し、連続ターンを重ねて大ダメージを与えよう……可能性は無限大！\n• ポーン同士を組み合わせて驚きのシナジーを解放し、戦場を一撃で一掃しよう！\n\n無敵のデッキを構築せよ\n• カードとレリックを組み合わせて、止められないデッキを構築しよう。\n• ランをクリアして、3つのクラスに分かれた個性豊かな能力を持つ12人のヒーローを解放しよう。\n• 240枚以上のカードで、自分だけの必殺コンボを生み出そう！\n• 50種類以上の装備可能なレリックで、ユニークな効果コンボを探求しよう。\n• たくさんのランダムイベントが、毎回のランを新しい冒険にしてくれます。\n\n多様なゲームモードで限界に挑め\n• エンドレスアドベンチャー：固定ボス戦、ランダムボス戦、デイリーチャレンジで、毎回新たな刺激が待っています！\n• 段階的に上がる難易度：10段階以上の難易度に挑戦し、自分の実力を証明して、さらに強くなろう。\n• マスタリーモード：あなたは真の宇宙の達人ですか？練り上げた完璧なデッキを、この高難度モードで試してみましょう。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e53f8a1c47650b88e3860d303c431512a6855e151ac7424f729eeada5a70f7d5.jpg",
+        "id": "01000500296CA000",
+        "intro": "必殺デッキを構築し、怒涛のコンボを炸裂させ、迫り来る敵の進軍を食い止めろ！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "虚妄の箱庭 Cubic Cosmos",
+        "nsuId": 70010000132788,
+        "numberOfPlayers": 1,
+        "publisher": "Happy Player",
+        "rating": 7,
+        "ratingContent": [
+            "恐怖を引き起こすコンテンツ",
+            "暴力 (軽度)"
+        ],
+        "region": null,
+        "releaseDate": 20261015,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9577d792044e6fa8e95f96352e3db3b8f6a4a28d36b41fec58084f803d568a65.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a94ae47bca54628b323f73c04d7b8a17601a090a268522ca50b7d1e416bd0f5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b7474c74da3b330d30fc977b26efe563c142fce7a32a2861a47fe58d142e314.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7b508b25ce178ee224b832e8f214104c51034ed9d30edca0516f050b0118337f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0c1670b6e84f553bcb121f469b8af24e0f23792e5e4a08446d7abb27e133eac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b9f1a36e4fe7b0ae137fb4d450c75f450b60cd77010895bae218dc5c5314713.jpg"
+        ],
+        "size": 1128267776,
+        "version": null
+    },
     "70010000132812": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9a77d67b157e093c83e5efb65f26d809c1e8dd96601154cc53c68d5f4cd7225b.jpg",
         "category": [
@@ -689887,7 +689932,7 @@
             "https://img-eshop.cdn.nintendo.net/i/14b2462653ffe4acf3b127430fb03bc244ecb9fd4fcfadf11d8dd1346be60d80.jpg",
             "https://img-eshop.cdn.nintendo.net/i/ee2035bdd89edfa568b6f01c8379da3be4b217af1776c4f973ba018a5544c9a5.jpg"
         ],
-        "size": 1182793728,
+        "size": 1292894208,
         "version": null
     },
     "70010000134734": {
@@ -708675,7 +708720,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c6c0ad6b5ec752dbf5ed3646a07f4768b83fa45abbdc05990a875867f317b55a.jpg",
             "https://img-eshop.cdn.nintendo.net/i/2b0ce1fa37b23813f8618d22a56f117aa9fb9a161a7e6d508be8e8c88d01f1f0.jpg"
         ],
-        "size": 417333248,
+        "size": 480247808,
         "version": null
     },
     "70010000141401": {
@@ -1184174,19 +1184219,21 @@
         "version": null
     },
     "70050000076098": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01741b5ebc547b23a6bdab3582f1cbbf4bdd9b3954432f281fc694607ae978d7.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7a963d302c86315190780cbdb45d734c92f28d362f80c27c4bdec861bfdcf81.jpg",
         "category": null,
-        "description": "2026年冬までに配信予定",
+        "description": "ヴォイジャー屈指の名ストーリーが「Year of Hell DLC」に登場。ヴォイジャーが究極の生存試練に挑む、独立型ミニキャンペーンを体験しよう。\n\nゲームプレイ\nあの有名なエピソードと同様、「Year of Hell」で求められるのは、ひたすら生き延びること、損害を抑えること、そして厳しい決断を下すことだ：\n—万全の状態から、崩壊を見届けろ：高度に強化されたヴォイジャーでスタートし、指揮する艦が少しずつ崩壊していく中、管理しながら生き延びよう。\n—恒久的な艦の損壊：クレニムは一切手加減しない。隔壁は砕け、乗組員は命を落とし、デッキ全体が永久に失われる。減り続ける建造スペースに適応し、不要な設備を解体して、日に日に少なくなる資源で崩壊寸前の艦をどう運用するか考えよう。\n—ヒーローは必ず死ぬ：問題は死ぬかどうかでなく、何人死ぬかだ。「Year of Hell」は、全員が無事に生還する奇跡の物語ではない。何人をゴールまで連れていけるかが問われるのだ。\n\nNPC艦船：\n—敵：クレニム哨戒艦、クレニム科学船、クレニム戦艦、アノラックスの時空兵器艦\n—味方になる可能性のある船：マワシ巡洋艦、ニハイドロン軍艦（プレイヤーの選択と現在の時間軸の分岐によって仲間にすることが可能。異なる時間軸では、まったく同じ種族が敵として現れることもあるぞ！）\n\n\n注意：ベースゲームが必要です。エクスパンションパス所有者は、本コンテンツをすでに所有しています。",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "040076E025B47005",
+        "ids": [
+            "040076E025B47005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "Star Trek: Voyager - Across the Unknown - DLC 4",
+        "name": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
         "nsuId": 70050000076098,
         "numberOfPlayers": null,
         "publisher": "Daedalic Entertainment",
@@ -1184197,7 +1184244,14 @@
         "region": null,
         "releaseDate": 20261231,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/db4b22ebf0750f4ee87de0f17d11a3d4c061ba2b3586643f48b51182f5f9b56a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c7321d551c5991985611b365f4499dd9a3ffb5b5fc161c1175a908524d8b415.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20e7d14e218830e90e23346c76a9297df95aefda9fdecd98e3c09fdf7f65e146.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c020489bb7e670733e6a0691c568dccc3b04c1fe0f741629fa399bae53f087be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42882d2891bccf109ec741f50a75dc764f8d5cbd28bf683ac844a2449b975c34.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee365e7692601befefcda0ad2366dbe370d307c60e5538569f38f37bad9e938d.jpg"
+        ],
         "size": 0,
         "version": null
     },
@@ -1338192,7 +1338246,7 @@
     "70070000038492": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/955d12f69b8e2fce3ae2dfd47b0aceaf212adc528ffad0bb4015f7edc7dbb3d9.jpg",
         "category": null,
-        "description": "『Star Trek: Voyager - Across the Unknown』の壮大な冒険に出発。「Captain’s Collection」が、その旅をさらに充実させます。\n\n「デラックスエディション」（基本ゲーム＋デラックスDLC）に加え、4種類のDLCが含まれています。「Captain’s Collection」には、発売時点の全コンテンツとエクスパンションパスの全コンテンツが含まれています。すべてのストーリー、シナリオ、キャラクター、艦船、技術を収録！\n\n内容：\n・『Star Trek: Voyager - Across the Unknown』\n・『Star Trek: Voyager - Across the Unknown』デラックスDLCパック\n・『Star Trek: Voyager - Across the Unknown』エクスパンションパス\n\n\nDLC 4 — 近日配信予定 - 2026年冬までに配信予定",
+        "description": "『Star Trek: Voyager - Across the Unknown』の壮大な冒険に出発。「Captain’s Collection」が、その旅をさらに充実させます。\n\n「デラックスエディション」（基本ゲーム＋デラックスDLC）に加え、4種類のDLCが含まれています。「Captain’s Collection」には、発売時点の全コンテンツとエクスパンションパスの全コンテンツが含まれています。すべてのストーリー、シナリオ、キャラクター、艦船、技術を収録！\n\n内容：\n・『Star Trek: Voyager - Across the Unknown』\n・『Star Trek: Voyager - Across the Unknown』デラックスDLCパック\n・『Star Trek: Voyager - Across the Unknown』エクスパンションパス",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
@@ -1353343,6 +1353397,38 @@
             "https://img-eshop.cdn.nintendo.net/i/efa92b9ab52ada8b533dda0e7f8b8737f317838d04144c9ec43cccd651c49871.jpg"
         ],
         "size": 3593469952,
+        "version": null
+    },
+    "70070000043233": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3fa88a186af8ac079aa90b2cbab436bf3d104c87d0cbe8f016e3202adfc4e4c0.jpg",
+        "category": null,
+        "description": "スマーフ　の　カラフル　ストーリー ズへようこそ。創造性と想像力がユニークな物語を生み出す場所です。 あなたも彼らの一員であるかのように彼らの村を訪れ、素晴らしい冒険を体験してください。スマーフたちはあなたに会えるのを待ちきれません!\n\n\nすべてのキャラクターが一か所に\nお気に入りのスマーフェットや不機嫌なスマーフを見逃す心配はありません。みんなここに集まっているので、それぞれの物語を聞きながら、彼らのことを知ることができます。リラックスして、彼らがあなたのために用意したものをご覧ください。\n\n\nマルチプル・ツール\nすべてのストーリーを自分だけのものにするために、このゲームにはたくさんのツールが用意されている。使用する色、ブラシのサイズ、ツールの種類はあなたが決める。驚くような効果を得るために、さまざまなオプションをミックスしてみてください。\n\nこのバンドルには「個人ボード1」、「個人ボード2」、「個人ボード3」、「個人ボード4」、「個人ボード5」、「個人ボード6」、「パーソナル ボード 7」、「パーソナル ボード 8」、「パーソナル ボード 9」、「パーソナル ボード 10」「パーソナル ボード 11」「パーソナル ボード 12」のDLCが含まれています。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "スマーフの素晴らしい世界に飛び込んで、どんな物語が待っているのかチェックしてみよう！",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "スマーフ　の　カラフル　ストーリー アルティメット ホワイトボード エディション",
+        "nsuId": 70070000043233,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/422e9ab1bde0aaa2c59d0c3fd5342e325d6f64a4fb82db9c11c5a927963e96ca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/814bac61df032624b6bce2caec272d8600e8f6e2902b164816823f487adcb8db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8fb878bc61d2ca3c57ce087778dabc3dc0aacda9a9219db3a63c70b6fc2ad5dd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6ff6c221a12b2a04b63371db577baf58026da7b9560ed3bab41596b7a26fcd2b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d1ceba2bab21783a8d87920366dedc6299f3b3df775141aa28d6f31a762ba9d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/476f0cebf4590a4b1cf36a2f40cff1f16886c4a4a55e0692fdf4742e9f32861c.jpg"
+        ],
+        "size": 2156920832,
         "version": null
     },
     "70070000043257": {

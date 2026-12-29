@@ -349655,7 +349655,9 @@
         "publisher": "Raw Fury",
         "rating": 0,
         "ratingContent": [
-            "공포"
+            "공포",
+            "사용자 상호작용",
+            "인게임 구매"
         ],
         "region": null,
         "releaseDate": 20261217,
@@ -473796,7 +473798,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c6c0ad6b5ec752dbf5ed3646a07f4768b83fa45abbdc05990a875867f317b55a.jpg",
             "https://img-eshop.cdn.nintendo.net/i/2b0ce1fa37b23813f8618d22a56f117aa9fb9a161a7e6d508be8e8c88d01f1f0.jpg"
         ],
-        "size": 417333248,
+        "size": 480247808,
         "version": null
     },
     "70010000141457": {
@@ -774177,19 +774179,21 @@
         "version": null
     },
     "70050000076103": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01741b5ebc547b23a6bdab3582f1cbbf4bdd9b3954432f281fc694607ae978d7.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7a963d302c86315190780cbdb45d734c92f28d362f80c27c4bdec861bfdcf81.jpg",
         "category": null,
         "description": "2026년 중 출시 예정",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "040076E025B47005",
+        "ids": [
+            "040076E025B47005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "Star Trek: Voyager - Across the Unknown - DLC 4",
+        "name": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
         "nsuId": 70050000076103,
         "numberOfPlayers": null,
         "publisher": "Daedalic Entertainment",
@@ -774200,7 +774204,14 @@
         "region": null,
         "releaseDate": 20261231,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/db4b22ebf0750f4ee87de0f17d11a3d4c061ba2b3586643f48b51182f5f9b56a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c7321d551c5991985611b365f4499dd9a3ffb5b5fc161c1175a908524d8b415.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20e7d14e218830e90e23346c76a9297df95aefda9fdecd98e3c09fdf7f65e146.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c020489bb7e670733e6a0691c568dccc3b04c1fe0f741629fa399bae53f087be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42882d2891bccf109ec741f50a75dc764f8d5cbd28bf683ac844a2449b975c34.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee365e7692601befefcda0ad2366dbe370d307c60e5538569f38f37bad9e938d.jpg"
+        ],
         "size": 0,
         "version": null
     },
@@ -914853,7 +914864,7 @@
     "70070000038493": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/955d12f69b8e2fce3ae2dfd47b0aceaf212adc528ffad0bb4015f7edc7dbb3d9.jpg",
         "category": null,
-        "description": "Star Trek: Voyager — Across the Unknown의 장엄한 여정을 Captain’s Collection과 함께하세요.\n\n기본 게임의 디럭스 에디션과 4개의 DLC: Captain’s Collection에는 출시 시점과 확장 패스의 모든 콘텐츠가 포함됩니다. 모든 스토리라인과 시나리오, 캐릭터, 함선과 기술을 이용하세요!\n\n포함:\n-Star Trek: Voyager — Across the Unknown\n-Star Trek: Voyager — Across the Unknown 디럭스 DLC\n-Star Trek: Voyager — Across the Unknown 확장 패스\n\nEQUINOX — 2026년 중 출시 예정\n\nDLC 3 — 2026년 중 출시 예정\n\nDLC 4 — 2026년 중 출시 예정",
+        "description": "Star Trek: Voyager — Across the Unknown의 장엄한 여정을 Captain’s Collection과 함께하세요.\n\n기본 게임의 디럭스 에디션과 4개의 DLC: Captain’s Collection에는 출시 시점과 확장 패스의 모든 콘텐츠가 포함됩니다. 모든 스토리라인과 시나리오, 캐릭터, 함선과 기술을 이용하세요!\n\n포함:\n-Star Trek: Voyager — Across the Unknown\n-Star Trek: Voyager — Across the Unknown 디럭스 DLC\n-Star Trek: Voyager — Across the Unknown 확장 패스",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,

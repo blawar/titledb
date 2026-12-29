@@ -823864,6 +823864,52 @@
         "size": 409993216,
         "version": null
     },
+    "70010000123547": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/12e4adf06f5ebac83811528b03832caa9ed1e3df8d71f1d80e9acd57d104a50e.jpg",
+        "category": [
+            "Fiesta",
+            "Multijugador",
+            "Deportes"
+        ],
+        "description": "Vive Wigged Out, el divertidísimo juego de pelota. Ponte pelucas, desafía a rivales, lanza pelotazos con técnicas peculiares y a disfrutar. ¡El caos te espera!\n\nDESPELÚCATE: ¡Lanza pelucas, colecciona las más extravagantes y demuestra tus habilidades!\n\n¡MANTENTE ALERTA! Esquiva obstáculos: hidrantes reventados, desagües desbocados o cabras enloquecidas.\n\n¡DESATA TODO TU PODER! Haz jugadas fabulosas, activa talentos y siembra el caos en el campo.\n\n¡COMPLETA MÁS DE 80 NIVELES! Descubre escenarios coloridos, supera los diferentes retos y disfruta de los diferentes objetos, obstáculos y objetivos.\n\n¡DESATA LA DIVERSIÓN! Juega en local o en línea. ¡Añade bots y ahuyenta la soledad!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/dc0eed459da5b1e97c6116823d0aaa65f912608367feb10f228a10b1edb9097f.jpg",
+        "id": "010023E02230C000",
+        "intro": "DESPELÚCATE",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Wigged Out",
+        "nsuId": 70010000123547,
+        "numberOfPlayers": 4,
+        "publisher": "Encircle Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/bd54a77f4cfb7307a602fac5bfb315479a53bb1e5131f61a5541c699e25ee132.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1989b2b653213b1318d1a9e022468b758e419b20eebee453068c9ba56327fea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0560cfd5594cc1ba90339b8d550d3f33392c98b3f7773af4311943fd0d2c91cf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cf9915e92502c2300e37cda73b02052f6df8d3c0f313ad61efb747cc3978d311.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/80200bd38ba0c520028e24005eb3f3a598d1e7a4a4b1191ef100d0cd1c30553a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/524d05e52389de2cf656737b3fc37841acffe2b1dda61ca6148948aa44736792.jpg"
+        ],
+        "size": 1048576000,
+        "version": null
+    },
     "70010000123554": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/331c525da21dcd8de14432bd5e87a4d614b478fafe20da7686640947a3e90f13.jpg",
         "category": [
@@ -841853,6 +841899,53 @@
             "https://img-eshop.cdn.nintendo.net/i/560b05687f037178ee9f073ed89cc80b896914c3ae3a2169259c8d4620478092.jpg"
         ],
         "size": 304087040,
+        "version": null
+    },
+    "70010000127466": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6bce80fc98113adca00d9d552b67ce1c567c23b98d8268f756703673c1cc9ee.jpg",
+        "category": [
+            "Estrategia"
+        ],
+        "description": "Blightstone es un desafiante roguelike de fantasía oscura y combate por turnos que aporta giros únicos al combate gracias a la libertad para posicionar a los personajes, los entornos interactivos y las infinitas posibilidades de gameplay emergente. Morir, aprender y desbloquear nuevas posibilidades será clave para derrotar a tus enemigos. Tu misión es proteger y llevar el Earthglass Crystal hasta la grieta infernal. Solo entonces podrás destruir al Demon Overlord y hacer añicos el propio Blightstone.\n\nUtiliza peligros y objetos interactivos del entorno, así como los elementos meteorológicos, para analizar cuidadosamente cada situación y planificar cada acción. El uso inteligente del entorno o de los efectos meteorológicos puede cambiar el curso de una batalla en el último momento.\n\nLa profundidad estratégica se ve reforzada por el enfoque basado en sistemas de las aventuras de Blightstone. Gestionar cuidadosamente la salud, el equipamiento, el grupo de personajes y sus sinergias será fundamental para sobrevivir en cada partida.\n\nCada partida se genera de forma procedural, haciendo que cada mapa sea diferente del anterior. A lo largo de las distintas partidas y escenarios que encuentren, los jugadores conocerán a un amplio elenco de personajes y obtendrán nuevas fuerzas y poderes cada vez.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/76974dfa39ef18b602aa42f84562b2ccb1bc4a8c927f15505cfd7fb485e4bc5b.jpg",
+        "id": "010032A028934000",
+        "intro": "Cada movimiento importa. Cada muerte enseña.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ru",
+            "ko",
+            "zh-Hans"
+        ],
+        "name": "Blightstone",
+        "nsuId": 70010000127466,
+        "numberOfPlayers": 4,
+        "publisher": "Unfinished Pixel",
+        "rating": 12,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/af4384ab3ee8c6656581aed13126697d00e8da61873ae9f1454c18cc0cdf38a7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0e11dc5593a653d56c2615e300fc553f95c5f4df01472e56fef527342552e312.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d543d30a7e0a6adbbca13f8edf2c997785a013dcdcc214d4665a5b2271e55b01.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/21bb9416c7f904fa04512460b2070798d97ae0cccbefee47a89ec63514fd287b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f19be1d386524b3e8b3df8a9139c6ed39dc847061dd77d21c6e0f92818e4cce6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bfa51aaba6e78fbcffc971b9e1d5e01815727858e26188b30c1d79c3803e2e18.jpg"
+        ],
+        "size": 348127232,
         "version": null
     },
     "70010000127474": {
@@ -862939,6 +863032,49 @@
         "size": 2726297600,
         "version": null
     },
+    "70010000133211": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cc73d600d93a82f226be0298e7baaa7de7b45d0194bc7a96e340ad18570a4acb.jpg",
+        "category": [
+            "Tablero",
+            "Estrategia",
+            "Puzle"
+        ],
+        "description": "The Soviet digital chess teacher is back! This time he will teach you the game through memorable matches featuring the world's greatest chess prodigies, legendary female players, and the historic clashes between the USSR and the Rest of the World.\n\n- Learn the theory behind historical matches played by chess masters\n- Discover why chess professionals chose the moves they did\n- Play hypothetical outcomes and explore what could have happened with different moves\n- More than 450 \"best-move\" puzzles based on famous matches\n- Memorable matches featuring prodigies, legendary queens, and Soviet masters, organized into 48 chapters\n- Have fun with BOT.vinnik's peculiar sense of humor!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ff4f63dda64a4e17b57ad8672478fd11722c09cf8545d9508deadba61b112679.jpg",
+        "id": "0100B900297E8000",
+        "intro": "Learn from prodigies, legendary queens, and the greatest clash between the USSR and the World!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es",
+            "pt",
+            "de",
+            "ru",
+            "zh-Hans"
+        ],
+        "name": "BOT.vinnik Chess 3",
+        "nsuId": 70010000133211,
+        "numberOfPlayers": 1,
+        "publisher": "Cavylabs",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d9c87c1df19abd5bd38cdbf1b19baf6dc14e75a3852f8d08b149ee21e93b23cb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3a7b4fc0e061f543963ca57ae2177f90500d94b8b32ea3a63d5ce0f16c929c8c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e83d8b1d77a5fda184c4a8991b5868f18e3fd8184ca94de6e125710ea0e49a5a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/19efc516d88661737671449243a9dba01fddad1c61a294a14d9f1415feabef79.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/62364f8c7b1aac023575ef27b8b835a63164749d8f13b48c68abe5f3ad3d0706.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/be164ce00ca3f444524538cd0022f71ce2e306a5f35e48f2e573d1ac0a38a863.jpg"
+        ],
+        "size": 71303168,
+        "version": null
+    },
     "70010000133215": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4567789679b33c1d724fe669986810cf1b89ec3bbc23505383c15a94c111133a.jpg",
         "category": [
@@ -875449,6 +875585,55 @@
         "size": 0,
         "version": null
     },
+    "70010000137912": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a64b724baac8c18954149ee230d8ae7c13ee97f03319755d06eef8f05cf16fec.jpg",
+        "category": [
+            "Deportes",
+            "Multijugador",
+            "Fiesta",
+            "Arcade"
+        ],
+        "description": "Minigolf Brake! is a playful arcade minigolf game with a healthy dose of ridiculous doodles, weird golf balls, and questionable physics. The twist? You can brake your ball whenever you want.\n\nSlow down before flying off a cliff. Stop halfway down a hill. Fight your way uphill. Slide through the mud. Cross streams. Skim across water. Explore 80+ handcrafted levels, choose from 30 funny golf balls, chase leaderboard scores, and discover new ways to abuse the courses across 5 different game modes.\n\nPlay solo for a relaxing adventure, or turn minigolf into complete chaos with online and couch multiplayer-built for endless rematches.\n\nSometimes the best way forward is to stop. Take a brake!\n\nKey Features\n* Brake Whenever You Want! – Slow down, stop, and pull off shots that shouldn't be possible in normal minigolf.\n* 80+ Handcrafted Levels – Explore ponds, muddy paths, streams, and ridiculous obstacles.\n* 5 Game Modes – Arcade, Hot Seat, Curling, Race, and Online. Five different ways to enjoy minigolf madness!\n* Solo & Multiplayer Fun – Play at your own pace, challenge friends on the couch, or compete online.\n* 30 Funny Golf Balls – Choose your favorite ridiculous ball and roll in style.\n* Leaderboards – Chase better scores and master every course.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/34b66a75e3f1e2e47adf4a6f64c824e57510791ee9a51caccff0aed9f32120da.jpg",
+        "id": "0100E3302A4EC000",
+        "intro": "Play minigolf and BRAKE! whenever you want - going down, up, in a mud, a stream, or even on a water surface!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Minigolf Brake!",
+        "nsuId": 70010000137912,
+        "numberOfPlayers": 4,
+        "publisher": "Revulo Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270108,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1a47e184539d26aefec427345ceb5724de5ce23c0e65d1e864027ae68008fa45.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8a4cca3b73419a002ae3bcf1bb49e38b1d0312dd125edc2323ccfc84608887e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/010f9d8512fc08c5e5632e1c3b8734ef0244bc176264ffc67e0dea48af925986.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f9dde788d7ff3d63723236887e757c8e39d6df6f04f8703a1ddd8cc3f359fe1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2140cea4c2b6d92676b061875c43c60aada8d9ec2426b14563e4efdf32b70f8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1abc13afad70e97182261d66db7c8da6313efceb0fce39e0177b79245c1f3ea3.jpg"
+        ],
+        "size": 1854930944,
+        "version": null
+    },
     "70010000137924": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/685cff964ebb548265921a4a429400e44eafa8a90432fe5466b927e8f3220b49.jpg",
         "category": [
@@ -880845,6 +881030,47 @@
         "size": 238026752,
         "version": null
     },
+    "70010000139539": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e65c7e415fe83436447ebeb4001344a4fc15a6b0ebbc85ba104583a8cf60776.jpg",
+        "category": [
+            "Arcade",
+            "Acción",
+            "Disparos (Shooter)",
+            "Otros"
+        ],
+        "description": "Hi, my name is Hana! I'm releasing my father's untitled game software. Although it looks unfinished, it is playable and still contains all the features.\n\n- 7 different Styles (costumes) that affect gameplay.\n- 7 different Filters (screen colors) to choose from.\n- 14 Badges (achievements) to collect.\n- An old video of my father ranting about his job <3\n- A variant of the game is unlocked once all Badges are collected.\n\nI also want to thank the publisher for not changing or fixing anything other than including the edited footage of my father in the \"Video File\". It was important to me that the software was intact where my father left off.\n\nThank you!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7b49e627120dda8399271d7d13ee30882c92f857c133083c184e80d392c6a159.jpg",
+        "id": "010019702A96A000",
+        "intro": "I'm not good at taglines. Check out this little shooter game my dad made!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "File.BMR.01208",
+        "nsuId": 70010000139539,
+        "numberOfPlayers": 1,
+        "publisher": "Butterfly",
+        "rating": 16,
+        "ratingContent": [
+            "Lenguaje fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f457c256732ac5364591d647cde6420ee7499f3647319f7002b18c316b23758e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5a5b8dc723e92c9140760ba806cb272817119efc2e889b05b4e6be1bf79bb10b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6da1c31a66712f34381d6bf987fbc60f97bdcbbcc11c00c41b5b2100d9870d82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/532d47a81b0786a1cac76034746e980ec63ab604ba2995ecc64a7d41e38074e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dc50b04c46428e9f42760c8423ca9d65d909f4ea28db88571cea6e8482ba0ff2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e1f4bffb18bc1c4a96b6bb96cf9de5a447fbcb8f0a85bac175c121ccffb5b448.jpg"
+        ],
+        "size": 267386880,
+        "version": null
+    },
     "70010000139545": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9f224f1f90df3a33a2ecc854f2675ae84b2c8428c58ec27dada7edb3c3c31c99.jpg",
         "category": [
@@ -882424,6 +882650,45 @@
         "size": 357564416,
         "version": null
     },
+    "70010000140195": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/17c37ce9a16cd6a1e96cc9803bbc33826c680acf395ae129fc8f67ab6267bca0.jpg",
+        "category": [
+            "Aventura"
+        ],
+        "description": "En DISCOPUP personificas a una foca inquieta con ganas de fiesta, de camino a la discoteca más famosa de la ciudad: DiscoPup. Desgraciadamente, el portero solo deja pasar perros esta noche. ¿Cómo te abrirás paso?\n\n¡CON DISFRACES! Encuentra prendas y accesorios y combínalos de tal forma que te puedas hacer pasar por un perro fiestero más. Pon tu sentido de la moda a prueba contra el portero de DiscoPup.\n\n¡CONOCE AL REPARTO! Un ratón que habla en pequeñito. Una abuela lobo sospechosa. Un perrito vaquero y su gran pistola de plástico. Un hurón telépata. Todos tienen algo que decir y puede que te ayuden a encontrar el disfraz de perro perfecto.\n\nPero no tienes todo el día... DiscoPup cierra sus puertas a las 2 de la mañana. Hagas lo que hagas, asegúrate de que te vuelve más perruno. Investiga y descubre qué acciones merecen tu tiempo. La mejor noche de tu vida depende de ello.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1917cb1a920d3d91bc69d4cf2e905d3a3a37b557895eaafaf223e1c54492927e.jpg",
+        "id": "01001D502A962000",
+        "intro": "DISCOPUP es un juego de misterio sobre una foca que quiere entrar en una discoteca solo para perros. Explora e investiga la ciudad en tu búsqueda del disfraz de perro perfecto.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es"
+        ],
+        "name": "DISCOPUP",
+        "nsuId": 70010000140195,
+        "numberOfPlayers": 1,
+        "publisher": "Parry Mechanics",
+        "rating": 16,
+        "ratingContent": [
+            "Lenguaje fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e1ed739fde1a6ded15e131b981f2452b5122a27bebdc708d8cd8f32e7f252d62.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9612fb036d11a6012abc167efcc52bf8d32bd87e7e7d0ef09fe21ae8b0d5d9ab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/be8fb4009a98a3c9c51a89bedcb9853fb81df3493e8d3b20ebfb21ab99995e12.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69d63d990529fbb0d3a3dbe6651a708eebee6f8cb2347699996a07cdee1642dc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f7b0f8656e95583599ac35b8e3c4643c1bc7eae91094b993e26ab7a7956bc12e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8dba665a068e89130c2d9e61331cea5bc5e1ac94f22364631147e0118b0f965f.jpg"
+        ],
+        "size": 850395136,
+        "version": null
+    },
     "70010000140198": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2043ab2044804634dd4f9e109dcaf0ab79c032e47b1018738029292c7ec580cb.jpg",
         "category": [
@@ -883379,6 +883644,59 @@
             "https://img-eshop.cdn.nintendo.net/i/52766a80862c61023b48cc2d160aa43829721530fcaf68ebd77fb6004513cd22.jpg"
         ],
         "size": 6048186368,
+        "version": null
+    },
+    "70010000140513": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a12a106259549a953de5b6f62ae5e9bc1327b3604e606b58d0daa5a291d8c49d.jpg",
+        "category": [
+            "Aventura",
+            "Puzle",
+            "Acción"
+        ],
+        "description": "The Smiling Flesh es un tenso juego de terror y supervivencia para un solo jugador donde cada ruido y cada giro equivocado pueden costarte la vida.\n\nTe pones en la piel de un ladrón que se infiltra en una vieja mansión en ruinas para robar un tesoro de valor incalculable. Pero no estás solo. El siniestro dueño de la propiedad—con una sonrisa perturbadora y macabra en el rostro—sabe que estás dentro y no se detendrá hasta atraparte.\n\nExplora habitaciones oscuras, resuelve acertijos y mantente siempre un paso por delante del monstruo que te acecha.\n\nCARACTERÍSTICAS PRINCIPALES\n\nUn monstruo que aprende de tus acciones\nLa criatura no sigue simples rutas fijas; reacciona directamente a lo que haces. Rastrea tus pasos e intenta cortar tus vías de escape. Correr, dar portazos o hacer cualquier ruido atraerá al monstruo directamente hacia ti. Rompe la línea de visión, mantén el silencio absoluto y escóndete en armarios o zonas oscuras para sobrevivir.\n\nExplora la mansión y resuelve acertijos\nRecorre habitaciones interconectadas, descubre pasadizos secretos y regresa a zonas anteriores para encontrar pistas. Resuelve ingeniosos rompecabezas integrados en el entorno para desbloquear nuevas áreas del edificio y desvelar sus oscuros secretos.\n\nAtmósfera clásica de survival horror\nÁbrete paso por cementerios empapados por la lluvia, pasillos abandonados y habitaciones escalofriantes que dejaron atrás víctimas anteriores. Espacios claustrofóbicos, sobresaltos intensos y un enemigo astuto mantienen la tensión al máximo de principio a fin.\n\n¿Podrás ser más astuto que la criatura sonriente, hacerte con el tesoro y escapar con vida? ¿O te convertirás en su próxima víctima?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0b0a2b79d903666a8b0acb472af65f32cade5535b560b2a19e886124393ec6a6.jpg",
+        "id": "0100F8602AB8A000",
+        "intro": "Cada paso hace ruido.\nCada error es fatal.\nEscapa del horror sonriente.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "pt",
+            "fr",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "th",
+            "pl"
+        ],
+        "name": "The Smiling Flesh",
+        "nsuId": 70010000140513,
+        "numberOfPlayers": 1,
+        "publisher": "Dinomore Games",
+        "rating": 12,
+        "ratingContent": [
+            "Terror"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/23d924e42ad9b9aa9e817562aeb7fa920968e9a4edd5688e8901d0581e398c0f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ebcfbe3e92f6387dd6622926b1d1649f1b92c0e7961ec86caf83c6661395d55d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5e8bc092920c8e38114673d07a1801b2f452eb0116b25cb56c57f74b6c251feb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b4974688f68f58be1835a1af733f528f5b78eef2ef622934fe6319ae4682e96.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ea2e50038c61f8bb2192f863536e49d028ddd339e6c8e30b8419e937ac6e9c77.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8412e2b92d725b7539aa30f9a79f69a45b4e8c19a3fd350ae3d908b979be730b.jpg"
+        ],
+        "size": 865075200,
         "version": null
     },
     "70010000140585": {
@@ -884349,6 +884667,43 @@
         "size": 1279262720,
         "version": null
     },
+    "70010000140934": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3c8aaf189fe629dff392ced9ad9a6ebf00bd71f3ef86f634b2b0df48a2c5b0c.jpg",
+        "category": [
+            "Puzle",
+            "Estrategia",
+            "Arcade"
+        ],
+        "description": "Plan your escape and get every passenger safely onto the right bus in this colourful puzzle challenge.\n\nTap groups of passengers to send them moving in the direction shown, but think carefully before making your move. Other groups can block the way, and choosing the right order is the key to clearing the puzzle.\n\nOnce passengers escape the puzzle area, they head to the waiting zone and queue for buses matching their colour. Keep the queue under control, make space at the bus stops and avoid getting stuck with passengers who have nowhere to go.\n\nEach stage brings a new layout to solve, with different group sizes, directions and passenger colours creating increasingly challenging situations.\n\nSimple to play but packed with tricky decisions, every puzzle is about finding the right sequence, managing the waiting area and getting everyone on their way.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/364f65c600ab7ded4bd998ccd40ddaeeaad5030cfd2662670e5dcbb828ccb2b5.jpg",
+        "id": "0100A7902AC6C000",
+        "intro": "Beat the queue and escape",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Bus Pass Escape",
+        "nsuId": 70010000140934,
+        "numberOfPlayers": 1,
+        "publisher": "Entity3",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9c9b8cb8ca3d40485fd2d61ef0612dc9bc772c4ab9ef07cb841c39f1b4fafe20.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0a46ead162a7ad87268ea5795893a9ead621bfe75db70c4a29b463511f388feb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/30961f3b2420cc42d0d48eb90ec41605a37357e34f20e67fd897e529bbc3d3d6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f581d599b75d02a359974812469e7ceced0dbb7ab30aad615296d54d7b7126db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/378fd75390855dea852450f17fc93ee9090a7e3771f8c7cbddd683ebc9555c78.jpg"
+        ],
+        "size": 234881024,
+        "version": null
+    },
     "70010000140973": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/29594aec3bb8dc1d0e257204c8df2dea26002fa200829b0f7882da6a40ce85ed.jpg",
         "category": [
@@ -884587,6 +884942,46 @@
             "https://img-eshop.cdn.nintendo.net/i/b890350e244e58b0ba8a1972cd0c9c5c10ff38a99441033362905035045040d1.jpg"
         ],
         "size": 78643200,
+        "version": null
+    },
+    "70010000141042": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f4da07c8778f694d2d6290677d4f3084d7351b7a9e54e9a0d8778c49570c384b.jpg",
+        "category": [
+            "Fiesta",
+            "Acción",
+            "Puzle",
+            "Comunicación"
+        ],
+        "description": "¡Un nuevo juego de fiesta lleno de diversión para todos!\n¡Hasta 6 jugadores pueden jugar juntos, cada uno con un Joy-Con™!\n\n¡Disfruta de 36 minijuegos fáciles de aprender y con controles intuitivos!\n¡Los minijuegos favoritos de los fans de la serie regresan renovados!\n\n[Modo libre]\n¡Elige el minijuego que quieras y ponte a jugar!\n¡Disfruta de una gran variedad de juegos competitivos y cooperativos!\n\n[Modo fiesta]\n¡Elige varios minijuegos y juégalos uno tras otro!\n¡Consigue puntos y compite para convertirte en el campeón!\n¡Cambia las reglas, por ejemplo, duplicando los puntos del último juego!\n\n[Modo en línea]\n¡Juega con jugadores de todo el mundo!\n¡Entra en una partida rápida y empieza a divertirte al instante!\n\n[Edición de personajes]\n¡Crea tus propios personajes originales!\n¡Únete a la fiesta con tu estilo favorito!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/66f5d79b3b3025df82dfef6d459e0145f4fcdd8e779e603b2234cc46929b38f8.jpg",
+        "id": "010023502ABDC000",
+        "intro": "¡La diversión de las fiestas es ahora aún más increíble!\n¡Vuelven los minijuegos más populares! ¡Que empiece la diversión!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Party Party Time Super",
+        "nsuId": 70010000141042,
+        "numberOfPlayers": 6,
+        "publisher": "SAT-BOX",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8d06ddeea22ccccce9be3d8074fecb4fbfeeb1d1f62f377baeca1bdc3dfdddfa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1431b348bfb37a393d7182d810965a6772e122c76e108309448e23aa44584f60.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5ddd9c085f5b0c4ba4d655367a5d8759dea3e820e287ffd236f666f17f533dbe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b06d303e24f8acd5990cf90ab8faae04ac9a02d4fd27a748cf362cac31ee001b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/737bcf55bdd6649ff042af2724e303db4e4ef0bfe39a40bf9ca59fc8fa967305.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/58062566068bbda56c3b04622960369988c8939725a56252becfd5db236f903b.jpg"
+        ],
+        "size": 976224256,
         "version": null
     },
     "70010000141060": {
@@ -886402,6 +886797,55 @@
         "size": 206569472,
         "version": null
     },
+    "70010000141808": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce7b64b2fc30232645beb5c738460bb4da22330a94aaae608b75b67cc6d0e1ef.jpg",
+        "category": [
+            "Aventura",
+            "Puzle"
+        ],
+        "description": "Una llamada de la Orden hace que Laura vuelva a la acción. Esta vez, el propio Bishop se suma a la investigación.\n\n«New York Mysteries: The Undying» es un juego de aventuras del género de objetos ocultos, con un montón de minijuegos y acertijos, personajes inolvidables y misiones complicadas.\n\nNueva York, 1966. Los focos de Broadway ya no pueden ocultar el terror que se apodera de la ciudad. Los rumores sobre misteriosas desapariciones inundan las calles, y el último secuestro es de una descarada audacia: los artistas desaparecen ante cientos de testigos que no recuerdan nada.\nBasándose en su experiencia con lo sobrenatural, la periodista Laura James se hace cargo del caso. Sus hilos se adentran tan profundamente en el pasado que incluso Lucas Bishop, el miembro de mayor rango de la Orden, se ve involucrado.\nPor muy aterradora que sea la verdad, no hay tiempo que perder. Busca pistas por Nueva York y ábrete camino a través de la oscuridad. Mírala fijamente, y puede que tu enemigo te devuelva la mirada.\n\n- Sumérgete en la América noir de los años 60 con una banda sonora llena de atmósfera.\n- Escucha a los testigos y decide en quién confiar… y de quién sospechar.\n- Pon a prueba tu ingenio con ingeniosos rompecabezas.\n- Explora cada rincón de Nueva York y completa colecciones de objetos únicos.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0882542166740a752e402b8b2adf350e095b23f16579c1f1f8fda8a883b32176.jpg",
+        "id": "0100A2402AEBA000",
+        "intro": "Investiga un caso que ni siquiera la policía se atreve a tocar.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "pl"
+        ],
+        "name": "New York Mysteries: The Undying",
+        "nsuId": 70010000141808,
+        "numberOfPlayers": 1,
+        "publisher": "FIVE-BN STUDIO",
+        "rating": 16,
+        "ratingContent": [
+            "Violencia fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c88f3e568ef9f202d692a4d4a9c79d8c24615da0bb2247ad98ce4916e8124b51.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/667f20b0d48229c97e6d1c3d088403652cdc989369d6afb7f906bc36a39f98b4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ca09d3b683aa3f9b340f2782ca266d0300ded6ead46b5809d243b9a915f53f66.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b4929d98750160b0fb62330730c7c13d22bdc5fc520851be3dab6d47e769d474.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a584def32e05aa00512590a8fea1dad6ad6477853a961d447a737bb66fcff189.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ab89eaaff13bcf996e620916c86165bf2946598f3962bb836bfab677714e93cd.jpg"
+        ],
+        "size": 2449473536,
+        "version": null
+    },
     "70010000141820": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ef4909ff1e0aad90236e62c34fdc58e4e17b728e4d165e67f9208cf4910e4e1c.jpg",
         "category": [
@@ -887726,6 +888170,43 @@
         "size": 1056964608,
         "version": null
     },
+    "70010000142525": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/531bab9d973efd3b4baedd71d9321a302b3592aefa2ebd8931aebe511898f373.jpg",
+        "category": [
+            "Plataformas",
+            "Arcade"
+        ],
+        "description": "El objetivo es encontrar los tres regalos de Navidad perdidos y avanzar al siguiente nivel, mientras recoges diversos objetos. Las trampas, los obstáculos y los enemigos hacen que la misión sea todo un desafío. Busca bolas de nieve y lánzalas contra los enemigos para eliminarlos. Con gráficos en 2D dibujados a mano —que lucen un estilo visual encantador—, niveles excelentes y una jugabilidad sólida, el juego te garantiza horas de diversión.\n\nAdemás de los enemigos a los que debes derrotar, hay objetos especiales por descubrir. Las trampas, los obstáculos y los ascensores añaden mayor dificultad al juego. Como la cantidad de bolas de nieve es limitada, el jugador deberá usarlas con prudencia.\n\n¡NO SE HA UTILIZADO INTELIGENCIA ARTIFICIAL!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4823aaad35d166ee0c353d80f811fc0827029b2c268fde6f5d9438df99504762.jpg",
+        "id": "0100C2C02B066000",
+        "intro": "Un juego de plataformas navideño para toda la familia",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Santa´s Quest",
+        "nsuId": 70010000142525,
+        "numberOfPlayers": 1,
+        "publisher": "EntwicklerX",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d6d8c54748bef417087c55132185a36266671e3c76ac6b3743bd40a8fd2fb687.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c4fc4a545405e9188e11e5339322dc791d8540d688f7a6b4185a6701aff5244f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ca4585080b29a79ae6080fc966b196834127fcdb295aeab87eaf0d0d7a7290d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/eb8e9c06d9e2c72fbf1a07756ddb201e606d587de714cb0cad4cef4a8c7a5362.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/57558060b5a8e21f137eda156ce68f01f2d7e206e271b9339c5fc9950e1c09ca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5124cdd2c6de127d3e7bef32135878ae0641a76e20b3d85cdf286a27abdd9ecf.jpg"
+        ],
+        "size": 84934656,
+        "version": null
+    },
     "70010000142553": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9092db9f5fd721332e9288cde09e61beb4792e24323238eb14ad78ac9da4e977.jpg",
         "category": [
@@ -888994,6 +889475,55 @@
         "size": 434110464,
         "version": null
     },
+    "70010000144033": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6f6af067d54a2ab6bc94fd28e24fcd130091cbf767cd511ee8523261db638fa1.jpg",
+        "category": [
+            "Aventura",
+            "Simulación"
+        ],
+        "description": "Hay cosas sobre las que no podemos influir. Cambios a los que es imposible resistirse. A veces, lo único que podemos hacer es marcharnos, o quedarnos y observar cómo desaparece todo aquello que amábamos.\nEn este mundo, los leviatanes, gigantescos monstruos de proporciones lovecraftianas, forman parte de la vida cotidiana desde hace mucho tiempo. Es imposible detenerlos. A la humanidad solo le queda seguir sus movimientos y apartarse de su camino a tiempo. Pero algunas personas ya no tienen adónde ir ni ningún motivo para marcharse.\n\nExplora una pequeña aldea en primera persona, habla con sus habitantes y realiza sencillas tareas cotidianas.\nAlimenta a la vaca. Visita al vecino. Escucha las noticias. Recuerda el pasado. Espera.\n\nLeviathan: Rhino es un juego de terror existencial sobre lo inevitable, el apego, la soledad, la culpa y la tímida esperanza de que, incluso justo antes del final, la luz aún sea posible.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/655d44ff60070131d943ef16dc072375d17ea44bf503e860a2c37b2c84e98f56.jpg",
+        "id": "0100A0702B462000",
+        "intro": "Vive los últimos días del viejo Petro en una aldea a la que se acerca un gigantesco leviatán. Un juego de terror existencial sobre lo inevitable, la soledad y un hombre sin adónde ir.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Leviathan: Rhino",
+        "nsuId": 70010000144033,
+        "numberOfPlayers": 1,
+        "publisher": "Sergei Alekseev",
+        "rating": 18,
+        "ratingContent": [
+            "Violencia extrema",
+            "Lenguaje fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e1d0e0a0eaf32526e61ff84d80a6d80c9048cb226c75c14ce5db0371bb02726a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/098c85cba455ec58c22484dd0907cfdf4f39905beb5cda522ce56ce79306f1fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d7bea5245068efb636228707d29e8b47573455fb05600583289d9c822c57c42.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/723eee15a1e35da712bf7e5a77a7421b968783369927d718b71c0ec733f92603.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0dac0ddcaaf9e5802fcd596d07182622e0409fa2d0622828d729780dd28823a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3b2f706729f875d737aa127029e8423f91e9aaceca6919f28b41deea7ba59a2a.jpg"
+        ],
+        "size": 306184192,
+        "version": null
+    },
     "70010000144114": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e2d3e27f1c7abc196d8c4479b9280678a35c9b1b9cb7e93bc5ee3f5498535886.jpg",
         "category": [
@@ -889210,6 +889740,58 @@
             "https://img-eshop.cdn.nintendo.net/i/332ffb90b781dec224d96bc9794013a36d096ccb4f722105f0c119202578119e.jpg"
         ],
         "size": 443547648,
+        "version": null
+    },
+    "70010000144232": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d527ecaed738437a070a8869c361c7f383a468cafd058b9a60b6d642fbc6b3fd.jpg",
+        "category": [
+            "Puzle",
+            "Simulación",
+            "Estilo de vida",
+            "Arcade"
+        ],
+        "description": "Dale a cada conejito un lugar al que pertenecer.\n\nEntra en una tienda repleta de conejitos de juguete coleccionables y transforma el desorden en una colección digna de admirar. Sort The Bunnies es un acogedor simulador de organización para un jugador, con perspectiva en primera persona.\n\nEncuentra figuras iguales, llévalas a las estanterías adecuadas y disfruta llenando cada pequeño hueco. Descubre 500 diseños de conejitos en 20 colecciones temáticas, con 5.000 juguetes para ordenar a tu ritmo.\n\nHaz que cada sesión de organización resulte un poco más sencilla. Gana monedas al colocar los conejitos y compra mejoras para llevar más, alcanzar objetos más lejanos, encontrar figuras iguales y recoger en tu cesta las que tengas cerca.\n\nLa tienda ofrece mucho más que estanterías. Prueba la máquina de gancho para conseguir poderes temporales y recompensas divertidas. Desbloquea el aro con orejas de conejo y envía un juguete directo a su estantería con un lanzamiento certero. Usa la bomba para hacer crecer un conejito gigante o tómate un descanso con una pequeña función en el teatro en miniatura.\n\nUna colección colorida, un ritmo satisfactorio y algunas distracciones inesperadas. Ponte cómodo y empieza a ordenar.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/92fbcce467b3fc9544bd535ddf9464698ea672018f3508fa8217480aea135366.jpg",
+        "id": "0100CD202B4D2000",
+        "intro": "Un acogedor montón de conejitos.\nUn puzle de lo más satisfactorio para ordenarlos a todos.\nPon un poco de orden entre tantas bolitas de pelo.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant",
+            "th",
+            "pl"
+        ],
+        "name": "Sort The Bunnies",
+        "nsuId": 70010000144232,
+        "numberOfPlayers": 1,
+        "publisher": "Dinomore Games",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7978e90150b797c9212a43c0c9f4eb10555274d3a6ff3f9217b78d99c7f35225.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af77bae674fef1fa178809970fffc98eb08e8ea6bcffc7b4429723fab99ad33f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbb0f38f5e9449fd78862b02577430c8d35f5e4618ed7152111bc7c0b0fcba2a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2f3926d4003a7d9eb69a6d3982aab3f9b2f9c4f3bb051e97aca134c3203ac635.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cd4290bf4e028f934aff9f9d4bd225de716d57cf0c07d1aa255e843a38039fac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/75c82c28db3437fc5d3a7bd9dda110e482891d76522dd2ce3e140b5269c18e70.jpg"
+        ],
+        "size": 670040064,
         "version": null
     },
     "70010000144456": {
@@ -889551,6 +890133,44 @@
         "size": 120586240,
         "version": null
     },
+    "70010000144926": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/632f8c7ab737957580cd0172fa0e59f699a7ad1679e8a3cba10d2d27e9083736.jpg",
+        "category": [
+            "Acción",
+            "Puzle"
+        ],
+        "description": "Tap a jelly to move it, then swipe to shoot. Slam two jellies of the same color together to pop them!\n\nClear a bunch at once to trigger a bonus. More jellies of that color rain down, making it easier to line up your next shot and rack up points!\n\nThese jellies never sit still. They wobble, block your shots, start avalanches, and even explode. Let the jelly pressure get the better of you and your batch goes straight in the trash. Game over!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/35085a5a57f46a6239e4cc6c9b8e5f2e0be16357d4b77f438e7a846320f6087b.jpg",
+        "id": "0100D5002B62A000",
+        "intro": "Flick wobbly jellies and watch ’em pop in this physics-powered underwater puzzler!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "OK JELLY",
+        "nsuId": 70010000144926,
+        "numberOfPlayers": 1,
+        "publisher": "BLUFF Game Lab",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9a8bcdc7c011ab9be22d1950ece39b0224697bfac379621d41a68fa149b182fb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/adcae486a9ee9b7cddabda6ee47ea23b3b9b0635903a73e1ab2047d296803905.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/26636af8519e7d771b7eb61cff93a4e0f3eb1268d0904a8cbe76a1ab4440219b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/01076c4d311548b3a4804d42b05032c915da04f6283a4b24506afda2ae4846fb.jpg"
+        ],
+        "size": 341835776,
+        "version": null
+    },
     "70010000144955": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4eb9381463f98b3271162d5452884e14921d4e7297605b07a41f1eb4347c9183.jpg",
         "category": [
@@ -889599,6 +890219,106 @@
             "https://img-eshop.cdn.nintendo.net/i/d01e4fb126b5651dfa65ba26801cce515ebe2184b83d3408b73c62f40c29c751.jpg"
         ],
         "size": 241172480,
+        "version": null
+    },
+    "70010000145255": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4f9489dea8f6ee387454b4acd1e5ef2b0e1688e17f6d0d4e8f7674d851d1210b.jpg",
+        "category": [
+            "Puzle",
+            "Tablero",
+            "Training",
+            "Arcade"
+        ],
+        "description": "Introducción：\n¡Te damos la bienvenida a Brainrot: Card Match 2, un colorido juego de memoria lleno de personajes extravagantes y retos divertidos!\nCon más de 1000 niveles, 44 personajes nuevos cuyos nombres puedes escuchar y tableros de hasta 84 cartas, pon a prueba tu memoria, concentración y rapidez mental.\n\nCómo jugar：\nDestapa dos cartas para ver sus personajes.\nSi son iguales, has encontrado una pareja.\nSi son distintos, ambas cartas vuelven a quedar boca abajo.\nRecuerda dónde están y encuentra todas las parejas antes de que se acabe el tiempo.\nA medida que avanzas, los tableros crecen y las distribuciones cambian: observa con atención y busca tu estrategia.\n\nCaracterísticas：\n• Más de 1000 niveles：\nDisfruta de una extensa campaña con retos de memoria cada vez más exigentes.\n• 44 personajes nuevos con sus nombres en audio：\nDescubre ilustraciones originales, nombres curiosos y su pronunciación.\n• Hasta 84 cartas：\nPon a prueba tu memoria con tableros de hasta 42 parejas.\n• Partidas aleatorias：\nLas cartas mezcladas y los personajes elegidos al azar hacen que cada intento sea diferente.\n• Retos contrarreloj：\nEncuentra todas las parejas antes de que termine el tiempo.\n• Hasta tres estrellas：\nConsigue estrellas según el tiempo restante y vuelve a jugar para mejorar.\n• Varias clasificaciones en línea：\nCompite con jugadores de todo el mundo en clasificaciones separadas para tu puntuación total acumulada y las estrellas que has ganado.\n• Galería de personajes：\nDesbloquea personajes, consulta cuántas parejas has encontrado de cada uno y escucha sus nombres.\n• Progreso guardado：\nConserva los niveles completados, tus mejores valoraciones, la puntuación total y los personajes descubiertos.\n• Música profesional：\nDisfruta de una selección de temas que se alternan mientras juegas.\n• Ajustes a tu gusto：\nConfigura la música, los efectos de sonido y la vibración opcional.\n• Controles táctiles y mandos：\nJuega con la pantalla táctil o con mandos compatibles.\n• Varios idiomas：\nDisfruta de los menús y los textos de la interfaz en los idiomas disponibles.\n\nPor qué este juego es para ti：\n• Fácil de aprender, todo un reto dominarlo：\nSus reglas sencillas dan paso a puzles que ponen a prueba tu memoria, concentración y estrategia.\n• Una colección con personalidad：\nDescubre los 44 personajes y aumenta sus contadores de parejas encontradas.\n• Competición a tu ritmo：\nMejora tus puntuaciones y tu colección de estrellas para subir en las clasificaciones mundiales.\n• Un reto distinto en cada partida：\nVuelve a los tableros mezclados, supera tus resultados y consigue más estrellas.\n\n¡Destapa las cartas, conoce a los personajes y descubre cuánto puedes recordar!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d6e6662d2aa0c5d50118990c0f341fd1b740626514be65b2e01906f56cf7d74.jpg",
+        "id": "010027602B770000",
+        "intro": "¡Destapa cartas, agudiza la memoria y encuentra parejas!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Brainrot: Card Match 2",
+        "nsuId": 70010000145255,
+        "numberOfPlayers": 1,
+        "publisher": "Max Interactive Studio",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/246ccdb6e6b76b1fc1404168fb0939b1c47edf4bb528e83132806a3c342b9c14.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f3a64c145c0e086578c99c8a44a0d4b8d6d2b7fa6ee497d3a484d127c5fbaf13.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7d4b337072655ebdd35746adf1a28b4e36c2b005917ca98ba3ea91afbe7d8456.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/be842e5109978815db7d7f6eab5711c73bbb7b604d3a5e804a4e4884d9770c10.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/00916265cedbd8e3a668b40a10b738d15c4185055d65453b33f722822bd1f229.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3789a2a5608eea224683248c468486f234b1a98f360e4c612dd6f13a05e5f2da.jpg"
+        ],
+        "size": 546308096,
+        "version": null
+    },
+    "70010000145277": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a2cfe80090cfb0176651e31ceab2b83d8dec79eff2739ce47eb797cbddf3fbe4.jpg",
+        "category": [
+            "Puzle",
+            "Tablero",
+            "Training",
+            "Arcade"
+        ],
+        "description": "Introducción：\n¡Bienvenido a Brainrot: Card Match 3, una colorida aventura de memoria con 44 personajes Italian Brainrot totalmente nuevos y disparatados! Descubre caras divertidas y desafíos emocionantes.\nCon más de 1000 niveles, 44 personajes con voz y tableros de hasta 84 cartas, tendrás que observar, concentrarte y pensar rápido.\n\nCómo jugar：\nDa la vuelta a dos cartas para descubrir los personajes. Si son iguales, formas una pareja. Si no, se vuelven a ocultar. ¡Recuerda dónde estaban!\nEncuentra todas las parejas antes de que se agote el tiempo. A medida que avances, llegarán tableros más grandes y retos más difíciles.\nPrepara tu estrategia, memoriza las posiciones y supera los puzles más complicados.\n\nCaracterísticas：\n• Más de 1000 niveles：Supera una gran colección de puzles de memoria.\n• 44 personajes con voz：Descubre sus diseños, nombres y pronunciaciones.\n• Hasta 84 cartas：Encuentra hasta 42 parejas en un tablero.\n• Puzles variados：Las cartas y los personajes cambian en cada intento.\n• Retos contrarreloj：Encuentra todas las parejas antes de que acabe el tiempo.\n• Valoración de tres estrellas：Consigue hasta tres estrellas según el tiempo restante.\n• Clasificaciones online：Compite con jugadores de todo el mundo por puntuación acumulada y estrellas.\n• Galería de personajes：Desbloquea personajes, cuenta parejas y escucha sus nombres.\n• Seguimiento del progreso：Guarda niveles, estrellas, puntuaciones y descubrimientos.\n• Música variada：Disfruta de una selección de canciones que van cambiando.\n• Opciones a tu gusto：Ajusta la música, los efectos y la vibración opcional.\n• Pantalla táctil y mandos：Juega tocando la pantalla o con mandos compatibles.\n• Varios idiomas：Disfruta de la interfaz en distintos idiomas.\n\nPor qué este juego es para ti：\n• Fácil de aprender：Reglas sencillas con desafíos cada vez más ingeniosos.\n• Colecciona 44 personajes：Completa la galería de caras divertidas.\n• Compite en todo el mundo：Sube en las clasificaciones de puntos y estrellas.\n• Diversión en cada partida：Las cartas mezcladas renuevan cada intento.\n\n¿Listo para encontrar las parejas?\n¡Voltea cartas, conoce personajes graciosos y amplía tu colección!\nMás de 1000 niveles. 44 personajes. Miles de parejas. ¿Podrás recordarlas todas?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0efced581320785ae418052447f8a8319c173617d2f672d63d347913015f26cc.jpg",
+        "id": "010072902B77C000",
+        "intro": "¡Preparados, listos, voltea y empareja!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Brainrot: Card Match 3",
+        "nsuId": 70010000145277,
+        "numberOfPlayers": 1,
+        "publisher": "Max Interactive Studio",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e1c3eec84d864898c03a7eeb61aad4f56050b40977aa174fbf8d3c84fae6720e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e4b6c04d7f1626850ea810085c8f3fc2c4f0815bbe9ff20f3894d4d2dc5019aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/88df4574322bc6aa78f135768cb96bac3853b3bf1b511d139052bb0cc90aec05.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9638d99c70c2e7bdcded3f1def97c4c9e5208729f0b35a29cac070995792f7f6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9b92b018ac30d8e719ffca3b9fe34a4d8f23a2b64447cb979721e3f0917df959.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7fd41667231aa7d7462c71ce85015fca6b512602fdb579232ff65b0cc30a0d88.jpg"
+        ],
+        "size": 340787200,
         "version": null
     },
     "70010000145849": {
@@ -928596,6 +929316,34 @@
         "rightsId": null,
         "screenshots": null,
         "size": 0,
+        "version": null
+    },
+    "70030000026293": {
+        "bannerUrl": null,
+        "category": null,
+        "description": null,
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": null,
+        "isDemo": true,
+        "key": null,
+        "languages": null,
+        "name": "New York Mysteries: The Undying (Demo)",
+        "nsuId": 70030000026293,
+        "numberOfPlayers": null,
+        "parentId": "0100A2402AEBA000",
+        "publisher": null,
+        "rating": 16,
+        "ratingContent": [
+            "Violencia fuerte"
+        ],
+        "region": null,
+        "releaseDate": null,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 1733296128,
         "version": null
     },
     "70030000026299": {
@@ -1326192,6 +1326940,43 @@
         "size": 0,
         "version": null
     },
+    "70050000082208": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7f33900574fc3e711c234d9654eea6245262f9b749c2332b26491f81c5faa38e.jpg",
+        "category": null,
+        "description": "El DLC Moonhunter incorpora una nueva Heroína a Hadean Tactics, ampliando el elenco a cuatro Héroes con un estilo de juego basado en fases lunares cambiantes, una preparación precisa y resultados explosivos.\n\n• Lucha bajo la Luna Nueva, la Media Luna y la Luna Llena mientras recorres el inframundo, y manipula la propia luna para inclinar la batalla a tu favor.\n\n• Marca a tus enemigos para la muerte con Marcas Lunares y luego rompe esas marcas en las condiciones adecuadas para desatar efectos poderosos según la fase lunar actual.\n\n• Prepárate para un Eclipse Lunar y usa su poder único contra tus enemigos.\n\n• Lleva los golpes críticos más lejos que nunca con una Heroína diseñada para potenciar las sinergias de críticos.\n\nEste DLC incluye:\n• Selene, la Cazadora de la Luna: una nueva Heroína jugable\n• 2 variantes adicionales de Selene\n• Un mazo completo de más de 60 cartas\n• 5 unidades para reclutar e invocar\n• Un nuevo jefe\n• Más de 10 reliquias\n• 4 eventos\n• 14 habilidades\n• 10 alianzas\n• 3 finales",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "0100CA1015DED001",
+        "ids": [
+            "0100CA1015DED001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Hadean Tactics: Moonhunter DLC",
+        "nsuId": 70050000082208,
+        "numberOfPlayers": null,
+        "publisher": "Emberfish Games",
+        "rating": 12,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0a1b5116cf92afa58d2bddfd7ef5d1f5d3311fb7b4fd839a04119b76ef4f4e44.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1b0703e6644db0f72a44a112f23f5ac27473a62810610c8c324d6977214137e8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9bee6a3af52136ddb4bc3c6b59df660e31618387628286d51366ab2e90ffe374.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/83fb31bfefcb96348f8b315d0af8be3300d89cd0f3a34aacdd6dc2ff502f1a7b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a8c8dd481bb40a7b76b92fb1878838535fc9d2305c6155c73be3dc5d2158fd77.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aef3b4563ba75f9fa64c7cab9d2f118e51ebb338a3645530bcb6507f0cdd4354.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
     "70050000082214": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/09f86e3a59f35feed8b5f3d9fb92a56207b5da07ab4c56f259156e8e69fe5fa6.jpg",
         "category": null,
@@ -1327586,6 +1328371,36 @@
         ],
         "region": null,
         "releaseDate": 20261130,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
+    "70050000083870": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d5590166c881a9436120a44c0e8e206858d84a18edbd8be0bda659a2ddcd3258.jpg",
+        "category": null,
+        "description": "Contenido de apoyo que cambia al instante las unidades al estado “Desbloqueada (disponible para usar)” en cuanto llegan a la tienda.\nRecomendado para quienes quieren avanzar a buen ritmo o probar de inmediato una gran variedad de unidades.\n\n[Notas]\n・No desbloquea todas las unidades de inmediato\nLas unidades se añaden a la tienda de forma gradual según tu avance en el juego, por lo que al comprarlo no tendrás todas las unidades disponibles al instante.\n・No añade unidades nuevas\nEs un objeto que ahorra tiempo y facilita el desbloqueo de las unidades que aparecen en el juego principal. Comprar este DLC no añade ninguna unidad nueva.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01003320244DD002",
+        "ids": [
+            "01003320244DD002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Support Content \"Auto-Unlock Units\"",
+        "nsuId": 70050000083870,
+        "numberOfPlayers": null,
+        "publisher": "oneoreight",
+        "rating": 7,
+        "ratingContent": [
+            "Violencia leve"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
@@ -1330505,6 +1331320,41 @@
         "size": 0,
         "version": null
     },
+    "70050000085204": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/be5f12638eb2075b854ba73b995e1e8928fe375f3599f7fa9291147c5c2fc51a.jpg",
+        "category": null,
+        "description": "Una querida saga de libros de fantasía ha arrasado en Isla Amistad, y ahora ¡su historia cobra vida! Adéntrate en el mundo encantado de la Academia de la Corte de Cristal. ¡Emprende misiones mágicas, entabla amistad con los Destellitos y gánate tus alas en una aventura emocionante y llena de amistad, fantasía y diversión!\n\nEl paquete de contenido incluye:\nMás de 40 prendas nuevas con más de 1000 variantes.\n12 amistades nuevas: ¡Entabla amistad con los hermosos Destellitos y personaliza sus colores para convertirlos en tus compañeros mágicos ideales!\nMás de 50 muebles y adornos del Palacio de Cristal: Crea habitaciones cristalinas con muebles preciosos y resplandecientes.\nMás de 20 misiones narrativas nuevas.\nMás de 30 atuendos de PNJ: Viste a tus amigos y visitantes a la moda encantadora de la Corte de Cristal.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "010027901C89D006",
+        "ids": [
+            "010027901C89D006"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Hello Kitty Island Adventure - Crystal Court",
+        "nsuId": 70050000085204,
+        "numberOfPlayers": null,
+        "publisher": "Sunblink",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9eb911b55543a1410856d54951a52f9ce87bf0e1b36d240a3674f279cc42ea6c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c7fa1010d75c0373534b5141031a7eb200b9c0c910e2963627ab5b120f159079.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4f2fdddd994b9cb67ec1a8944deb105055d225a2f5237a231261afcd86f5d876.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ef706e8315abeb848b9aa817587370a0a70660a237440f074c5388250ab048f0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/740db3c4113c617c97eb2cb211fbc460cf892b378ef76f804e95fb78c529647e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20bb220a2a43650a24d2b580d3c235b5c622141f11a6aabce67b010d70980fa9.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
     "70050000085240": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c8f2914809b578658a85a7926f569b9cc4a6d6b49c4b519e0e3fe5817b2ea30.jpg",
         "category": null,
@@ -1331331,6 +1332181,36 @@
             "https://img-eshop.cdn.nintendo.net/i/8bf5025b52acea6f3a2160308ade9d9dba7dd8bee32c8df3e12109a037c9fbde.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70050000085689": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3850bf19a2ed227b97716b3535e44c681bec396861db366ad196730e2c3a4b42.jpg",
+        "category": null,
+        "description": "Una aplicación digital que reúne el libro de arte y la banda sonora de PixelHeroScramble Plus.\n\n◆Libro de arte digital\n¡Incluye unidades llenas de personalidad, enemigos, poderosos jefes, comparaciones del antes y el después de los fondos de escenario rehechos, y mucho más!\nDisfruta todo lo que quieras de las 79 páginas de pixel art dibujado con sumo detalle.\n\n◆Banda sonora\n¡Incluye las 10 canciones del juego y 1 versión alternativa!\nHojea el libro de arte digital mientras escuchas libremente cada tema.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01003320244DD001",
+        "ids": [
+            "01003320244DD001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "PixelHeroScramble Plus Digital ArtBook & Soundtrack",
+        "nsuId": 70050000085689,
+        "numberOfPlayers": null,
+        "publisher": "oneoreight",
+        "rating": 7,
+        "ratingContent": [
+            "Violencia leve"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
         "version": null
     },
     "70050000085740": {
@@ -1515723,6 +1516603,40 @@
         "size": 1162870784,
         "version": null
     },
+    "70070000041777": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/751dbceb680f8d557e87ee6144325160e0d949c7d652377009e54f8d7c780deb.jpg",
+        "category": null,
+        "description": "¡La edición «Ultimate» de Ticket to Ride contiene todo lo que necesitas para convertirte en un maestro del ferrocarril!\n\nEsta edición completa incluye el juego básico de Ticket to Ride; el Season Pass 1, con 10 expansiones, 20 personajes y 41 locomotoras; el paquete de expansiones de Ticket to Ride: Pensilvania, Italia y Reino Unido, que contiene 1 expansión actual y 2 futuras (tan pronto como salgan a la venta); dos paquetes de expansiones futuras y 2 paquetes de billetes para añadir aún más contenido a tus partidas de Europa y Norteamérica.\n\nCada expansión cambia la forma de jugar a Ticket to Ride, animándote a probar nuevas estrategias cada vez que juegues. Desde las complicadas cartas de terreno de «Heart of Africa» hasta la construcción de la red de trenes bala en Japón, tendrás que adaptar tu estrategia si quieres ganar.\n\n\nINCLUYE:\nJUEGO BÁSICO DE TICKET TO RIDE®: incluye el mapa de Norteamérica, seis personajes, siete locomotoras y seis vagones\n\n\nTICKET TO RIDE: PASE DE TEMPORADA 1 – ¡Consigue acceso inmediato a las primeras 10 expansiones creadas para Ticket to Ride: Europa, Países Nórdicos, India, San Francisco, Asia Legendaria, Suiza, Japón, Corazón de África, Alemania y Polonia, además de sus personajes y locomotoras!\n\nPAQUETE DE EXPANSIÓN DE TICKET TO RIDE: PENNSYLVANIA, ITALIA Y REINO UNIDO – ¡Desbloquea la expansión de Pensilvania y consigue las expansiones de Italia y Reino Unido tan pronto como salgan a la venta!\n\nPAQUETE DE BILLETES DE EUROPA 1912 Y PAQUETE DE BILLETES DE EE. UU. 1910 – ¡Añade nuevas cartas y modos de juego a Norteamérica y Europa!\n\nEste es el viaje definitivo: esto es «Ticket to Ride: Ultimate Edition». ¡Juega hoy mismo!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Consigue el juego básico de «Ticket to Ride», el Season Pass 1 y tres expansiones más con la Edición Definitiva!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Aventureros al Tren®: Edición Definitiva",
+        "nsuId": 70070000041777,
+        "numberOfPlayers": null,
+        "publisher": "Marmalade Game Studio",
+        "rating": 3,
+        "ratingContent": [
+            "Incluye compras"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/49b9133977f29412fcdc46ab2bf067d2a6cd37b2cc7f47682906448f5a94f0c8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7aeefd880db4704da11db186aff5b1bb2e213126917fe3eb159bf4a27cbc3ad9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ec37b4c1164e241bee725e2aab0dd313e628d3b6178eca945f1e0c312b2d761e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bc51acede8a790c5923b6e0b1a45adf0dd486b08092d71896851bef3be71c8a7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0e274e9ba364d747540df97a45592866e1b2f0a6c002b5d97215d125ebe2af6f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e5f7f50a9355712d78821aac6efbba611d27e490a1a5dc26a6d57294acdc7a95.jpg"
+        ],
+        "size": 2185232384,
+        "version": null
+    },
     "70070000041782": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73668006d7e0d1e69bf2cb6fb903b686b35b3ef8cf81c31b0d2666594a32c1dd.jpg",
         "category": null,
@@ -1517882,6 +1518796,38 @@
             "https://img-eshop.cdn.nintendo.net/i/709ca7df20330dc0d40b1a4dcaf50a1e18e4c7e2e2940437fe9aae49725e1b5f.jpg"
         ],
         "size": 3303014400,
+        "version": null
+    },
+    "70070000042190": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dc4e17d378d46f8065efcdb86b9654b51b2bbdefef44ec890edf7f83e8cbeb3f.jpg",
+        "category": null,
+        "description": "¿Alguna vez has deseado convertir una habitación pequeña en un refugio perfecto?\nEn Pocket Nook, diseñas espacios encantadores con un acogedor estilo pixel art: cambia la distribución, coloca los muebles y mantén todo ordenado y limpio.\n\n\nEmpieza con una habitación sencilla y conviértela en algo único. Coloca una cama, un escritorio o una planta: puedes girar y cambiar la posición de los objetos como quieras, ¡todo es flexible!\n\n\nNo hay necesidad de estresarse ni de apresurarse: tómate tu tiempo y disfruta del ambiente relajante de Pocket Nook, pero también prepárate para saborear las transformaciones del antes y el después.\n\nEste bundle incluye los DLC Summer Tiki Party, Halloween, Christmas, Cat & Dog y Fantasy.\n\nGráficos bonitos, opciones infinitas, mucha diversión: eso es lo que te espera en Pocket Nook, ¡todos son bienvenidos!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Construye el rincón de tus sueños, píxel a píxel!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Pocket Nook Ultimate Edition",
+        "nsuId": 70070000042190,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9ba0e644fcd6597d9057d46a524145db55c8cf46c38668c112e5e46fe85ee7ac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b1638d749a519244979821c765061c635d0f5087a9f5f966b359128e5853bd38.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/731ee9644919cdab2b0a48543e6ab7030436f80b4e291d756ecc523bb1f87c45.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/efaf4bc560cb42a295e45bbe87e53a8734e96065562fbbc5e394721f9f484422.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d35e235879ebc548e7cb7194ece9a19c18707a809ccb9969eb6510dbd2f0ee5d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4103ab9a7c11c991ae2f56e7da9380c42b2ab48ef8a59a8e20f0b9648096e286.jpg"
+        ],
+        "size": 430964736,
         "version": null
     },
     "70070000042195": {
@@ -1520091,6 +1521037,38 @@
         "size": 741343232,
         "version": null
     },
+    "70070000042649": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1f2481c9d9d76e40d5be72023ba21b5148eb0a8cf43f6237f407ab57afe9a68a.jpg",
+        "category": null,
+        "description": "Una vida tranquila comienza en un pueblo rodeado de naturaleza.\nPesca en ríos, lagos y mar cuando te apetezca.\nConoce a los vecinos y disfruta de un ambiente acogedor.\n\n¡Peaceful Fishing Story, el Tropical Island Pack y el Snowy Village Pack ya están disponibles juntos en un paquete!\n¡Disfruta de una tranquila vida de pesca!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Relájate y desconecta.\nDisfruta de una vida de pesca a tu ritmo.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Peaceful Fishing Story + Sun & Snow Pack Set",
+        "nsuId": 70070000042649,
+        "numberOfPlayers": null,
+        "publisher": "SAT-BOX",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7757e457a4b50be9f57c49adc53da2ca39edb5777bc0d826badb4195a30841d3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d136ec8912141d2066676be76bdf352637dd01942835eba19d5a2670fe984205.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f83f42bb8178570b8c58255645888ed91f867323b3ff7e961b978ccffd480b70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7c45807a3282ae60cd071680c5d67da26c8e1b42d65a7b30c46ba250a8f74074.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c4e39ab43f231a0911afe592341a180d975bd48d787de898b2e2730ada08ebeb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6ddfa2f152b8ea122beaa255e5d3892bdd095ce74a13f2c6a0088f54be98303d.jpg"
+        ],
+        "size": 455081984,
+        "version": null
+    },
     "70070000042661": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/966db78616b915cfcccbc3f54e4229714d44d893b4213ed5dde992a018f6b0a4.jpg",
         "category": null,
@@ -1520602,6 +1521580,33 @@
         "size": 930086912,
         "version": null
     },
+    "70070000042710": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/64f92b1f17bfb3a58839f8103fcba115f8fa627a1e8818700ec47d07a011b989.jpg",
+        "category": null,
+        "description": "[Contenido de la Edición Deluxe]\n ① Juego base “PixelHeroScramble Plus”\n ② “PixelHeroScramble Plus Digital ArtBook & Soundtrack”\n  Libro de arte digital (79 páginas)\n  Banda sonora (10 canciones + 1 versión alternativa)\n\nEste es un juego de tower defense de ruta fija donde despliegas una gran variedad de unidades para conquistar el campo de batalla. Dónde colocar a quién, si gastar monedas en mejoras o vender y reemplazar unidades... Dependiendo de tus elecciones, tus opciones tácticas se expanden infinitamente.\n\n◆ ¡Usa bien tus unidades!\nMás de 60 tipos de unidades se desbloquean a medida que avanzas en el juego.\nUnidades especializadas en defensa que pueden detener a múltiples enemigos, unidades que propagan alteraciones de estado, unidades que sobresalen en recuperación y apoyo de buffs, etc.\nLo más importante es evaluar la situación de la batalla y colocar las unidades adecuadas en los lugares correctos.\n\n◆ Enemigos en masa, jefes poderosos\nUn ejército masivo de unidades enemigas avanza, amenazando con cubrir el campo de batalla.\nAdemás, en etapas específicas, ¡descienden jefes gigantes con una presencia y un poder abrumadores!\n\n◆ Pixel art cuidadosamente elaborado que colorea el mundo\nDesde las unidades y enemigos que abarrotan el campo de batalla hasta el fondo y los detalles de la interfaz de usuario (UI), todo se expresa en pixel art unificado.\nClásico pero un tanto adorable, vale la pena ver el pixel art moviéndose por la pantalla.\n\n◆ \"Habilidades EX\" donde el tiempo determina tu destino\n¡Desata Habilidades EX en momentos cruciales, como atacar con meteoritos o defender con barreras!\nDado que cada habilidad tiene límites, como el número de usos, pensar cuándo usarlas es la clave para la victoria.\n\n◆ \"Objetos\" confiables para salvarte en un apuroEn situaciones en las que pienses: \"¡Puedo superar esto con solo un paso más...!\", utiliza objetos de apoyo de un solo uso.\nCon efectos poderosos como la recuperación de vida y ataques a todos los enemigos, incluso los principiantes en tower defense pueden disfrutar de la diversión de la estrategia sin estrés.\n\n◆ Ubicaciones diversas × Selección de dificultad\nÁreas urbanas bordeadas de edificios, exuberantes praderas, duros desiertos... Hay una gran variedad de áreas por recuperar.\nLa dificultad del escenario está disponible en tres niveles: \"Normal\", \"Difícil\" y \"Desafío\".\nEn \"Desafío\", hay reglas de restricción especiales, lo que te permite disfrutar de batallas desafiantes que preocuparán incluso a los jugadores experimentados.\n\n◆ ¡Recuperemos el territorio invadido con varias unidades!\nUn mundo de píxeles presentado con detalles abrumadores, y la euforia de desplegar unidades para conquistar.\n¡El juego de tower defense definitivo al que todos, desde principiantes hasta veteranos, pueden volverse adictos está aquí!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Intercepta las olas de píxeles con una variedad de unidades!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "PixelHeroScramble Plus Deluxe Edition",
+        "nsuId": 70070000042710,
+        "numberOfPlayers": null,
+        "publisher": "oneoreight",
+        "rating": 7,
+        "ratingContent": [
+            "Violencia leve"
+        ],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 485490688,
+        "version": null
+    },
     "70070000042751": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02cc5361360fd1699a196746b5d2b434ec60a52c22aca6c102eeae3a132a4be0.jpg",
         "category": null,
@@ -1520666,6 +1521671,40 @@
             "https://img-eshop.cdn.nintendo.net/i/f4203a5a9245a4bd9ac6d2bf21405c698e907df02dec348f850c49b8b767cc9c.jpg"
         ],
         "size": 1355808768,
+        "version": null
+    },
+    "70070000042783": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d46f49b395cde45d2557a7fc7fbd21b6b1207dbb2d2343cf8312fe877e1d8cfd.jpg",
+        "category": null,
+        "description": "Take on the challenge of surviving in a remote island wilderness and turn an unfamiliar environment into your own home. Gather resources, craft useful tools, build shelters, and explore new areas as you develop your survival skills and create your own path forward.\n\nThis bundle includes:\n1. Island Survive Simulator - Craft, Build, Grow\nExperience a challenging island survival adventure where every resource matters. Explore the environment, collect materials, craft essential items, and build a shelter to protect yourself from the dangers of the wilderness. Develop your equipment, expand your home, and discover new opportunities as you progress.\n\n2. Island Survive Simulator - Craft, Build, Grow: Adventure Starter Kit\nStart your adventure with a one-time pack of essential resources, including 9 Raw Fish, 15 Water Bottles, 15 Energy Bars, and 15 Antibiotics. A Spear will also be available near the spawn point, helping you prepare for the challenges of island survival.\n\nBuild your own survival strategy, explore the unknown, and transform a deserted island into a place you can call home. Every discovery brings new possibilities, and every step forward helps you shape your own survival experience.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore the unknown, gather resources, and create your own path to survival.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Island Survive Simulator - Craft, Build, Grow: Explorer’s Edition Bundle",
+        "nsuId": 70070000042783,
+        "numberOfPlayers": null,
+        "publisher": "Ana Raciula",
+        "rating": 16,
+        "ratingContent": [
+            "Violencia fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/332cff4ce8c6132866ab9b311fb45b86473d33aa31611f9315c2e612ee271d51.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8c634a1fe6b31e4ec852b540f0524ef034c74a2eb898a579f62c78b5bb430c1a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac3efa15bb6bee202ecb1d7fe865e5945e5bf10024a8d2f8a462a65d8e30be73.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f44182d4b564d132c5f466a89bf1e3aa1183ee119d69980c7bd39ba3a7bfeba0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/92d8097f507cacba6f9f4b08310ccca2f7b975ad088fa3f0c7c09d12013527b0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ebe8fb8fd54c52ad9b22ddc1e1101fcc230e9e80560031368bd8ca82168441dc.jpg"
+        ],
+        "size": 897581056,
         "version": null
     },
     "70070000042800": {
@@ -1520736,6 +1521775,104 @@
         "size": 4402970624,
         "version": null
     },
+    "70070000042859": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3c5019d222b9d94e693cd097d2a42f592707131a49296859bc4a9a09604bb8d7.jpg",
+        "category": null,
+        "description": "Step into the role of an elite sniper and embark on dangerous missions across diverse environments. Customize your weapons, master precision shooting, and use advanced equipment to eliminate targets and complete challenging operations.\n\nThis bundle includes:\n• The GhostX : Sniper Simulator (Tactical Shooting & Eliminator) – Experience intense sniper missions across urban streets, forests, and other challenging environments. Customize your weapons, use advanced scopes and vision systems, and take on dangerous targets in immersive operations.\n• DLC – Money Boost – Get 300,000 in-game money to support your campaign. Upgrade weapons, customize your arsenal, and manage your resources with additional funds at your disposal.\n\nTake aim, prepare your equipment, and experience an action-packed sniper adventure with greater freedom to develop your arsenal and tackle demanding missions.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Prepare your weapons, identify your targets, and execute every operation with precision.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The GhostX : Sniper Simulator (Tactical Shooting & Eliminator) - Sniper Warfare",
+        "nsuId": 70070000042859,
+        "numberOfPlayers": null,
+        "publisher": "GAMETOTOP.CC",
+        "rating": 16,
+        "ratingContent": [
+            "Violencia fuerte"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c6df197542f3f850d784cfb49792feacd38fbf1dc256823c4b72921d76e8498c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f6f7d0e79d9fb0e56f549871bcedd9c6a1b79a6778897a3c33c2c912999c73c0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/19e55bfc1c4f1c87208ac4406b9ce302a5e5db68146165d3c9286bcadd0fecf9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a589e762f291a0d999d599a2e5d977c79777c4214ce1e56332d962dcdc285fed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d30bb277ff79744d73621abbaa2f71545e7b525719e96c5ba70823bc5c79c9e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e0c29adc4d27ae8560496f7c1a8b6d122c2d06d5f07e9216f041e7b71ee51bdc.jpg"
+        ],
+        "size": 2234515456,
+        "version": null
+    },
+    "70070000042909": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0ae04ba06827306432758f41cb1ca218e2987d94071bff2e395fbc0b27db6ae0.jpg",
+        "category": null,
+        "description": "Take charge of your own roadside business and transform an abandoned gas station into a thriving destination. Manage daily operations, serve customers, maintain facilities, and make important decisions as you build your path to success.\n\nBundle Includes:\n- Gas Station Manager 2026 – Run your own gas station, refuel vehicles, manage the store, wash cars, maintain equipment, and expand your business. Take on different roles and turn a forgotten roadside stop into a successful enterprise.\n- Gas Station Manager 2026 –  Golden Road – Get an additional $3,000 in your in-game balance to support daily operations, purchase supplies, improve facilities, and invest in your gas station’s growth.\n\nBuild your business your way, make the most of your resources, and create a roadside station that keeps customers coming back!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Build your roadside business and turn every opportunity into success.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Gas Station Manager 2026: Roadside Magnate",
+        "nsuId": 70070000042909,
+        "numberOfPlayers": null,
+        "publisher": "Head A Games",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ecf7fe030be06e4db413f07980f4792df87e073459014d4fe947f99c58d6daf4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b16794d7167ffb274d503dc1ee589d02d501526e55e0c97fe9c8474b7a5fa53.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0b654d521c536ea0068d22335a2e44e82cb338c600a2035c2737472b14485b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0e759bca13f53e4a1fe754156cad78aec8dfa9585a971b9e6be03ffff15ed518.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d01aff870e25d84ecf86c5c314b4a8553308b86e125010d34203314252d737e0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbc67cb3272ab51359c634bc1dbe80622bc80d4685ced8bff23f62d0d65e6602.jpg"
+        ],
+        "size": 1984954368,
+        "version": null
+    },
+    "70070000042938": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/679d96509baa88778fa17b647e65485d4216aac58857d808d1cab8949a7502d8.jpg",
+        "category": null,
+        "description": "Reúne monedas de la suerte jugando a divertidos juegos festivos de Año Nuevo.\n¡Quien reúna más fortuna será coronado Maestro del Año Nuevo!\n\nCon un Joy-Con™ por jugador, hasta seis jugadores pueden unirse a la diversión.\n\n¡Sugoroku New Year's Party y el More New Year's Fun Pack ya están disponibles juntos en un paquete!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Pon a prueba tu suerte y tu ingenio en esta aventura llena de fortuna!¡ La Fiesta de Año Nuevo Sugoroku está llena de buena suerte!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Sugoroku New Year's Party + More New Year's Fun Set",
+        "nsuId": 70070000042938,
+        "numberOfPlayers": null,
+        "publisher": "SAT-BOX",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261228,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7e6d952712d6ec7cb295cba3ed29fa9225041d5fe6dd823d9ecf2245be8dd9ad.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/48214a6fdc8852713206c226b3e9618b9cd3f0ed0764674b91245b91b0a448cd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6b9285bb8ac9aab00ef9f3a32d6391a9867e2c0e83ce13c9b2214b69652da019.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a65c611eda61f5a9496d0ada500cc2d63fda10e514bdd7b535a58cc731acc30d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/33aa3626f7d65d751c42de94c437a8bbd49ae45977019ad5915f602f6e48f5a8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a0c6beb71a049939b37f9bb15b3003b046cdba00c35ba0f50ad7bc1bf464dd8.jpg"
+        ],
+        "size": 715128832,
+        "version": null
+    },
     "70070000042951": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/363b54523f69790437900fda4ba36a0931d008cf40e07022276365ac530b74ef.jpg",
         "category": null,
@@ -1520802,6 +1521939,40 @@
             "https://img-eshop.cdn.nintendo.net/i/f028118cfe80fa57c93fcc62060e3f8e3a55b77874e36653839cf58baeaff3ef.jpg"
         ],
         "size": 109051904,
+        "version": null
+    },
+    "70070000042955": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21021b64e7400a944d5d94178369497d4339acf46d51f152cc50be54d6a534ce.jpg",
+        "category": null,
+        "description": "Cuidado - ahí fuera es un mundo de hot-dogs contra hot-dogs. Así que lucha a muerte y empújalos a todos hasta que tus enemigos chorreen Sangre de Tomate!!\n\nCon esta edición desbloquearás:\n- un nuevo escenario Trapdoor en cada modo multijugador local.\n- nuevo nivel Láser en cada modo multijugador local!\n\nEste no es lugar para hacer amigos. Escapa de una muerte inminente, encuentra el lugar seguro y empuja a otras salchichas hacia el rayo mortal!\n\nSuelta para hacer headbanging y empujar las salchichas enemigas contra los obstáculos de la batalla de salchichas, como herramientas afiladas, fregaderos de cocina, fuego de jardín o fuera de la encimera hacia su perdición. La ciudad está abarrotada y tenemos que vaciarla! Intenta empujarlos a todos, lucha y haz trizas esas salchichas!\n\nNo olvides tu baile de la victoria \"hot-diggity-dog\" al final de cada nivel de batalla de salchichas! Asegúrate de convertirte en la salchicha más grande de la ciudad!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Una batalla épica de salchichas hasta la última gota de ketchup, para hasta 4 jugadores y 20 bots!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Sausage Wars: Hazard Edition",
+        "nsuId": 70070000042955,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 12,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b724cfe3c26b4dd736d161b4b1b21b565101ab1fdbfaf4224f8f8ed4186c4d0d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/497588a243b75b2959b1ac65c912b0e425e094c8a78176e5b8997767aff55b20.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d87e49b9e0c57c47b96bd55f478705cd5ed1e6cec26dfce046414abccf1c0f26.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/227dccecc69e5e6bd1467b4e38f06e51b40477726044dd542037a6c50a956bff.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/09c0515c24296e4010b31f009eceaf3cc58eaeae1f61950bebd4e760f24650d4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/971d0148261cb969335bdbe247ac69bec2fc9208e4c129e888c0648408ec46e1.jpg"
+        ],
+        "size": 550502400,
         "version": null
     },
     "70070000043317": {

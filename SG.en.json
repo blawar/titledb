@@ -57650,7 +57650,7 @@
             "https://img-eshop.cdn.nintendo.net/i/c6c0ad6b5ec752dbf5ed3646a07f4768b83fa45abbdc05990a875867f317b55a.jpg",
             "https://img-eshop.cdn.nintendo.net/i/2b0ce1fa37b23813f8618d22a56f117aa9fb9a161a7e6d508be8e8c88d01f1f0.jpg"
         ],
-        "size": 417333248,
+        "size": 480247808,
         "version": null
     },
     "70010000141402": {
@@ -95968,19 +95968,21 @@
         "version": null
     },
     "70050000076146": {
-        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01741b5ebc547b23a6bdab3582f1cbbf4bdd9b3954432f281fc694607ae978d7.jpg",
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7a963d302c86315190780cbdb45d734c92f28d362f80c27c4bdec861bfdcf81.jpg",
         "category": null,
-        "description": "To be released within 2026",
+        "description": "Experience one of Voyager’s most memorable stories in the Year of Hell DLC, a standalone mini-campaign that puts Voyager to the ultimate survival test.\n\nGameplay\nTrue to the famous episode, Year of Hell is all about pure survival, damage control and tough decisions:\n-Start at the top, watch it burn: Start with a highly advanced Voyager, then manage and survive as it slowly falls to pieces under your command.\n-Permanent ship destruction: The Krenim don’t pull punches. Bulkheads shatter, crew members die, and entire decks are permanently lost. Adapt to shrinking building space, dismantle non-essentials, and figure out how to operate a dying ship with fewer resources by the day.\n-Heroes WILL die: The question isn't if, but how many. Year of Hell isn’t about pulling off a miracle where everyone walks away - it’s about how many bodies you can drag across the finish line.\n\nNPC ships:\n-Enemies: Krenim Patrol Ship, Krenim Science Vessel, Krenim Warship, and Annorax’s Time Ship\n-Potential allies: Mawasi Cruiser and Nihydron Warship (can be recruited depending on player choices and the active timeline branch - in another timeline, players might encounter these exact same species as enemies!)\n\n\nNote: Base game required. Owners of the Expansion Pass already own this content.",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
-        "id": null,
-        "ids": [],
+        "id": "040076E025B47005",
+        "ids": [
+            "040076E025B47005"
+        ],
         "intro": null,
         "isDemo": false,
         "key": null,
         "languages": null,
-        "name": "Star Trek: Voyager - Across the Unknown - DLC 4",
+        "name": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
         "nsuId": 70050000076146,
         "numberOfPlayers": null,
         "publisher": "Daedalic Entertainment",
@@ -95989,7 +95991,14 @@
         "region": null,
         "releaseDate": 20261231,
         "rightsId": null,
-        "screenshots": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/db4b22ebf0750f4ee87de0f17d11a3d4c061ba2b3586643f48b51182f5f9b56a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c7321d551c5991985611b365f4499dd9a3ffb5b5fc161c1175a908524d8b415.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20e7d14e218830e90e23346c76a9297df95aefda9fdecd98e3c09fdf7f65e146.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c020489bb7e670733e6a0691c568dccc3b04c1fe0f741629fa399bae53f087be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/42882d2891bccf109ec741f50a75dc764f8d5cbd28bf683ac844a2449b975c34.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee365e7692601befefcda0ad2366dbe370d307c60e5538569f38f37bad9e938d.jpg"
+        ],
         "size": 0,
         "version": null
     },
@@ -119559,7 +119568,7 @@
     "70070000038495": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/955d12f69b8e2fce3ae2dfd47b0aceaf212adc528ffad0bb4015f7edc7dbb3d9.jpg",
         "category": null,
-        "description": "Embark on an epic Star Trek: Voyager – Across the Unknown journey with the Captain’s Collection.\n\nThe Deluxe Edition of the base game plus four DLCs: The Captain’s Collection contains every piece of content there is at launch and in the Expansion Pass. Every storyline, scenario, character, ship or technology!\n\nContains:\n-Star Trek: Voyager – Across the Unknown\n-Star Trek: Voyager – Across the Unknown Deluxe DLC\n-Star Trek: Voyager – Across the Unknown Expansion Pass\n\nStar Trek: Voyager – Across the Unknown - DLC 4 - To be released within 2026",
+        "description": "Embark on an epic Star Trek: Voyager – Across the Unknown journey with the Captain’s Collection.\n\nThe Deluxe Edition of the base game plus four DLCs: The Captain’s Collection contains every piece of content there is at launch and in the Expansion Pass. Every storyline, scenario, character, ship or technology!\n\nContains:\n-Star Trek: Voyager – Across the Unknown\n-Star Trek: Voyager – Across the Unknown Deluxe DLC\n-Star Trek: Voyager – Across the Unknown Expansion Pass",
         "developer": null,
         "frontBoxArt": null,
         "iconUrl": null,
