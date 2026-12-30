@@ -641888,6 +641888,48 @@
         "size": 357564416,
         "version": null
     },
+    "70010000140194": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/17c37ce9a16cd6a1e96cc9803bbc33826c680acf395ae129fc8f67ab6267bca0.jpg",
+        "category": [
+            "Adventure"
+        ],
+        "description": "In DISCOPUP, you're a seal eager to party, making your way to the most famous nightclub in the city: DiscoPup. However, tonight, the bouncer is only letting dogs in. How will you make it past him?\n\nCOSTUMES! Find the right accessories and combine them in such a way that will make you look just like any other party dog. Put your fashion sense to the test against DiscoPup's bouncer.\n\nMEET QUIRKY CHARACTERS! A mouse that speaks in tiny words. A suspicious wolf granny. A cowboy puppy with a big plastic on his paw. A mind-reading ferret. They all have something to say and they might help you in your search for the perfect dog costume.\n\nBut you only have so much TIME... DiscoPup closes its doors at 2:00 a.m. Whatever you do, make sure it brings you closer to your goal. Investigate and figure out which actions are worth your time. The best night of your life depends on it.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1917cb1a920d3d91bc69d4cf2e905d3a3a37b557895eaafaf223e1c54492927e.jpg",
+        "id": "01001D502A962000",
+        "intro": "DISCOPUP is a mystery game about a seal who wants to sneak inside a dogs-only party. Explore the city and meet shady characters as your search for the perfect dog costume.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en",
+            "es"
+        ],
+        "name": "DISCOPUP",
+        "nsuId": 70010000140194,
+        "numberOfPlayers": 1,
+        "publisher": "Parry Mechanics",
+        "rating": 17,
+        "ratingContent": [
+            "Drug Reference",
+            "Mild Violence",
+            "Strong Language",
+            "Suggestive Themes"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/795a38aea870dd0c7c09cae366c0b705b59e3ceb295b7ba62d26d2c280df5487.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d8b9790a8a7156f42487546dd4570c52125157dd89403addc796c20d0f517f5e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/be8fb4009a98a3c9c51a89bedcb9853fb81df3493e8d3b20ebfb21ab99995e12.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69d63d990529fbb0d3a3dbe6651a708eebee6f8cb2347699996a07cdee1642dc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f7b0f8656e95583599ac35b8e3c4643c1bc7eae91094b993e26ab7a7956bc12e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8dba665a068e89130c2d9e61331cea5bc5e1ac94f22364631147e0118b0f965f.jpg"
+        ],
+        "size": 850395136,
+        "version": null
+    },
     "70010000140197": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2043ab2044804634dd4f9e109dcaf0ab79c032e47b1018738029292c7ec580cb.jpg",
         "category": [
@@ -644974,6 +645016,98 @@
             "https://img-eshop.cdn.nintendo.net/i/0e05c5c58d6d14526a64b8b0f2f21b19060674fed7be33598cbdcfb9801c2bd1.jpg"
         ],
         "size": 284164096,
+        "version": null
+    },
+    "70010000141310": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2962f706b79312e0e63abd9646439058260bb30d28f5079ca2258409b25b32e6.jpg",
+        "category": [
+            "Lifestyle",
+            "Simulation",
+            "Communication",
+            "Utility"
+        ],
+        "description": "The first snow fell overnight, and the snowmen in town woke up as gorgeous anime girls. Each one is shaped by a different side of winter, and each one is colder than the last.\n\nThe Blizzard, the Icicle, the Frost Queen and many more. Every girl is a perfect storm of attitude, and none of them is waiting for you. You’ll have to earn every smile.\n\nEvery conversation counts. Say the right thing and she thaws a little. Say the wrong thing and the door freezes shut. Between scenes, text her through the in-game chat and keep the spark alive.\n\nOne teases you until you slip. One won’t even look your way. One is pure sweetness until you cross her. Another needs a full storm of effort just to say hello.\n\nFrozen lakes, snowy rooftops and warm cabins set the stage for every date.\n\nBut winter doesn’t last forever. When the thaw comes, every chance melts with it.\n\n\nFEATURES:\n\n● A WINTER FULL OF COLD-HEARTED BEAUTIES: Every girl is a different kind of winter, from sharp as an icicle to wild as a blizzard.\n\n● DIALOGUE CHOICES THAT MATTER: The right words warm her up. The wrong ones leave you out in the cold.\n\n● AFFINITY SYSTEM: Build the bond, unlock dates and intimate scenes. The colder she starts, the sweeter the payoff.\n\n● EXCLUSIVE GALLERY IMAGES: Unlock illustrations as you get closer. Every girl hides her own story.\n\n● MULTIPLE ENDINGS: Each route plays out differently, and not every one ends in a kiss.\n\n● 30 DAYS BEFORE THE THAW: The clock is ticking. Every wasted day closes a route for good.\n\n\nCold girls. Real stakes. Thirty days on the clock.\nAre you the one who makes her melt?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e0aad08e4b0614a4708c261b5afad15e73382df935ec795ce77c67f1d48c33bb.jpg",
+        "id": "0100EA702AD44000",
+        "intro": "Cold as ice until you get close.\nOne kiss and she melts.\nCan you win her before the snow is gone?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Snowman Girlfriend: She Melts When You Kiss Her",
+        "nsuId": 70010000141310,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Suggestive Themes"
+        ],
+        "region": null,
+        "releaseDate": 20270105,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8235b9b73eb1e55a181e5e60df5c949bd91201655d55fc664108c1c061d9bbff.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dca1c668b7691c0b8bcab7895f199d649201d454ad3cc29cda9913c5408527a5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b087e37da75c4131a3c68caa54cf3a912ff8d9d4588cce3e7bbd2a46dd550cf3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ece07976b5964506f9cd8e2fc1fce691e82dd1ad6d5453b6e717e546cd42ca2a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e934877124c0a765d7094f222dcccce64635b0dc9c29e412f84a6f98ca580514.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed0d9aa4580e8a38a8f2771e700a2aa577612580e8039170d143783b0c838a49.jpg"
+        ],
+        "size": 955252736,
+        "version": null
+    },
+    "70010000141316": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8f782d84cd774633a876008af3ca56cbd6f600dccc32c5232d44abc366f01246.jpg",
+        "category": [
+            "Lifestyle",
+            "Simulation",
+            "Communication",
+            "Adventure"
+        ],
+        "description": "One snowy night, the snowmen across town came to life as stunning anime boys. Built from snow and silence, they’ve never known what it feels like to be warm. You might be the first.\n\nThe Frost Prince, the Blizzard, the Snow Angel and many more. Each one carries a different kind of cold, and each one is hiding something softer underneath.\n\nEvery choice you make matters. Reach him and the ice starts to crack. Push too hard and he shuts you out. Between scenes, message him through the in-game chat and see who he is when nobody’s watching.\n\nOne keeps everyone at arm’s length. One flirts like it’s a game he can’t lose. One is gentle but afraid of getting too close. Another runs hot and cold in the same breath.\n\nMoonlit ice rinks, quiet snowfields and fireside nights set the stage for every date.\n\nBut spring is coming. When the snow is gone, so is your chance.\n\n\nFEATURES:\n\n● A WINTER OF BOYS WORTH WARMING UP: A roster full of frozen hearts, each with his own reason to keep you out.\n\n● DIALOGUE CHOICES THAT MATTER: Say the right thing and he opens up. Get it wrong and the ice gets thicker.\n\n● AFFINITY SYSTEM: Earn his trust, unlock dates and intimate moments. The harder the conquest, the deeper the reward.\n\n● EXCLUSIVE GALLERY IMAGES: Unlock illustrations as your bond grows. Every boy has a hidden side to discover.\n\n● MULTIPLE ENDINGS: Every route is its own story, and not all of them end in romance.\n\n● 30 DAYS BEFORE THE THAW: Winter won’t wait. Let a day slip and a route closes forever.\n\n\nCold boys. Warm hearts. Thirty days to reach them.\nWhich one will melt for you?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b8546f4ecdc60a9653e3945da0c03c15a3e348459be2596c3b8a701361db26d2.jpg",
+        "id": "010005A02AD46000",
+        "intro": "He’s frozen solid until you get close.\nFind the warmth under the ice before winter ends.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Snowman Boyfriend: He Melts When You Kiss Him",
+        "nsuId": 70010000141316,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Suggestive Themes"
+        ],
+        "region": null,
+        "releaseDate": 20270105,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/47f7deaf73cb9f7aa97ebb882f7f1957f0d47d4a1f6cf6d4e6f97b63ccf4a003.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f79af48e94c3cabe2f53d9f1742464bdf4ddace78b3c75e6e66eade5868e47fc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9b4e3edb9ac6ee1f19f1d3b1061f7f2e076e31a17e4a849913be932c4a8015d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ab9fdafb99a51a9fe06da9a5d885617e6853e48e5a7131e2eadb7d97c526bd6b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0045f45604af813ded90c1df0d6e083554e00cf6f7460cabb6d10d3bb7cea124.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/da96cb8b473a71d14b82957ec01e0b763ae1ee54085bc65839bc69d96e386380.jpg"
+        ],
+        "size": 955252736,
         "version": null
     },
     "70010000141328": {
@@ -649556,6 +649690,56 @@
             "https://img-eshop.cdn.nintendo.net/i/7fd41667231aa7d7462c71ce85015fca6b512602fdb579232ff65b0cc30a0d88.jpg"
         ],
         "size": 340787200,
+        "version": null
+    },
+    "70010000145321": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8efb1b82c8b45340369b1bb6b261c06e3833f3d1ef06a406a452520ca5311f5b.jpg",
+        "category": [
+            "Puzzle",
+            "Board Game",
+            "Education",
+            "Arcade"
+        ],
+        "description": "Meet 44 brand-new Brainrot characters in a colorful memory adventure!\nWith over 1,000 levels, voiced characters and boards of up to 84 cards, there's plenty to discover.\nPut your observation, concentration and quick thinking to the test.\n\nHow to play：\nTurn over two cards to reveal their characters.\nMatching characters make a pair.\nIf they differ, the cards turn face down again.\nRemember their positions and find every pair before time runs out.\nAs you progress, tackle bigger boards, varied layouts and shorter time limits.\nPlan your moves and keep your focus to beat the toughest puzzles!\n\nFeatures：\n• Over 1,000 Challenging levels：\nExplore a campaign packed with increasingly challenging memory puzzles.\n• All New 44 Brainrot voiced characters：\nDiscover unusual artwork, memorable names and audio that lets you hear each character's name.\n• Up to 84 cards：\nTest your memory with boards of up to 42 pairs.\n• Randomized puzzles：\nShuffled cards and randomly selected characters bring fresh challenges to every attempt.\n• Timed challenges：\nFind every pair before the countdown ends.\n• Three-star ratings：\nEarn up to three stars based on your remaining time.\nReplay levels to improve your results.\n• Online leaderboards：\nCompete worldwide on separate boards for accumulated scores and total stars earned.\n• Character gallery：\nUnlock characters, check your lifetime match counts and listen to their names.\n• Saved progress：\nKeep your completed levels, best star ratings, accumulated scores and character discoveries.\n• Professional music：\nEnjoy a rotating soundtrack of professionally produced music.\n• Adjustable settings：\nSet music, sound effects and optional vibration to suit you.\n• Touch and controller support：\nPlay with touchscreen controls or compatible controllers.\n• Language options：\nEnjoy the interface in several supported languages.\n\nWhy this game is for you：\n• Easy to learn, challenging to master：\nSimple rules lead to puzzles that test your memory, focus and strategy.\n• Collect all 44 new Brainrot characters：\nDiscover quirky favourites, unlock their gallery entries and track your matches.\n• Compete worldwide：\nClimb the score and star leaderboards and aim for the top!\n• Fresh challenges every time：\nNew character selections and shuffled cards keep each attempt exciting.\nReturn to earlier levels to improve your results and earn more stars.\n\nReady to match the madness?\nFlip cards, discover hilarious characters and build your collection!\nOver 1,000 levels.\n44 characters.\nThousands of matches.\nCan you remember them all?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c227cc750f210111b1d39347dde52458df3ab5d641c296dd0072f85966428add.jpg",
+        "id": "010016502B790000",
+        "intro": "Spot the Twins. Collect the Brainrots! Let the Giggles Begin!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "pt",
+            "de",
+            "it",
+            "nl",
+            "ru",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Brainrot : Card Match 4",
+        "nsuId": 70010000145321,
+        "numberOfPlayers": 1,
+        "publisher": "Max Interactive Studio",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/314853d0be8e4c3aaf9647c9306635c5ae1efdb7d7ff64cce3e4c4203b33a6f8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/208fe7d32ca3ccec446127d2060c2c38e36c074944db82d59dbd4571cfff2835.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/85c3d061bf46a13dbb6c5c8f0d231ae5374fcc652b4114880f72b92856aaaa8c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2b8c40827e6fb6ef973f856149b89141f6fc0c0483b920410fdd6736fbd2596b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0cf5c8bb272dee5a184bcb3d3f98b329f980c89a9e8303379409da672ba423f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/24d91f4c26cace6c7ed309e5792d1734692bab609c507148a217551a780ef9ef.jpg"
+        ],
+        "size": 547356672,
         "version": null
     },
     "70030000000042": {
@@ -1139375,6 +1139559,73 @@
         "size": 455081984,
         "version": null
     },
+    "70070000042658": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/30e8369550d6b1ee3be54389f83272e2c2c998f83c943880db71a0da973b6fcb.jpg",
+        "category": null,
+        "description": "Step into a pastel paradise where creativity meets comfort. In Cozy Tiny Home, every item tells a story - from soft cushions and glowing lamps to shelves packed with memories. Whether you’re decorating a snug study, a sunny living room, or a peaceful bedroom, each space becomes your own cozy retreat filled with charm, color, and serenity.\n\n\nRelax and express yourself through endless decorating possibilities. Combine cute furniture, cheerful plants, and playful accessories to make your dream home come alive with warmth and personality. With cuddly cats, curious bunnies, and plenty of smiles, every moment feels like a cozy hug!\n\nThis bundle includes the Retro Disco DLC.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Welcome to Cozy Tiny Home, a warm and heart-melting decorating game where you can design the most adorable spaces imaginable - and fill them with sweet animal friends!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Cozy Tiny Home Retro Disco Collection",
+        "nsuId": 70070000042658,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1b71c87bd8940f47f956d1e0ff095a71a47493497d6e9c0c4b280e4500ce1e8e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b6e50a0d24c7cf5050a8a6c8c83eb33a717d36d956b724884b51e866a02edacd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fecd0a944663d62eabd1235f596a90b3498585cb98ddca0ac57c2db02a1ce7f8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b46c3dd31d0e288c8a40103a3ebd86a36a12cb0d67029f096783dbb38a6d9ad3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd30fc06bba6867352709aa703d14f92fc0bed92467b0bc9c05f503a131892aa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d46bafbd181cac95507d34e22ff0bca6cca3cb11d2ef567041faf3220bde4bb7.jpg"
+        ],
+        "size": 1151336448,
+        "version": null
+    },
+    "70070000042659": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1b6941ee09d39338578f1d6e7f0d9eaf934d4ce017afe4e9153f4d2b002d2dd9.jpg",
+        "category": null,
+        "description": "Pick your favorite\n\nChoose one of the heros and challenge other players in this family-friendly version of Chess. Thanks to the cartoony graphics, this variation can be enyojed by people of all ages.\n\nHone your skills\n\nIf you want to improve on your own, try out one of five difficulty options and play with an NPC. Find your favorite opening and improve with every game. If you are looking for a real challenge try out the expert mode.\n\nThis bundle includes the Rainforest Chessboard DLC.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Prepare for loads of fun with this cartoon version of the most popular board game in the world.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Family Chess Rainforest Pack",
+        "nsuId": 70070000042659,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 6,
+        "ratingContent": [
+            "Mild Fantasy Violence",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/69e0551806429b859882b6c49bfe121fede12c3abf9e9916ec069eb41cf10306.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a6827f78820b8d4cc314532ef5dda45c886e8a83b9718e2c6650963ec305b80c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d868ac1902fce6a7b8c16d4d9a11aa16cac9b5a7be1b9e7a7bb33ca4b9e35e01.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27f7c42121f61042ea2fa89053d913f3fad3c3b18b06bd79ecb41921cfc7c450.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/209ea9b04cb05b953ac16193bbc14edcf5a08191a1d57669b8b5cdd97c4e7087.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/444e208dbf595b135332fa502fb4ed58119084953848a5e4f28c26da8f215dbc.jpg"
+        ],
+        "size": 1641021440,
+        "version": null
+    },
     "70070000042660": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/966db78616b915cfcccbc3f54e4229714d44d893b4213ed5dde992a018f6b0a4.jpg",
         "category": null,
@@ -1139987,6 +1140238,41 @@
         "size": 1355808768,
         "version": null
     },
+    "70070000042782": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d46f49b395cde45d2557a7fc7fbd21b6b1207dbb2d2343cf8312fe877e1d8cfd.jpg",
+        "category": null,
+        "description": "Take on the challenge of surviving in a remote island wilderness and turn an unfamiliar environment into your own home. Gather resources, craft useful tools, build shelters, and explore new areas as you develop your survival skills and create your own path forward.\n\nThis bundle includes:\n1. Island Survive Simulator - Craft, Build, Grow\nExperience a challenging island survival adventure where every resource matters. Explore the environment, collect materials, craft essential items, and build a shelter to protect yourself from the dangers of the wilderness. Develop your equipment, expand your home, and discover new opportunities as you progress.\n\n2. Island Survive Simulator - Craft, Build, Grow: Adventure Starter Kit\nStart your adventure with a one-time pack of essential resources, including 9 Raw Fish, 15 Water Bottles, 15 Energy Bars, and 15 Antibiotics. A Spear will also be available near the spawn point, helping you prepare for the challenges of island survival.\n\nBuild your own survival strategy, explore the unknown, and transform a deserted island into a place you can call home. Every discovery brings new possibilities, and every step forward helps you shape your own survival experience.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore the unknown, gather resources, and create your own path to survival.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Island Survive Simulator - Craft, Build, Grow: Explorer’s Edition Bundle",
+        "nsuId": 70070000042782,
+        "numberOfPlayers": null,
+        "publisher": "Ana Raciula",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/332cff4ce8c6132866ab9b311fb45b86473d33aa31611f9315c2e612ee271d51.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8c634a1fe6b31e4ec852b540f0524ef034c74a2eb898a579f62c78b5bb430c1a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac3efa15bb6bee202ecb1d7fe865e5945e5bf10024a8d2f8a462a65d8e30be73.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f44182d4b564d132c5f466a89bf1e3aa1183ee119d69980c7bd39ba3a7bfeba0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/92d8097f507cacba6f9f4b08310ccca2f7b975ad088fa3f0c7c09d12013527b0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ebe8fb8fd54c52ad9b22ddc1e1101fcc230e9e80560031368bd8ca82168441dc.jpg"
+        ],
+        "size": 897581056,
+        "version": null
+    },
     "70070000042801": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/257291bceb72eee92a61cc40105c025596234b9ab1f23ec62dac39b86fa99cdc.jpg",
         "category": null,
@@ -1140055,6 +1140341,73 @@
         "size": 4402970624,
         "version": null
     },
+    "70070000042862": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3c5019d222b9d94e693cd097d2a42f592707131a49296859bc4a9a09604bb8d7.jpg",
+        "category": null,
+        "description": "Step into the role of an elite sniper and embark on dangerous missions across diverse environments. Customize your weapons, master precision shooting, and use advanced equipment to eliminate targets and complete challenging operations.\n\nThis bundle includes:\n• The GhostX : Sniper Simulator (Tactical Shooting & Eliminator) – Experience intense sniper missions across urban streets, forests, and other challenging environments. Customize your weapons, use advanced scopes and vision systems, and take on dangerous targets in immersive operations.\n• DLC – Money Boost – Get 300,000 in-game money to support your campaign. Upgrade weapons, customize your arsenal, and manage your resources with additional funds at your disposal.\n\nTake aim, prepare your equipment, and experience an action-packed sniper adventure with greater freedom to develop your arsenal and tackle demanding missions.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Prepare your weapons, identify your targets, and execute every operation with precision.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "The GhostX : Sniper Simulator (Tactical Shooting & Eliminator) - Sniper Warfare",
+        "nsuId": 70070000042862,
+        "numberOfPlayers": null,
+        "publisher": "GAMETOTOP.CC",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c6df197542f3f850d784cfb49792feacd38fbf1dc256823c4b72921d76e8498c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f6f7d0e79d9fb0e56f549871bcedd9c6a1b79a6778897a3c33c2c912999c73c0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/19e55bfc1c4f1c87208ac4406b9ce302a5e5db68146165d3c9286bcadd0fecf9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a589e762f291a0d999d599a2e5d977c79777c4214ce1e56332d962dcdc285fed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d30bb277ff79744d73621abbaa2f71545e7b525719e96c5ba70823bc5c79c9e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e0c29adc4d27ae8560496f7c1a8b6d122c2d06d5f07e9216f041e7b71ee51bdc.jpg"
+        ],
+        "size": 2234515456,
+        "version": null
+    },
+    "70070000042910": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0ae04ba06827306432758f41cb1ca218e2987d94071bff2e395fbc0b27db6ae0.jpg",
+        "category": null,
+        "description": "Take charge of your own roadside business and transform an abandoned gas station into a thriving destination. Manage daily operations, serve customers, maintain facilities, and make important decisions as you build your path to success.\n\nBundle Includes:\n- Gas Station Manager 2026 – Run your own gas station, refuel vehicles, manage the store, wash cars, maintain equipment, and expand your business. Take on different roles and turn a forgotten roadside stop into a successful enterprise.\n- Gas Station Manager 2026 –  Golden Road – Get an additional $3,000 in your in-game balance to support daily operations, purchase supplies, improve facilities, and invest in your gas station’s growth.\n\nBuild your business your way, make the most of your resources, and create a roadside station that keeps customers coming back!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Build your roadside business and turn every opportunity into success.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Gas Station Manager 2026: Roadside Magnate",
+        "nsuId": 70070000042910,
+        "numberOfPlayers": null,
+        "publisher": "Head A Games",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/ecf7fe030be06e4db413f07980f4792df87e073459014d4fe947f99c58d6daf4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b16794d7167ffb274d503dc1ee589d02d501526e55e0c97fe9c8474b7a5fa53.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0b654d521c536ea0068d22335a2e44e82cb338c600a2035c2737472b14485b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0e759bca13f53e4a1fe754156cad78aec8dfa9585a971b9e6be03ffff15ed518.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d01aff870e25d84ecf86c5c314b4a8553308b86e125010d34203314252d737e0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbc67cb3272ab51359c634bc1dbe80622bc80d4685ced8bff23f62d0d65e6602.jpg"
+        ],
+        "size": 1984954368,
+        "version": null
+    },
     "70070000042937": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/679d96509baa88778fa17b647e65485d4216aac58857d808d1cab8949a7502d8.jpg",
         "category": null,
@@ -1140119,6 +1140472,42 @@
             "https://img-eshop.cdn.nintendo.net/i/f028118cfe80fa57c93fcc62060e3f8e3a55b77874e36653839cf58baeaff3ef.jpg"
         ],
         "size": 109051904,
+        "version": null
+    },
+    "70070000042954": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21021b64e7400a944d5d94178369497d4339acf46d51f152cc50be54d6a534ce.jpg",
+        "category": null,
+        "description": "Careful - it’s a hot-dog-eat-hot-dog world out there. So fight to the death and push them all till your enemies are oozing Tomato Blood!!\n\nWith this edition you will unlock:\n- new Trapdoor stage in each local multiplayer mode!\n- new Laser stage in each local multiplayer mode!\n\nThis is no place to make friends. Escape from imminent death, trigger the trapdoors and watch them fall into the toxic soup!\n\nRelease to head-bang and push enemy sausages into sausage wars battle obstacles like sharp tools, kitchen sinks, garden fire, or off the counter to their doom. The crowded city is overcrowded and we need to empty it! Try to push them all, fight and smash those sausages to smithereens!\n\nDon’t forget your hot-diggity-dog victory dance at the end of each sausage wars battle level! Make sure you become the biggest wiener in town!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "An Epic Sausage Battle till the last drop of ketchup for up to 4 Players and 20 Bots!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Sausage Wars: Hazard Edition",
+        "nsuId": 70070000042954,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Crude Humor",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261229,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b724cfe3c26b4dd736d161b4b1b21b565101ab1fdbfaf4224f8f8ed4186c4d0d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/497588a243b75b2959b1ac65c912b0e425e094c8a78176e5b8997767aff55b20.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d87e49b9e0c57c47b96bd55f478705cd5ed1e6cec26dfce046414abccf1c0f26.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/227dccecc69e5e6bd1467b4e38f06e51b40477726044dd542037a6c50a956bff.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/09c0515c24296e4010b31f009eceaf3cc58eaeae1f61950bebd4e760f24650d4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/971d0148261cb969335bdbe247ac69bec2fc9208e4c129e888c0648408ec46e1.jpg"
+        ],
+        "size": 550502400,
         "version": null
     },
     "70070000042956": {
