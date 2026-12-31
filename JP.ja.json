@@ -695432,6 +695432,90 @@
         "size": 355467264,
         "version": null
     },
+    "70010000137112": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/60b5d94de386fcb66727e99a7f1495bd5c0b92e3f1de9ffbbfe02979ddfa5547.jpg",
+        "category": [
+            "アーケード",
+            "アクション"
+        ],
+        "description": "「功夫大君」は1984年にセイブ開発から発売されたアクションゲームです。\nプレイヤー1がチェン、プレイヤー2がキンポーとなり、ステージ内のドアをノックしてアイテムを出現させ、ペアを作っていきましょう。すべてのアイテムでペアを作ることができれば、金の卵が出現してステージクリアになります。\n道中ではキント雲を呼び出して階層を移動したり、天馬に変身して城に向かったりと、様々なアクションシーンが楽しめます。\n\n「アーケードアーカイブス」シリーズは、アーケードゲームの名作を忠実に再現することをコンセプトに開発をしています。\nゲームの難易度などの様々なゲーム設定を変更したり、当時のブラウン管テレビの雰囲気を再現することもできます。またオンラインランキングで世界中のプレイヤーとスコアを競ったりすることもできます。\n一時代を築いた名作をぜひお楽しみください。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/475cfb47cf415c553ab22d16ae315c6c989b748e8568114a3bb079782ad381a2.jpg",
+        "id": "0100D2302A220000",
+        "intro": "スリルと興奮の連続！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "アーケードアーカイブス 功夫大君",
+        "nsuId": 70010000137112,
+        "numberOfPlayers": 2,
+        "publisher": "ハムスター",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/106c9f7e1eeda4aa00ca03940df676a3dec542f22eb422bbd23cfe8cbda6b458.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4e458b40075d7228421be2ee9acc99a4a804f636f667992ddc9fbe64a92b5601.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/975e4d7baa5cff760c60cf0939fc1c8dab92955dad296a308f8315a08911767f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b423a7ffe911785d8ff9d6514439ae68c69fe5cb4f6df16ab36d6f16d65b5a7d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/654400112ff59973a7b8fab05bcc5181ce743817505d1e39035003e4bbbe8115.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1ed7f64c5164a293ee94af9f48a5aa0292a8f0a07a39cc305b617c47d7151fc3.jpg"
+        ],
+        "size": 116391936,
+        "version": null
+    },
+    "70010000137118": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/195245771cb4df8564be5deb12306dc9efcb6465be679e6afd7a067a3227b99c.jpg",
+        "category": [
+            "アーケード",
+            "アクション"
+        ],
+        "description": "「功夫大君」は1984年にセイブ開発から発売されたアクションゲームです。\nプレイヤー1がチェン、プレイヤー2がキンポーとなり、ステージ内のドアをノックしてアイテムを出現させ、ペアを作っていきましょう。すべてのアイテムでペアを作ることができれば、金の卵が出現してステージクリアになります。\n道中ではキント雲を呼び出して階層を移動したり、天馬に変身して城に向かったりと、様々なアクションシーンが楽しめます。\n\n「アーケードアーカイブス」シリーズは、アーケードゲームの名作を忠実に再現することをコンセプトに開発をしています。ゲームの難易度や画面などの設定機能や、巻き戻し、連射、複数のセーブスロットなど便利な機能も実装されています。またオンラインランキングで世界中のプレイヤーとスコアを競ったりすることもできます。\n「アーケードアーカイブス2」には、「アーケードアーカイブス」に収録されている「オリジナルモード」、「ハイスコアモード」、「キャラバンモード」に加え、「タイムアタックモード」が新しいモードとして追加されています。「タイムアタックモード」は、ゲームをクリアするまでの時間を競います。獲得したスコアは関係なく、いかに早くゲームをクリアするかを競うモードです。またVRRに対応し、これまでよりもオリジナルのアーケードゲームに近い挙動を再現することができるようになりました。\n\n一時代を築いたアーケードゲームの名作を、「アーケードアーカイブス」シリーズでぜひお楽しみください。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/24861c5d409aac2402bfd31bd57fe76a9b1bc0769bcc31944277f85bde1d6080.jpg",
+        "id": "04002EB02A222000",
+        "intro": "スリルと興奮の連続！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "アーケードアーカイブス2 功夫大君",
+        "nsuId": 70010000137118,
+        "numberOfPlayers": 2,
+        "publisher": "ハムスター",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/10cd04d98952e89d4fabd2d01e6c5e5bc77569058a5b594e43ffb1a320bacc73.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad0ab23efcbf5085764ef95771260e7c9d8e3e98e8efcbd5badada081d4ce526.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/352c0b21b3cdb4e97b1998734dffafef88eaa8579cb9e9d26b5420e1a18f7f58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b407bc30aa06f468d97d2106165fb5896ddc6f2a8b1a19d8b3cca5d9e7704b70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad1493c6a9b9f7e59aad33b061bde9b7eeadd4ba518a7b3cdffd9a36710625a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/738afb02bce5d86fae60fb4860eff34146cc7376a33af3d58d0c20fc285a8afb.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137130": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d5a593b4bc39b496ecbd9b263bc0072fce299149cc1def99b4efaf537cc5e25.jpg",
         "category": [
@@ -704009,7 +704093,7 @@
             "https://img-eshop.cdn.nintendo.net/i/b35a40f33d033b5bd581f2d40b86f11f515f9cf7a8aefbf85e32e693c29d93b7.jpg",
             "https://img-eshop.cdn.nintendo.net/i/336eeeeb18a5b0978e1238e1d15b8a654131ad8bc916ec2cbb8e9301be6c3d86.jpg"
         ],
-        "size": 2153775104,
+        "size": 2286944256,
         "version": null
     },
     "70010000140009": {
@@ -1352887,6 +1352971,38 @@
         "size": 634388480,
         "version": null
     },
+    "70070000043013": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0e3ba667d5748a2db0e1b1a3084941e2bf4b07567f610b6eba3d8ed22b3ca85c.jpg",
+        "category": null,
+        "description": "※このバンドルに含まれるコンテンツには単品販売もございます。重複購入にご注意ください。\n\n自分だけのトレーディングカードビジネスを始め、小さなショップをコレクターたちの楽園に変えましょう。レアカードを発見し、ワクワクするブースターパックを開封し、お客様に対応しながら、個性あふれるショップを作り上げましょう。\n\nこのバンドルの内容：\n1. CARD SHOP GAME STORE - TCG SIMULATOR\n自分だけのトレーディングカードショップを経営し、コレクションカードの売買やブースターパックの開封、お客様との交渉を楽しみながら、ビジネスを成功するカードショップへと成長させましょう。\n\n2. CARD SHOP GAME STORE - TCG SIMULATOR: Skybound\n新しいスカイボックスでショップの周囲の景観を一新し、トレーディングカードショップにこれまでとは違ったビジュアルの雰囲気を加えましょう。\n\n理想のカードショップを作り、価値あるコレクションアイテムを発見し、新鮮なビジュアル体験を楽しみながら、トレーディングカード帝国を築き上げましょう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "トレーディングカード帝国を築き、コレクターに愛されるショップを作りましょう。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "CARD SHOP GAME STORE - TCG SIMULATOR: Collector’s Journey",
+        "nsuId": 70070000043013,
+        "numberOfPlayers": null,
+        "publisher": "VRCFORGE STUDIOS",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/72cbbd3ca47fcf69e266984626e0416f47508b023564638a3b40e7917bffeb1c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6328b19d954ac368f36ee77427c17ea21112d64cfb969f7b942da9931fc242e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/602e92fd595ab5bff5ad8414826aec6d3dee5ca0e86727cbd59b1bb380b866a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/093f9241fd7bf6522c9e9c28ac2eb4308b47dab4fbb5ee4ca6e9c1dc0f9ff91b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ddee37c486c77cb8459e69faff80a0fd9e717ec818fbaec701e33f200391ce9d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3dc3f20a35bf61c6cbcca6e1b4df0a0cd77fe8afd0c74df79d700fef4fd3585b.jpg"
+        ],
+        "size": 1181745152,
+        "version": null
+    },
     "70070000043066": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5ddcf5b9d2ec659c4a5d6b6b25bf479ec3929d4584ecbf32ce7c2d65dc49a94b.jpg",
         "category": null,
@@ -1353185,6 +1353301,104 @@
         "size": 1643118592,
         "version": null
     },
+    "70070000043161": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c05bbc6d25c465ca37d52371e00c8a4cc18631812376eaed219f3506c71d17bb.jpg",
+        "category": null,
+        "description": "※このバンドルに含まれるコンテンツには単品販売もございます。重複購入にご注意ください。\n\nチームワーク、信頼、連携が成功の鍵となる、エキサイティングな協力型アドベンチャーに出発しよう。難易度の高い環境を探索し、危険な障害物を乗り越え、協力してパズルを解きながら、道中に隠された新たな驚きを発見しよう。\n\nこのバンドルには以下が含まれます：\n1. Chained Up Together: Co-Op Duo\n友達とチームを組み、鎖の仕組みを使いこなし、難しい障害物を乗り越えながら、危険な環境で生き残るために協力しよう。\n\n2. Chained Up Together: Co-Op Duo – Mythic Guardian\nステージ中央の岩の上で休む、堂々としたドラゴンを発見しよう。時折空へと飛び立ち、お気に入りの場所へ戻ってくる姿を眺めよう。\n\n力を合わせて新たな景色を探索し、冒険に加わる魅力的な新要素とともに、協力プレイの旅をさらに思い出深いものにしよう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "すべての旅を、新たな発見につながるチャンスにしよう。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Chained Up Together: Co-Op Duo – Wings of Wonder",
+        "nsuId": 70070000043161,
+        "numberOfPlayers": null,
+        "publisher": "Corina Machidon",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e9db417896118621977cef38c663558274e84c5a545e59795bbf3da96e73df34.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3203b1a9fd7caeaf6f67aa24763d8615f3a248322060aec2626d3dd39b240061.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39cba4202ee737c0ae7f46dcefec73e721535d88cc4d54866dc4e3276acec093.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9a564ef8d7136675e7423f99b6ceef078f4bb76a2ecc1175794fba90e0c5b284.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ede3d05a1bd184830f900b19b1e7c9816e69cc732d8e92f1cf528a06502f537e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fa655ec3ea32c719075bc806713328d4fca0b099ddc71df112b1fd31a588dfe8.jpg"
+        ],
+        "size": 670040064,
+        "version": null
+    },
+    "70070000043163": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ea7ca8334c9d0a11724e79f25e920b1f71597b78198be919ad39650b935242ec.jpg",
+        "category": null,
+        "description": "※このバンドルに含まれるコンテンツには単品販売もございます。重複購入にご注意ください。\n\nハンドルを握り、エクストリームドライビング、迫力満点のスタント、そして難易度の高いコースが待ち受ける刺激的な世界を体験しよう。車両コレクションを増やし、大胆なジャンプをマスターして、ドライビングスキルの限界に挑戦しよう。\n\nこのバンドルには以下が含まれます：\n1. Car Stunt Hero Simulator 2025 - エキサイティングなスタント環境を探索し、驚異的なジャンプを決め、難易度の高いコースを攻略して、ハンドルさばきの腕前を証明しよう。\n2. Car Stunt Hero Simulator 2025: Stunt Garage - カーショップを通じてAlrine MK4とFurry GK90を無料でガレージに追加し、ドライビングアドベンチャーで使用できる2台の追加車両を楽しもう。\n\nガレージを充実させ、新たなドライビングの可能性を発見し、さらに多彩な車両であらゆるスタントチャレンジに挑もう。コースに出る準備を整えて、すべてのドライブを忘れられない体験にしよう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "スピード、迫力満点のジャンプ、そして忘れられないドライビングチャレンジの世界を楽しもう。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Car Stunt Hero Simulator 2025: Turbo Legends",
+        "nsuId": 70070000043163,
+        "numberOfPlayers": null,
+        "publisher": "VRCFORGE STUDIOS",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/5737d8e0ecabaeb8089c568c60da418f5270fc8520f93e3b1c3a3f77fbf2f143.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8e4eeb7483a7adf5eb61f008738be87623ca8a3802d5fbfb65221e946b2cfe0d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e60c5d0a9647c7d8069bcf3fc11db797091b6498680610502973202aa199af3a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5805da24491d83bda3d7964c7c1764fdd68dd834826c6da02751d85736417ae6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/69154b608531fa596123ffcbd0bd415ebcd887d8e75f35b320e01477e72a6f06.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/31e33d139164595e4e2eee08ea5b3f069f4b3a7334cfc948c668ca72b1b0eb38.jpg"
+        ],
+        "size": 2325741568,
+        "version": null
+    },
+    "70070000043174": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ddac6c04a9a955146af5aa68de9cbd0efe5816f7f61e28678eb3b0428c73f35d.jpg",
+        "category": null,
+        "description": "※このバンドルに含まれるコンテンツには単品販売もございます。重複購入にご注意ください。\n\n危険と緊張感、そしてスリリングな遭遇が待ち受ける神秘的な荒野へ足を踏み入れよう。森の奥深くを探索し、奇妙な足跡をたどり、影に潜む伝説の生物との対決に備えよう。\n\nこのバンドルには以下が含まれます：\n1. Bigfoot Hunting – 広大な森を探索し、ビッグフットの痕跡を追い、物資を集め、サバイバルツールを活用しながら、緊迫感あふれる狩猟アドベンチャーで予期せぬ危険に立ち向かおう。\n2. Bigfoot Hunting: Forest Survivor – キャラクターの最大体力を50ポイント増加させ、危険な遭遇から生き延びる可能性を高めよう。\n\n荒野へと踏み込み、サバイバルスキルを試し、森の奥深くに隠された秘密を解き明かそう。警戒を怠らず、狩りの準備を整えて、この遭遇を生き延びられるか確かめよう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "未知の世界に備え、森の小道の先に何が待ち受けているのかを発見しよう。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Bigfoot Hunting: Beyond the Hunt",
+        "nsuId": 70070000043174,
+        "numberOfPlayers": null,
+        "publisher": "VRCFORGE STUDIOS",
+        "rating": 16,
+        "ratingContent": [
+            "激しい暴力"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c313ba5ed7abdac7d0935ab37ab6d47d3c29cd995c942a816e0a1d7466c3ca3a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7e7365f81f2dcd103d51ba87eff9567875e78178d0396312a11d8f29264a8570.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ac023432993243d543ada18e71e8bc49b519354fc3257ec5f5fc70b58ebcb733.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee5a60872c4b67efd58dd20518b8dcd6f1a360f573864d731dda8bf1ff2a576c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ec86590efed2a9f019df50e9ffa76bc3e5c082171fddf6bfcb16aef5afb205d8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a53d586d8b1ee30ae5c09214793aba3bea35eb59fec2a652deba179d3d8c269e.jpg"
+        ],
+        "size": 1946157056,
+        "version": null
+    },
     "70070000043178": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/75da57c37054878bf11bca93211e7a1e78391307470ab145ae340eaf5b6d41dd.jpg",
         "category": null,
@@ -1353471,6 +1353685,38 @@
             "https://img-eshop.cdn.nintendo.net/i/476f0cebf4590a4b1cf36a2f40cff1f16886c4a4a55e0692fdf4742e9f32861c.jpg"
         ],
         "size": 2156920832,
+        "version": null
+    },
+    "70070000043252": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/37815cfab1a7eb4e5aa5de225eb7d347e5b0393e59316183cc69cbd66cd5f169.jpg",
+        "category": null,
+        "description": "すべてのコースに新たなサプライズが待ち受け、すべてのレースが自分の実力を証明するチャンスとなる、楽しいレース体験に備えよう。タイミングを見極め、バランスを保ちながら、動く足場や予想外の仕掛けが満載のカラフルな障害物コースを進もう。\n\nこのバンドルには以下が含まれます：\n1. FALL BUDDIES\nハイスピードな障害物レースに参加し、動く障害物を避け、足場を飛び越えながら、難易度が徐々に上がるステージでAIのライバルたちと競い合おう。\n\n2. FALL BUDDIES – School Boy Skin Pack\n新しいSchool Boyスキンでキャラクターの見た目を一新し、すべてのレースにスクールスタイルを取り入れよう。\n\nあらゆる障害物を乗り越え、予測不能なアクションを楽しみ、すべてのレースを忘れられない冒険にしよう！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "ハチャメチャなレースに飛び込み、手ごわい障害物を乗り越え、予想外の瞬間を楽しもう。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "FALL BUDDIES – Back to School Bundle",
+        "nsuId": 70070000043252,
+        "numberOfPlayers": null,
+        "publisher": "CONSANN REAL ESTATE",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c9f981eaf0aab43225b29a3f5c833ac38feaa71f30b704ddfee1c3915d880096.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dcfc905ccc2e050c903a8d7c2d92af93563e270ef448733af99d065ddbf75658.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/276e64b6cadb42e697b4c1623148e6869f76cd702d423cb79a7a064139445ebb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/db3bd676bc73f0ebd5367e41076f7fe69ee0763eb3675bd8d8db52f22f1de889.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/16cfc8b5014c19d70cd7efa002b0b3c9679112d2d2bdb59d27a825ab32069915.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b64a57c4ecdb4baddc25d56c43e66ed9061fc02c15dc71c3100da1dff771b960.jpg"
+        ],
+        "size": 691011584,
         "version": null
     },
     "70070000043257": {

@@ -461046,6 +461046,90 @@
         "size": 355467264,
         "version": null
     },
+    "70010000137113": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f1959684f83d9107c53c6b938167d81addc2f89be0cdbd0166b093802790f4c4.jpg",
+        "category": [
+            "街機",
+            "動作"
+        ],
+        "description": "《KUNG-FU TAIKUN》是SEIBU KAIHATSU於1984年發行的動作遊戲。\n玩家1操控CHEN，玩家2操控KIMPO。敲擊關卡中的各扇門，以揭露道具並將其配對。將所有道具配對成功後，便會出現一枚金蛋，從而通關。\n途中，玩家可體驗各式各樣的動作場景，例如召喚「金雲」（Kinto-un）在不同層級間移動，或是變身為翼馬朝城堡進發。\n\n“Arcade Archives”系列忠實再現了許多經典的Arcade傑作。\n玩家可以改變各種遊戲設置，例如遊戲難度，並且還可以重現那時的街機顯示設置的氛圍。 玩家也可以通過高分來與世界各地的選手展開競爭。\n請欣賞成就一代電子遊戲的傑作。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c5207580cb1f09c14c00c4ad38256f13712a8339522c9650d2c1f592e007e7fc.jpg",
+        "id": "0100D2302A220000",
+        "intro": "刺激與興奮喜層出不窮！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives KUNG-FU TAIKUN",
+        "nsuId": 70010000137113,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/106c9f7e1eeda4aa00ca03940df676a3dec542f22eb422bbd23cfe8cbda6b458.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4e458b40075d7228421be2ee9acc99a4a804f636f667992ddc9fbe64a92b5601.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/975e4d7baa5cff760c60cf0939fc1c8dab92955dad296a308f8315a08911767f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b423a7ffe911785d8ff9d6514439ae68c69fe5cb4f6df16ab36d6f16d65b5a7d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/654400112ff59973a7b8fab05bcc5181ce743817505d1e39035003e4bbbe8115.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1ed7f64c5164a293ee94af9f48a5aa0292a8f0a07a39cc305b617c47d7151fc3.jpg"
+        ],
+        "size": 116391936,
+        "version": null
+    },
+    "70010000137119": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1352e258ca894c70ace0d9ad66be7aec3f42df9bb7ed0f92a81f36712a50bba7.jpg",
+        "category": [
+            "街機",
+            "動作"
+        ],
+        "description": "《KUNG-FU TAIKUN》是SEIBU KAIHATSU於1984年發行的動作遊戲。\n玩家1操控CHEN，玩家2操控KIMPO。敲擊關卡中的各扇門，以揭露道具並將其配對。將所有道具配對成功後，便會出現一枚金蛋，從而通關。\n途中，玩家可體驗各式各樣的動作場景，例如召喚「金雲」（Kinto-un）在不同層級間移動，或是變身為翼馬朝城堡進發。\n\n「Arcade Archives」系列以忠實重現經典街機遊戲為理念開發，並搭載便利功能如難度與畫面設定、倒帶、連發及多重存檔槽。玩家還能透過線上排行榜與全球玩家競逐最高分。\n《Arcade Archives 2》在《ORIGINAL MODE》、《HI SCORE MODE》、《CARAVAN MODE》等Arcade Archives系列既有模式基礎上，新增「TIME ATTACK MODE」模式。在「TIME ATTACK MODE」中，玩家將不計分數，全力競速通關。本作更支援VRR（可變刷新率）技術，使遊戲體驗更貼近原始街機感受。\n敬請透過「Arcade Archives」系列，重溫這些定義時代的經典街機遊戲！",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3355095adebd01fd6fd24ba20aafc0dbbc769b4b9654988d87e7b5f7b3a6b9bd.jpg",
+        "id": "04002EB02A222000",
+        "intro": "刺激與興奮喜層出不窮！",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 KUNG-FU TAIKUN",
+        "nsuId": 70010000137119,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/10cd04d98952e89d4fabd2d01e6c5e5bc77569058a5b594e43ffb1a320bacc73.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad0ab23efcbf5085764ef95771260e7c9d8e3e98e8efcbd5badada081d4ce526.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/352c0b21b3cdb4e97b1998734dffafef88eaa8579cb9e9d26b5420e1a18f7f58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b407bc30aa06f468d97d2106165fb5896ddc6f2a8b1a19d8b3cca5d9e7704b70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad1493c6a9b9f7e59aad33b061bde9b7eeadd4ba518a7b3cdffd9a36710625a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/738afb02bce5d86fae60fb4860eff34146cc7376a33af3d58d0c20fc285a8afb.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137162": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b44fadab8a5df24ca0c92e53a06fb6470b694b3121e4e7d16ec4ada1afb1b15.jpg",
         "category": [
@@ -469223,7 +469307,7 @@
             "https://img-eshop.cdn.nintendo.net/i/b35a40f33d033b5bd581f2d40b86f11f515f9cf7a8aefbf85e32e693c29d93b7.jpg",
             "https://img-eshop.cdn.nintendo.net/i/336eeeeb18a5b0978e1238e1d15b8a654131ad8bc916ec2cbb8e9301be6c3d86.jpg"
         ],
-        "size": 2153775104,
+        "size": 2286944256,
         "version": null
     },
     "70010000140010": {

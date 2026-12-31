@@ -893625,6 +893625,49 @@
         "size": 197132288,
         "version": null
     },
+    "70010000137707": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f4efbd979b69efd93d68f6fa161d52a9d0c27e96e97adc8715099c637bf6b813.jpg",
+        "category": [
+            "Action",
+            "Party",
+            "Communication",
+            "Arcade"
+        ],
+        "description": "Night after night, a farming couple in Japan's peaceful mountains faces some unexpected visitors… vicious monkeys?!\n\nSARU WARS is a co-op mouse action game for Nintendo Switch™ 2, designed exclusively for two players. Each player moves one Joy-Con™ 2 controller like a mouse. Your first mission: protect your precious vegetable patch for seven days!\n\nOne console. Two players.\nDetach the left and right Joy-Con™ 2 controllers, and you're ready. No additional controllers needed. Play on the big screen in TV mode at home, or in tabletop mode when you're out. Just ask, \"Want to play?\" It's easy to get someone to join in.\n\nCall out to each other and chase off the monkeys!\nBy day, split the work: harvest vegetables and set up electric fences for the night. After dark, monkeys come for your veggies. Some throw stones; others drop beehives. Watch out: sometimes even a huge bear shows up!\n\nBop the monkeys with your paper fans to send them back to the forest. If all your veggies get stolen, it's game over.\n\nFacing a tough boss monkey? \"Ready, set… go!\" Bop it at the same time to land a Team Hit! Each player can use a firecracker just once per night. Make it count! If you get knocked out, your partner can help you right back up!\n\nNew ways to play starting at Level 2\nProtect your patch for seven days to reach Level 2. New items you use together open up fresh ways to play. Climb the World Rankings and become the world's top monkey-chasing team!\n\nFrom the developer\nI moved to Okutama, deep in Tokyo's mountains. Now I spend my days growing vegetables and chasing off monkeys with firecrackers and electric fences. This game grew out of that experience (though I don't use a paper fan myself!).\n\nThe monkeys are just trying to survive in the mountains, too. That's why, in the game, you send them back to the forest instead of hurting them.\n\nI also wanted to make a game my child (who's in elementary school) and I could enjoy together, chatting as we play. So I designed it to get players talking naturally.\n\n\"I'll harvest. Can you handle the electric fences?\" Splitting the work.\n\"Ready, set… go!\" Moving in sync.\n\"I'll use a firecracker next!\" Planning your timing.\n\"Help!\" \"Hang on!\" Calling out in a pinch.\n\nWhether you're a parent and child or a pair of friends, I hope you'll feel a little closer after playing together.\n\nTonight, the monkeys are back. Call out to each other and defend your patch to the end!\nSARU WARS!\n\n* This game is for two players only and cannot be played alone.\n* Two players can play using one Nintendo Switch™ 2 console and the Joy-Con™ 2 (L) and (R) controllers included with it.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6e503202e88868a2262917ecd4c837f22fa9bbb4c16cd543b65abcdb257bf432.jpg",
+        "id": "0400C8C02A45A000",
+        "intro": "Farm by day. Bop monkeys away with paper fans by night!\nShare the Joy-Con™ 2 controllers and jump into co-op.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "SARU WARS: 2-Player Co-op Mouse Action",
+        "nsuId": 70010000137707,
+        "numberOfPlayers": 2,
+        "publisher": "GIFT TEN INDUSTRY",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c1bb2c8b13915cf000372fda129ac2c42f59261291059ca217423ad085d6459b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c8c1fed2c62e91881461fa227fc7c2591208f3093883f62ce9d65d6384b2c11.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e475bee3269ccc4efc60e3db8fd45b38b0665ba54336cf55cb774549d7b50993.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/94f2132621e7b6b51119d9828fe0452a273a06e4a38941750140a6393161d768.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27ec5779edb702c37b04a5cbb15b724b78fd28dc08550cd66f4d23ca47f6ebf6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0def6b91367e0b0c7b441f285a26552ad9fb6ee76134238c4e94eaa75765aa0a.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137763": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e6d2e15ff3617d6d962ae13afcb2265b9999b026f7cb31b8940e8bfcf303c7cd.jpg",
         "category": [
@@ -899778,7 +899821,7 @@
         "name": "Knock 'Em Dead! Halloween Carnival Party",
         "nsuId": 70010000139632,
         "numberOfPlayers": 2,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 6,
         "ratingContent": [
             "Mild Fantasy Violence"
@@ -900592,7 +900635,7 @@
             "https://img-eshop.cdn.nintendo.net/i/b35a40f33d033b5bd581f2d40b86f11f515f9cf7a8aefbf85e32e693c29d93b7.jpg",
             "https://img-eshop.cdn.nintendo.net/i/336eeeeb18a5b0978e1238e1d15b8a654131ad8bc916ec2cbb8e9301be6c3d86.jpg"
         ],
-        "size": 2153775104,
+        "size": 2286944256,
         "version": null
     },
     "70010000140019": {
@@ -904395,7 +904438,7 @@
         "name": "Halloween Jigsaw: 365 Spooky Puzzles",
         "nsuId": 70010000141363,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 6,
         "ratingContent": null,
         "region": null,
@@ -907427,7 +907470,7 @@
         "name": "Karaoke Party 2: Animal Sing & Dance",
         "nsuId": 70010000142909,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 6,
         "ratingContent": null,
         "region": null,
@@ -908388,7 +908431,7 @@
         "name": "Christmas Jigsaw: 365 Santa & Holiday Puzzles",
         "nsuId": 70010000144163,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 6,
         "ratingContent": null,
         "region": null,
@@ -1569688,6 +1569731,41 @@
         "size": 897581056,
         "version": null
     },
+    "70070000042793": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5ddcf5b9d2ec659c4a5d6b6b25bf479ec3929d4584ecbf32ce7c2d65dc49a94b.jpg",
+        "category": null,
+        "description": "Enter intense combat scenarios and put your skills to the test in a series of challenging missions. Explore diverse environments, master different weapons, and adapt your approach to every encounter. Stay focused, make quick decisions, and prove yourself on the battlefield.\n\nThis bundle includes:\n1. Call of Glory – Critical Warfare\nExperience an action-packed first-person shooter featuring diverse combat maps, realistic weapon mechanics, and a wide arsenal of firearms. Take on challenging missions and fight your way through intense encounters.\n\n2. Call of Glory - Critical Warfare: Tactical Assault Weapon Pack\nExpand your weapon selection with the Barrett, M4, and Vector. Add new options to your arsenal and explore different ways to approach combat.\n\nGet ready for action with an expanded combat experience. Choose your equipment, master your weapons, and take on every mission with confidence.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore diverse battlefields and put your combat skills to the test.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Call of Glory - Critical Warfare: Tactical Assault Bundle",
+        "nsuId": 70070000042793,
+        "numberOfPlayers": null,
+        "publisher": "Ana Raciula",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d72c989d0205fbdc2d7152e6ccd0ac1a6f885876456dd14579f2a98b3b71a7ab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0c9f4fa94a7e76b147740badaa752591aab2d14a2015116e04edf621cd7089f4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1e79344df7e559353e9e4c9b486e4ac4b2747020e1045ee9dce3f56a8ff28b67.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/893ff44683146f479b09b129c7fc83a7179304fda1bd30f8f6e359e8a03375e7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d479aa6013b23d73ba78f0179f83eb922349970ad946463143f70267e7243c7e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/28572c1f91fea4376db08349011174dca100fbd755e1af1d56a786a5d3c88116.jpg"
+        ],
+        "size": 2447376384,
+        "version": null
+    },
     "70070000042801": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/257291bceb72eee92a61cc40105c025596234b9ab1f23ec62dac39b86fa99cdc.jpg",
         "category": null,
@@ -1569858,6 +1569936,41 @@
         "size": 1984954368,
         "version": null
     },
+    "70070000042918": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/64074d8126be5b74a55826a3d9e3547c2aa7fbbea52d16fdcec483cbc47c3fa4.jpg",
+        "category": null,
+        "description": "Enter a prehistoric world where survival depends on your instincts, adaptability, and strength. Explore dangerous environments, grow into powerful dinosaurs, and experience an ancient wilderness filled with challenges and opportunities.\n\nBundle Includes:\n1. Dinosaur Survival Simulator - Prehistoric RPG (Base Game): Experience life as a dinosaur in a vast prehistoric world. Explore forests, plains, waterfalls, and volcanic regions while hunting, completing missions, and developing your abilities. Adapt to changing conditions, overcome dangerous encounters, and grow stronger as you fight to survive in the age of colossal beasts.\n\n2. Dinosaur Survival Simulator - Prehistoric RPG: Primal World: Enjoy refreshed food visuals throughout your prehistoric adventure. Fish and fruit feature updated textures, while meat receives a redesigned model and texture, adding visual variety to the resources you encounter during survival.\n\nAdapt, grow, and prove your strength in an environment where only the strongest survive.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore the prehistoric wilderness and experience survival in a world ruled by dinosaurs.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Dinosaur Survival Simulator - Prehistoric RPG – Age of Giants",
+        "nsuId": 70070000042918,
+        "numberOfPlayers": null,
+        "publisher": "Play Games",
+        "rating": 13,
+        "ratingContent": [
+            "Blood",
+            "Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/85c04360e9d6cdb76f26765b142b605bda5cff41554f35a8d51d2f64077297f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b26d62b8c64589f73cbf13422608391da89f03908bdfeebd7b343447d2b7d37a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7ff646790cee5dbdffbe288d3f8dc7469e65e5170f7256f1a99a1da9a69e914a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2f414e561198d2c5b6cbbcdbdaa7ce15ded189015029d3dd487ac873049c12bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e40f68a51dc3b8a7b0087a523f3ae0e8f016a2399e95ab613b8539baa3c54ba5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cb566785994fca61ebb6ec56e72920bf2f656b00eefc2af5abd1c65714b72311.jpg"
+        ],
+        "size": 1211105280,
+        "version": null
+    },
     "70070000042937": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/679d96509baa88778fa17b647e65485d4216aac58857d808d1cab8949a7502d8.jpg",
         "category": null,
@@ -1569988,6 +1570101,72 @@
             "https://img-eshop.cdn.nintendo.net/i/7eb494a54965898100a8d7247990bac4dca9f8a31582978b7548e52f95a0f5e2.jpg",
             "https://img-eshop.cdn.nintendo.net/i/da3d38ec526f890863413896ce74371a0d1bafaa8612cfebdf7ea06189173f30.jpg",
             "https://img-eshop.cdn.nintendo.net/i/b67e247a779c951dcc14b692d22dde48a0d38104f1d3028cb9b679dcea8420e5.jpg"
+        ],
+        "size": 632291328,
+        "version": null
+    },
+    "70070000042960": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8ef079a61b76fe67c7ae155820700149949beeab03f2523fbf2196014144c597.jpg",
+        "category": null,
+        "description": "THINK YOU KNOW THE WORLD? PROVE IT!\nWelcome to Geo Book, an engaging geography game that turns exploring the world into a fun adventure! Travel across continents, discover fascinating places, challenge your memory and put your geographical knowledge to the test through a variety of exciting mini-games.\n\n9 GAME MODES, COUNTLESS CHALLENGES\nGeo Book offers unique game modes, each bringing a different twist to your journey around the globe. Explore the world in World Tour, put your skills to the test in Guess the Country, organize treasures in Souvenir Sort and experience even more geographical challenges in Take Me Somewhere, World Puzzle, Match the Flag, Passport Please, Higher or Lower, and Pin It. From famous landmarks and national flags to capitals, populations and surprising geographical facts, every challenge offers something new to discover!\n\nWORLDWIDE EDITION - 750 TICKETS INCLUDED\nWith more Tickets in your in-game supply, you can keep your geography adventure going as you explore the world and test your knowledge!\n\nFROM BEGINNER TO MR. WORLDWIDE\nEvery great explorer starts somewhere! Earn points, improve your skills and progress through 30 unlockable ranks. Begin your journey as a Baby, rise through titles such as Traveler, Explorer, Scholar, Expert or Master and work your way toward the ultimate achievement: Mr. Worldwide!\n\nCHALLENGE YOURSELF AND COMPETE\nTake on timed challenges, aim for higher scores and climb the leaderboards. Join Daily and Weekly Challenges for new opportunities to prove your skills or jump into Practice Mode to sharpen your geographical knowledge at your own pace. Whether you're a curious beginner or a seasoned geography expert, Geo Book offers a rewarding journey filled with discoveries, challenges and milestones.\n\nFEATURES:\n- 9 game modes offering a variety of fun geography challenges featuring countries, flags, capitals, cities, landmarks and more\n- Online leaderboards to compete for the highest scores\n- Practice Mode to learn, explore and improve at your own pace\n- Additional 750 Tickets to earn ranks in each game mode, improve your scores and climb the online leaderboards\n- 30 unlockable ranks to progress through, from Baby to Mr. Worldwide\n- Daily and Weekly Challenges to keep your geographical skills sharp\n- Colorful visuals and intuitive gameplay that make exploring the world fun and accessible\n- Fun for all skill levels, from curious newcomers to geography enthusiasts\n\nYour journey around the world starts here. Open your Geo Book and prove you've got what it takes to become a geography legend!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore the world with 750 Tickets included!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Geo Book: Worldwide Edition",
+        "nsuId": 70070000042960,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 6,
+        "ratingContent": [
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7f17eb7bcf900ecc9db847f15e29814722d7c99d0c26b4b572eaeda377316362.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3c499f548e8f6ef4ac5a5f7bec752e672c7515f68e4a1c3769685d3f18408413.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6e13832fa235da0002bb10cbea4e2aebbfad6f433d1b159d38a6661fd10137e6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/12edfd059f928cb227ec322c7c6083ddf867e230fdffe1b0b3200f407d40c610.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ecb55dd76e5117bb5aca61ad84c810ae0af061291f13ad1a90b6ff4699a67dba.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f0ff3315d4e29790c729bfe2d93736c098907383c508e1dfff653c99f00ca1b8.jpg"
+        ],
+        "size": 295698432,
+        "version": null
+    },
+    "70070000042987": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6b922627f54686524e3950329b366f9e57cf73bd70afdb8906a90761b85dccdb.jpg",
+        "category": null,
+        "description": "Embark on an underground adventure filled with valuable discoveries, mysterious artifacts, and endless excavation possibilities. Dig deeper, improve your tools, and uncover secrets buried beneath the earth.\n\nBundle Includes:\n1. Digging A Hole 2025 -  Explore underground layers, discover unique artifacts, sell valuable finds, and upgrade your equipment to dig deeper and reveal ancient secrets.\n\n2. Digging A Hole 2025: Coin Fortune  - Get 1,000 in-game coins to support your excavation journey. Purchase equipment, upgrade your tools, and enhance your exploration progress with additional resources.\n\nUncover hidden treasures, expand your excavation capabilities, and discover what lies beneath the surface in an exciting underground adventure.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Dig deeper, discover hidden treasures, and uncover the mysteries buried beneath the earth.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Digging A Hole 2025: The Lost Depths",
+        "nsuId": 70070000042987,
+        "numberOfPlayers": null,
+        "publisher": "Global Games Publisher",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/23bbc432d7342490f9665aae2a556059449b67371895c732085af4cfba53c503.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7dfb0367cf7e87b0a4d746b615aaf6768a36ae5dbc30d4e2e173514adc9196ee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/077b1af061880a76b21a79af799e84d1a3cf5d808def3ca0992933584f6781b8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cdfd91a186a0d36fa41fe2e474eb6ea26d9b4198e023dda5e692040af36f7051.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/11a0dfe6133b320b8247dcf1587cb0f0adc365a2a15db120fe1618aad2cc2ff4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/bbd012c9e7fa848d1317d830adf37af73cfa407763edfd7d7c6835b3e694b6d2.jpg"
         ],
         "size": 632291328,
         "version": null

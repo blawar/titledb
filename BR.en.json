@@ -686528,6 +686528,49 @@
         "size": 197132288,
         "version": null
     },
+    "70010000137707": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f4efbd979b69efd93d68f6fa161d52a9d0c27e96e97adc8715099c637bf6b813.jpg",
+        "category": [
+            "Action",
+            "Party",
+            "Communication",
+            "Arcade"
+        ],
+        "description": "Night after night, a farming couple in Japan's peaceful mountains faces some unexpected visitors… vicious monkeys?!\n\nSARU WARS is a co-op mouse action game for Nintendo Switch™ 2, designed exclusively for two players. Each player moves one Joy-Con™ 2 controller like a mouse. Your first mission: protect your precious vegetable patch for seven days!\n\nOne console. Two players.\nDetach the left and right Joy-Con™ 2 controllers, and you're ready. No additional controllers needed. Play on the big screen in TV mode at home, or in tabletop mode when you're out. Just ask, \"Want to play?\" It's easy to get someone to join in.\n\nCall out to each other and chase off the monkeys!\nBy day, split the work: harvest vegetables and set up electric fences for the night. After dark, monkeys come for your veggies. Some throw stones; others drop beehives. Watch out: sometimes even a huge bear shows up!\n\nBop the monkeys with your paper fans to send them back to the forest. If all your veggies get stolen, it's game over.\n\nFacing a tough boss monkey? \"Ready, set… go!\" Bop it at the same time to land a Team Hit! Each player can use a firecracker just once per night. Make it count! If you get knocked out, your partner can help you right back up!\n\nNew ways to play starting at Level 2\nProtect your patch for seven days to reach Level 2. New items you use together open up fresh ways to play. Climb the World Rankings and become the world's top monkey-chasing team!\n\nFrom the developer\nI moved to Okutama, deep in Tokyo's mountains. Now I spend my days growing vegetables and chasing off monkeys with firecrackers and electric fences. This game grew out of that experience (though I don't use a paper fan myself!).\n\nThe monkeys are just trying to survive in the mountains, too. That's why, in the game, you send them back to the forest instead of hurting them.\n\nI also wanted to make a game my child (who's in elementary school) and I could enjoy together, chatting as we play. So I designed it to get players talking naturally.\n\n\"I'll harvest. Can you handle the electric fences?\" Splitting the work.\n\"Ready, set… go!\" Moving in sync.\n\"I'll use a firecracker next!\" Planning your timing.\n\"Help!\" \"Hang on!\" Calling out in a pinch.\n\nWhether you're a parent and child or a pair of friends, I hope you'll feel a little closer after playing together.\n\nTonight, the monkeys are back. Call out to each other and defend your patch to the end!\nSARU WARS!\n\n* This game is for two players only and cannot be played alone.\n* Two players can play using one Nintendo Switch™ 2 console and the Joy-Con™ 2 (L) and (R) controllers included with it.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6e503202e88868a2262917ecd4c837f22fa9bbb4c16cd543b65abcdb257bf432.jpg",
+        "id": "0400C8C02A45A000",
+        "intro": "Farm by day. Bop monkeys away with paper fans by night!\nShare the Joy-Con™ 2 controllers and jump into co-op.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "SARU WARS: 2-Player Co-op Mouse Action",
+        "nsuId": 70010000137707,
+        "numberOfPlayers": 2,
+        "publisher": "GIFT TEN INDUSTRY",
+        "rating": 0,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261230,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c1bb2c8b13915cf000372fda129ac2c42f59261291059ca217423ad085d6459b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c8c1fed2c62e91881461fa227fc7c2591208f3093883f62ce9d65d6384b2c11.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e475bee3269ccc4efc60e3db8fd45b38b0665ba54336cf55cb774549d7b50993.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/94f2132621e7b6b51119d9828fe0452a273a06e4a38941750140a6393161d768.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/27ec5779edb702c37b04a5cbb15b724b78fd28dc08550cd66f4d23ca47f6ebf6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0def6b91367e0b0c7b441f285a26552ad9fb6ee76134238c4e94eaa75765aa0a.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137763": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e6d2e15ff3617d6d962ae13afcb2265b9999b026f7cb31b8940e8bfcf303c7cd.jpg",
         "category": [

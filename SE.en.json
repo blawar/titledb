@@ -873943,6 +873943,46 @@
         "size": 0,
         "version": null
     },
+    "70010000138701": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7c763b0e79033a393a5fe82af30b6b0afab2eff8cd97ded5a81ace2dde834930.jpg",
+        "category": [
+            "Adventure",
+            "Simulation"
+        ],
+        "description": "Subway: 0% Escape is a multi-ending suspense adventure where your choices change the course of the story. Dive straight into the nail-biting tension with this complete premium package—no microtransactions or wait timers!\n\n◆ Story ◆\n\nThe underground at midnight. 14 passengers, strangers to one another, board the last train for their own reasons. However, the train suddenly loses control, carrying them straight into a nightmare...\n\nOne by one, the passengers begin to die. \"Is the murderer one of us!?\"\n\nSurrounded by paranoia and doubt, can you escape this train of death...?\n\nSohei Azumi\nA natural-born leader who usually takes charge and pulls others along. However, due to certain circumstances, he has lost his passion and approaches life half-heartedly. With no interest in career advancement, he just goes through the motions at work. Called back by his boss while drinking at a local pub, he begrudgingly heads to the office—only to get caught up in the incident along the way.\n\nMaika Kano\nA romantic at heart with a somewhat self-centred streak. Unable to move on from her ex-boyfriend, she hesitated to find new love—until she receives a text from him asking to get back together. Dressed up and on her way to meet him, she becomes entangled in the tragedy.\n\nYuzuru Satonaka\nTimid and lacking presence, he faces constant rejection even from part-time jobs. An aspiring game creator, he used to actively pitch his ideas, but after repeated failures, he has seemingly given up on life. Finally receiving a call for an interview, he was rushing to the company when he was pulled into this nightmare.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/023bb833068a18b57e7d001cf8d1479c4023952ccc9a28d30566c24eb87d5fa2.jpg",
+        "id": "010062302A706000",
+        "intro": "2M+ downloads! This hit suspense visual novel hits Nintendo Switch™. 14 trapped on a runaway subway with a killer—decide who escapes. Play uninterrupted!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Subway: 0% Escape",
+        "nsuId": 70010000138701,
+        "numberOfPlayers": 1,
+        "publisher": "Voltage",
+        "rating": 12,
+        "ratingContent": [
+            "Horror"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b3db876b5be068d91c6d7e682fabece49df3b5b4fa83299819153056291cfa28.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d7a545b65d84dda5f6d3d3fbe8b7fe3cb66f40ff3d3bcbc30bf76495946fe16.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e3239df58ad381dc219c373f8099da2a5604d6a6cc18d036ba11e0adc598f315.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/afb0aa02209e5e5e97b00d5f9181c57b6ceac6fd5edababdabfba9ab72c8ec46.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39a9878990991cd2b0b8e525aba7db7c9cd02f1e53f536a255fde326f5e800fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5ddcaa7745eeb6d6661765c50b55f4804b46ff385465962fb0573a3eef3adf89.jpg"
+        ],
+        "size": 860880896,
+        "version": null
+    },
     "70010000138740": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a6f310c9037d51cde05d0c566202bfd36ca295a4da9df8f5254680532c944a2f.jpg",
         "category": [
@@ -876945,7 +876985,7 @@
         "name": "Knock 'Em Dead! Halloween Carnival Party",
         "nsuId": 70010000139633,
         "numberOfPlayers": 2,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 7,
         "ratingContent": [
             "Mild Violence"
@@ -877707,7 +877747,7 @@
             "https://img-eshop.cdn.nintendo.net/i/b35a40f33d033b5bd581f2d40b86f11f515f9cf7a8aefbf85e32e693c29d93b7.jpg",
             "https://img-eshop.cdn.nintendo.net/i/336eeeeb18a5b0978e1238e1d15b8a654131ad8bc916ec2cbb8e9301be6c3d86.jpg"
         ],
-        "size": 2153775104,
+        "size": 2286944256,
         "version": null
     },
     "70010000140020": {
@@ -881446,7 +881486,7 @@
         "name": "Halloween Jigsaw: 365 Spooky Puzzles",
         "nsuId": 70010000141364,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 3,
         "ratingContent": null,
         "region": null,
@@ -881719,6 +881759,52 @@
             "https://img-eshop.cdn.nintendo.net/i/f134335970517caa00a6a750df8b0641a531f804c4dea648cc8d539d370d9944.jpg"
         ],
         "size": 41943040000,
+        "version": null
+    },
+    "70010000141482": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3d49c69ac9a9244ee7ce33865056a069f83332d42c37e2cbae0bc8beec888963.jpg",
+        "category": [
+            "Shooter",
+            "Action"
+        ],
+        "description": "People are counting on your squad to bring them home. When the pressure rises, can you keep a clear head?\n\nTake command of a special response team in a top-down action game built around hostage rescue. The overhead view lets you follow the whole squad as the mission unfolds. Keep track of your team, react to sudden changes and stay focused on the people you came to save.\n\nThe mission begins with the team you put together. Assemble your squad and choose from rifles, shotguns, grenades and specialist equipment. Try different loadouts and find a setup that suits how you like to play.\n\nRescue scenarios put your judgement and squad coordination to the test. From the first moments of a mission to the final rescue, you have a team to lead and people to get to safety.\n\nKEY FEATURES\n\n• Hostage rescue missions with a top-down view\n• A squad you can assemble and customise\n• Rifles, shotguns, grenades and specialist equipment\n• Rescue scenarios that test quick thinking and coordination\n\nYour squad is ready. Can you bring everyone home?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/efd0981e49fc60694ed839cd27abeee321bdd49153d06d1fa16f580cf1da9c28.jpg",
+        "id": "0100D5C02ADB6000",
+        "intro": "Lead your squad, gear up for rescue missions and bring the hostages to safety.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ru",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Alpha Squad: Tactical Shooter",
+        "nsuId": 70010000141482,
+        "numberOfPlayers": 1,
+        "publisher": "PRIME",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d934508ebd255dba313056af93c2238ac858daee0de3f358f7760272bc2e0ab9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/233a7b13e1fa3eff1fd7b8a2370c85b54bbab85b9a620d81b0cfc4e340884a07.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cb59521cf20c371aa787c832e647304589a60029eafe04273b797c07da0e7df2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a3ef6838be04ada3055b4f1053b038b7c5ebf275db030ab698bda1473e839a66.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/989308f7567e7c21011a92237fef15c4438d94a0711d1cf0a343306a1a3d1243.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/857ea09758b613ef08fabea5040ad7be820162a69a6c2b5a4ff28510ae342431.jpg"
+        ],
+        "size": 254803968,
         "version": null
     },
     "70010000141488": {
@@ -883019,6 +883105,41 @@
         "size": 538968064,
         "version": null
     },
+    "70010000142183": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9d9bb0af78dbc2b8f94737e0140cfaa905ea8afc4b54557e319d8db6dc2b97b6.jpg",
+        "category": [
+            "Puzzle"
+        ],
+        "description": "Control two cubes at the same time in a clever puzzle-platforming challenge where every move sends them in opposite directions.\nGuide both cubes through obstacle-filled stages packed with spikes, moving platforms, portals, and narrow paths. Because each input affects both characters at once, you will need to think carefully about how every movement changes the position of each cube.\nPlan your route, time your jumps, and use the environment to keep both cubes safe. What looks like a simple path for one cube may create a dangerous situation for the other, turning each level into a test of coordination, logic, and precision.\nReach both goal platforms at the same time to complete each stage and move on to the next challenge.\nFeatures:\n- Control two cubes simultaneously.\n- Opposite movement creates unique puzzle challenges.\n- Navigate spikes, portals, platforms, and other hazards.\n- Plan each move with both cubes in mind.\n- Increasingly difficult levels that test coordination and timing.\n- Simple controls with a clever dual-character mechanic.\n- Combine puzzle solving with precise platforming.\n- Reach both goals together to complete each stage.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e0579867a5515889450507c46bd2aede2f92a858b10acf2aedc1ab9a2197bc35.jpg",
+        "id": "01004CE02AFAE000",
+        "intro": "Control two cubes at the same time as they move in opposite directions!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Opposite Cubes",
+        "nsuId": 70010000142183,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": 7,
+        "ratingContent": [
+            "Mild Violence"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/281d4280caa0963a6ec81dad1d947f2882127d739a2e991da7a05f59d459bf1d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee8e16be2c877608d8945f132bf38d2b9d4fab92ba15248f617d09aa97152fbc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/38cb282a619ac9408391bbd84a4c64343f5a6e04a9e8db1687e82d5f6ce15426.jpg"
+        ],
+        "size": 72351744,
+        "version": null
+    },
     "70010000142191": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02385e0132c26208efaab8ecc5a2d8f521970a13b1f68c0406835b9365121acc.jpg",
         "category": [
@@ -883532,6 +883653,39 @@
             "https://img-eshop.cdn.nintendo.net/i/9a660377a8a551c390d579608f6fc9507621a861a2b064b5b95e6c010b5b4e80.jpg"
         ],
         "size": 179306496,
+        "version": null
+    },
+    "70010000142450": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1aac4a80c6e470cede64916cacfd305e7afac4198793099f30f3460e21a44d69.jpg",
+        "category": [
+            "Arcade"
+        ],
+        "description": "Race along an endless twisting track suspended high above the void, where every turn demands perfect timing and quick reactions.\nYour path constantly changes direction, forcing you to stay focused and react at just the right moment. Tap to turn, keep your momentum, and avoid slipping over the edge as the track becomes more demanding the farther you go.\nThere are no complicated rules and no time to hesitate. The challenge is simple: stay on the path for as long as possible, improve your best distance, and master the rhythm of every sharp turn.\nWith fast arcade gameplay and an atmospheric floating-world setting, each run becomes a test of concentration, reflexes, and precision.\nFeatures:\n- Endless arcade gameplay focused on quick reactions.\n- Tap to change direction and follow the twisting path.\n- Stay on the track and avoid falling into the void.\n- Increasing challenge as your run continues.\n- Simple controls that are easy to learn and difficult to master.\n- Compete against your own best distance.\n- Atmospheric floating environments high above the clouds.\n- Fast restart times for quick, addictive replay sessions.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1bf1a6414a0a920c6b5c3f4d57b6ffd5c8922e8675b8ad9ebb35d2646e5d1e09.jpg",
+        "id": "010028102B02C000",
+        "intro": "Stay on the track and react fast as the path twists endlessly ahead. Tap to change direction, avoid falling into the void, and see how far your reflexes can take you.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Endless Turn",
+        "nsuId": 70010000142450,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/dfd4a07bed4e3bfd3329c488b48a05ea1df99915198b4ae1a41a6ad2ed95dcc7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d4ae51a47bc82aa85477b6a4f2853c0e0d9fedfe1090436881ed7464626973e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af62a44b017f8dabe253c2459ae10d94d546c44226d22c49eb08bdb54e61c021.jpg"
+        ],
+        "size": 77594624,
         "version": null
     },
     "70010000142465": {
@@ -884217,7 +884371,7 @@
         "name": "Karaoke Party 2: Animal Sing & Dance",
         "nsuId": 70010000142910,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 3,
         "ratingContent": null,
         "region": null,
@@ -885176,7 +885330,7 @@
         "name": "Christmas Jigsaw: 365 Santa & Holiday Puzzles",
         "nsuId": 70010000144164,
         "numberOfPlayers": 1,
-        "publisher": "Aldora Games",
+        "publisher": "DNC Games",
         "rating": 3,
         "ratingContent": null,
         "region": null,
@@ -885820,6 +885974,51 @@
             "https://img-eshop.cdn.nintendo.net/i/24d91f4c26cace6c7ed309e5792d1734692bab609c507148a217551a780ef9ef.jpg"
         ],
         "size": 547356672,
+        "version": null
+    },
+    "70010000145475": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/666746287304098c8642d790c83d2dfd5cd97ee9fb475b78dfde053ffc787d0e.jpg",
+        "category": [
+            "Adventure",
+            "Platformer"
+        ],
+        "description": "A kitten in the treetops? A dragon beyond the lava? The next discovery might be just above your head.\n\nSet out on a 3D scavenger hunt across six themed worlds. Search green meadows and desert caves, cross the platforms of a lava castle and scale rooftops in a neon city. Watch your footing in a snowy world, then get used to low gravity aboard a space station.\n\nSome pets are easy to spot. Others take a sharp eye, a well-timed jump or a closer look at a route you thought you knew. Use Super Jump to reach higher spots, a speed boost to cover more ground and the pet radar to point you towards a new discovery.\n\nKEY FEATURES\n\n• 150 hidden pets, from cats and dogs to dragons and aliens\n• Six colourful 3D worlds with distinct obstacles\n• Parkour courses that reward timing and observation\n• Jump and speed boosts, plus a radar to help with the search\n\nWhich pet will be the last one in your collection?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ae353ddaad6d97d2f07d8d51f4d252496c185f4143e2b1a14a5f51c33ff1ba1b.jpg",
+        "id": "0100D4102B7DE000",
+        "intro": "Explore six colourful worlds and track down 150 hidden pets!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Obby Parkour: Pet Collector 3D",
+        "nsuId": 70010000145475,
+        "numberOfPlayers": 1,
+        "publisher": "PRIME",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8453fac2107151b8941ed7fbca646bd0bfcbaecdde850f05daa5bd3cc888ad4b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c8041d1efc4209dd8dc9dad12b94762ea311a580d93f21344d100e632af1b17.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/946675dbacdc940d53af340b1a6621aba11348d86799313f3ec874506cd853b6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76b1a350a53041c56808eb21c1ddecc16b1b40ffffcae916964c7fb36b847a0c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fe2fe50f0fa1e02cf8f8157106d6561cea0146bee388b4175f09eeb8349175fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/03f888e9b05e750486ba06836d0e9ed535b7425d8dd7b8f17face38cab085589.jpg"
+        ],
+        "size": 184549376,
         "version": null
     },
     "70010000145849": {
@@ -1321469,6 +1321668,34 @@
         "size": 0,
         "version": null
     },
+    "70050000085541": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8ad14cb8d91f797b2daac25ee58cdf54d111c5869788eb3adff918b96404239.jpg",
+        "category": null,
+        "description": "Freshen up your look with the latest fashion in Clover Town!\n\nThis Outfit Bundle features 22 extra outfits as a bonus to use for customization in game.\n\nAll outfits can be used on either selectable character in-game.\n\n- Punk Rock Outfit (M & F Variants)\n\n- Tropical Resort Outfit (M & F Variants)\n\n- School Uniform (M & F Variants)\n\n- Camouflage Outfit (M & F Variants)\n\n- Strawberry Kimono\n\n- Dashing Vampire Suit\n\n- Midnight Bat Dress\n\n- Enchanted Genie Outfit\n\n- Gothic Lolita Dress\n\n- Vintage Aviator Outfit\n\n- Olive Plaid Dress\n\n- Emerald Plaid Outfit\n\n- Cute Floral Dress\n\n- Casual Rebel Outfit\n\n- Chic Sailor Dress\n\n- Outdoor Adventure Outfit\n\n- Everyday Casual Outfit (2x)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01008A901F48D001",
+        "ids": [
+            "01008A901F48D001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Ova Magica - Outfit Bundle",
+        "nsuId": 70050000085541,
+        "numberOfPlayers": null,
+        "publisher": "Top Hat Studios",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 3145728,
+        "version": null
+    },
     "70050000085542": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6eb710e7255d6c660474f5dd1f37e720cbf1792f9da0e292e4499994ffa406b7.jpg",
         "category": null,
@@ -1321772,6 +1321999,34 @@
         "rightsId": null,
         "screenshots": null,
         "size": 3145728,
+        "version": null
+    },
+    "70050000086283": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8ad14cb8d91f797b2daac25ee58cdf54d111c5869788eb3adff918b96404239.jpg",
+        "category": null,
+        "description": "Freshen up your look with the latest fashion in Clover Town!\n\nThis Outfit Bundle features 22 extra outfits as a bonus to use for customization in game.\n\nAll outfits can be used on either selectable character in-game.\n\n- Punk Rock Outfit (M & F Variants)\n\n- Tropical Resort Outfit (M & F Variants)\n\n- School Uniform (M & F Variants)\n\n- Camouflage Outfit (M & F Variants)\n\n- Strawberry Kimono\n\n- Dashing Vampire Suit\n\n- Midnight Bat Dress\n\n- Enchanted Genie Outfit\n\n- Gothic Lolita Dress\n\n- Vintage Aviator Outfit\n\n- Olive Plaid Dress\n\n- Emerald Plaid Outfit\n\n- Cute Floral Dress\n\n- Casual Rebel Outfit\n\n- Chic Sailor Dress\n\n- Outdoor Adventure Outfit\n\n- Everyday Casual Outfit (2x)",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "040017E02A6F5001",
+        "ids": [
+            "040017E02A6F5001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Ova Magica - Outfit Bundle",
+        "nsuId": 70050000086283,
+        "numberOfPlayers": null,
+        "publisher": "Top Hat Studios",
+        "rating": 3,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": null,
+        "size": 0,
         "version": null
     },
     "70070000000042": {
@@ -1504365,6 +1504620,38 @@
         "size": 897581056,
         "version": null
     },
+    "70070000042794": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cce45da722c23b8e382481bef0088a031fbb3047f33cdb3b16f3ea06ea75f6f5.jpg",
+        "category": null,
+        "description": "Build your career as a professional truck driver and experience the challenges of life on the road. Take on diverse delivery missions, explore different routes, and customize your vehicles to suit your driving style.\n\nThis bundle includes:\n1. Truck Simulator Driver 2026\nExperience realistic truck driving, complete transport missions, manage resources, and develop your skills across a variety of challenging roads. Plan your routes, deliver your cargo, and keep your trucking career moving forward!\n\n2. Truck Simulator Driver 2026: Ultimate Cargo Pack\nExpand your garage with the distinctive Uncle Jeb truck and take it on your next delivery adventures.\n\nEnjoy a complete trucking experience with exciting missions, vehicle customization, and new opportunities behind the wheel.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Take your trucking career further with new journeys and exciting challenges.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Truck Simulator Driver 2026: Deluxe Edition",
+        "nsuId": 70070000042794,
+        "numberOfPlayers": null,
+        "publisher": "Ana Raciula",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7e20af9849fb6ad8ae7386344b2836eae052990116c8cc18e74b228402f7f5db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/036bbad427e0502c5a9f813dde509bdc62c5a9666c2cc327a9b075ef614a8d82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e934f46bcb10e92311467b6b3be63062f1cfe81273bcb73af3a884f7acd74445.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b21bf0a601ecca1745763cae2ab90ae2d7d51a4747442c57e48d8d7291c3ccf5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/47d47e49a4b54bae210ba7bcf431f43852b6a9eda7e116177391972bcbeb5dd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ce11e5ea6ae591d4e818d805aa9b625a6b785bcd21d038a4435954fdcc3cf40.jpg"
+        ],
+        "size": 2193620992,
+        "version": null
+    },
     "70070000042800": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/257291bceb72eee92a61cc40105c025596234b9ab1f23ec62dac39b86fa99cdc.jpg",
         "category": null,
@@ -1504465,6 +1504752,38 @@
             "https://img-eshop.cdn.nintendo.net/i/e0c29adc4d27ae8560496f7c1a8b6d122c2d06d5f07e9216f041e7b71ee51bdc.jpg"
         ],
         "size": 2234515456,
+        "version": null
+    },
+    "70070000042893": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/923983c0cba8a2f8b900132c45ec346c2700fb6b9b621e0bc71c25652ad7bd79.jpg",
+        "category": null,
+        "description": "ump into an exciting cycling adventure where skill, balance, and creativity are the keys to success. Explore diverse environments, perform impressive tricks, customize your rider and bike, and complete challenging missions as you work toward becoming a skilled BMX rider.\n\nThis bundle includes:\n- Full Game: BMX CITY RUN - Explore a variety of locations, from city streets and public parks to rooftops and unusual terrains. Choose your character, customize your outfit and bike, perform spectacular stunts, and earn points to unlock new bike models. Complete missions across different environments and test your riding skills with realistic cycling physics.\n- BMX CITY RUN: Stunt Rush - Adds new missions to the existing map, giving you more objectives to complete and additional opportunities to showcase your BMX skills. Return to familiar locations, perform daring tricks, and take on fresh challenges as you continue your riding adventure.\n\nDiscover new ways to enjoy every ride, improve your stunt skills, and push your limits as you take on more challenges across the city.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore more, perform better, and keep your BMX adventure going.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "BMX CITY RUN: Street Velocity",
+        "nsuId": 70070000042893,
+        "numberOfPlayers": null,
+        "publisher": "MlME Games",
+        "rating": 3,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c6ae004ef1ceb4ed874ba5619ee49cd2fffb9dc0de192e7b854e53cd1178f163.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a490d30d51707684d72b20de2647110e0cf487ec12f5d36e32a1231655ab64e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bef29f989b42b230cc1d824626cc781bed0661505e2115618dabfd99a9cd134.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/58e99e484f5e079ac90386409a3145b8d4c4f5fde9379d13cb40a2e4124e1dbb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e033ca5e1c9977f03bf9bfcc174e177b6d7045f5da91fe9ba9cc15a0f4954733.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c06e19f45c185db9e201e28cd99eb2669b0435fab1dc831e57ea3509d54644ba.jpg"
+        ],
+        "size": 1828716544,
         "version": null
     },
     "70070000042908": {
@@ -1504699,6 +1505018,40 @@
             "https://img-eshop.cdn.nintendo.net/i/971d0148261cb969335bdbe247ac69bec2fc9208e4c129e888c0648408ec46e1.jpg"
         ],
         "size": 550502400,
+        "version": null
+    },
+    "70070000042959": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8225fa42effd7264ac4d7b7d34a9fd8197fe531e0180a959fa69fdbbc8d62b44.jpg",
+        "category": null,
+        "description": "MERGE, BUILD, AND DEFEND\nYour fortress is under attack! Place buildings, merge matching structures to make them stronger, and prepare for relentless waves of monsters. Train knights, horsemen, archers, and mages, then support them with turrets and barricades that damage or slow approaching enemies.\n\nMAKE EVERY TILE COUNT\nSpace is limited, so plan your layout carefully. Clear trees to unlock new tiles, choose the best positions for your buildings, and create a fortress that balances attack and defense. Leave enough space to place and merge structures as your army grows stronger.\n\nSTART WITH 2500 GEMS\nUse your Gems to support your progress, strengthen your forces, improve your fortress, and access useful options during battle. Reroll available buildings when you need a better choice and adapt your strategy to the challenges ahead.\n\nLEAD YOUR HEROES\nDeploy unique heroes to fight alongside your army. Upgrade their stats, equip powerful gear, and use their combat skills and permanent bonuses to gain an advantage against tougher enemies.\n\nFEATURES:\n• 2500 Gems - Use them to reroll buildings and skills, purchase chests, clear trees and unlock various upgrades\n• Units and Defenses - Build structures that produce different units or protect your fortress\n• Strategic Placement - Clear trees, manage limited space, and balance offense with defense\n• Merge and Upgrade - Combine matching buildings to create stronger structures\n• Lead Your Heroes - Upgrade your heroes, equip powerful gear, and use their combat skills\n• Powerful Enemies - Face skeletons, slimes, dragons, giants, bosses, and unexpected threats\n• Upgrade Choices - Gain experience and choose new bonuses as you progress\n• Gold Management - Protect gold mines and spend your earnings on building rerolls\n• 3 Challenge Modes - Test your strategy in Grand Battle, Boss Fight, and Hero Battle\n• Varied Battlefields - Adapt your fortress to different environments, obstacles, and layouts\n\nBuild your defenses, develop your army, and begin your adventure with a powerful boost!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Power up your fortress and expand your strategy with 2500 Gems!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Fortress Merge: Gem Bag Edition",
+        "nsuId": 70070000042959,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 16,
+        "ratingContent": [
+            "In-game Purchases (Includes Random Items)"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b7bf7cb0def9139fd26dd3c3ecab8b48703fd91b26743fa83d33559121e1b2e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f1453127a7990b20a0f3809c94ea66ae2cde644b2814fc6631a018f3e795adeb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/945522df4234e411daa132411e51bb712c847332a754a7f187d94145c9d51b91.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/425574971d6a0e7828802c874b9fa567631305b59e31720d13a5e962c0ed59b4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c871de748b3a86cbfe82ad9ea61bc5245d023b2663a9ae10d55f61ec369d4889.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/024fdfee1cd78753b05b5d050a21cf0987c2174080f13e71f6233da872d1cedd.jpg"
+        ],
+        "size": 1289748480,
         "version": null
     },
     "70070000042961": {
