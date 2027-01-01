@@ -1353687,6 +1353687,40 @@
         "size": 2156920832,
         "version": null
     },
+    "70070000043236": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f7c3c1430c41147b62a4fd82573be5e480f939e97265c1e10d8e7ce87ac4e314.jpg",
+        "category": null,
+        "description": "あなたのお気に入りを選んでください\n\nヒーローの1人を選択し、チェスのこの家族向けのバージョンで他のプレイヤーに挑戦してください。漫画のようなグラフィックのおかげで、このバリエーションはあらゆる年齢の人々がエンジョイできます。\n\nスキルを磨く\n\n自分で上達したい場合は、5つの難易度オプションのいずれかを試してNPCで遊んでください。お気に入りのオープニングを見つけて、すべてのゲームで挑戦してください。あなたが本当の挑戦を探しているなら、エキスパートモードを試してみてください。\n\nこのバンドルには「アッシュグレー チェスボード」、「スカイブルー チェスボード」、「グラスグリーン チェスボード」、「白黒 チェスボード」、「オーシャンブルー チェスボード」、「知恵チェスボード」、「ピンクバブルガムチェスボード」、「ウィンターホワイトチェスボード」、「エメラルドグリーンチェスボード」のDLCが含まれています。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "チェスをすばらしくファンタジー風に、あなたにお届けします。世界で最も人気のあるボードゲームのこのカートゥーン版の多くの楽しさに、心してください。",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "ファミリーチェス シグネチャー エディション",
+        "nsuId": 70070000043236,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 3,
+        "ratingContent": [
+            "ゲーム内購入"
+        ],
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/bc285718213f1ba55f794bc3feddfbeaff088c94b218c4f3c5842ddbb5532dce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9e2846ef65d1862915a1377e34bfe80f3481eec85b2019ac0c30e0e4805e2ce.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c752496a80bcb90385b32707192e7ffaff62ce5d788f4f50cb1dda1f365e64a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e3ee0edcf65459859b29a14f626d29ff30d2a68467a0ce358e5ce78b62c32740.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b96ef14b4a00fc1c0675bfd6e58de6f7c533f41235915e7a59894c3def696e60.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e58105d79720c97fca0a74d3c26e9a0323b87539adbbf4c87919cfcdfc8e71f0.jpg"
+        ],
+        "size": 1666187264,
+        "version": null
+    },
     "70070000043252": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/37815cfab1a7eb4e5aa5de225eb7d347e5b0393e59316183cc69cbd66cd5f169.jpg",
         "category": null,

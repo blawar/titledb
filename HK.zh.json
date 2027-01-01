@@ -458318,6 +458318,53 @@
         "size": 297795584,
         "version": null
     },
+    "70010000135771": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d1c1bdfee7c3b068c77f748d6b788e93c851cefd3b96fcf6aa421dabf9f664d4.jpg",
+        "category": [
+            "射擊",
+            "動作",
+            "街機",
+            "冒險"
+        ],
+        "description": "<現代部隊>是一款次世代戰術FPS遊戲，你將化身菁英特工，對抗威脅世界命運的全球危機。\n\n在危機四伏、危機四伏的戰場中心，以及令人窒息的紅色沙漠環境中，與世界頂尖特工一較高下，展現你壓倒性的戰術才能和體能優勢。\n\n・突破視覺極限的超逼真畫面\n現代戰爭的殘酷，炮火撕裂一切，在你眼前震撼上演。次世代圖形引擎打造的密集戰場，將帶給你身臨其境的沉浸式體驗。\n\n・無限開放世界與無與倫比的戰術自由\n廣闊的戰場將成為為你量身打造的巨型戰術棋盤。沒有固定的滲透路線。突破重圍，開闢屬於你自己的道路，以冷酷無情的戰術，精準打擊敵人的弱點，徹底掌控戰局。\n\n・超高速機動突襲，瞬間摧毀前線\n駕駛高性能機動裝備，無情地穿梭於勢不可擋的戰場。以閃電般的機動性奪取戰術要塞，展現動態載具戰鬥的精髓，一舉扭轉戰局。\n\n・四大職業協同，完美掌控前線\n突擊兵、工兵、支援兵和偵察兵——精英職業系統，每個職業都配備無與倫比的尖端戰術裝備。精準的角色分配和小隊成員間的緊密配合，是取勝的唯一關鍵。\n\n・完美詮釋小隊戰術精髓的頂級模式\n從死亡競賽、征服模式到突襲模式，風靡全球的傳奇模式將挑戰你的極限。從激烈的奪取戰到瞬息萬變的遭遇戰，展現你戰略才能的巔峰。\n\n・絕對的鋼鐵火力，摧毀敵方防線\n直接操控新一代戰車的主砲，成為戰場上的主宰王。一砲摧毀敵人的堅不可摧的防線，或化身絕對的鋼鐵壁壘，守護前線友軍步兵，最終贏得勝利。\n\n<劇情簡介>\n一個名為「鐵網」的跨國私人軍事科技組織正暗中侵蝕著全世界。他們幕後操縱各國之間的衝突，在黑市上販賣禁忌的高科技武器，企圖瓦解全球秩序。身為世界頂級特種部隊的關鍵特工，你必須追蹤隱藏在黑暗中的首領，並摧毀他們的終極武器。\n\n一片致命的沙漠，紅色沙暴和致命的火焰如雨般落下。深入敵方核心能量武器生產設施，無情阻止「末日協議」的啟動——這件終極次世代武器將把世界拖入浩劫！\n\n投身紅色風暴，成為傳奇特種作戰任務的主角。最殘酷的任務即將開始。與身經百戰的戰友並肩作戰，直擊敵人的心。",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/acc403c87512cfffb99380127da74dacb551d67aa2bb8c1add3564b91ae4bf92.jpg",
+        "id": "0100201029EB4000",
+        "intro": "體驗最頂尖的戰術性和創新性的現代戰爭FPS遊戲。",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "現代部隊(Modern Forces)",
+        "nsuId": 70010000135771,
+        "numberOfPlayers": 1,
+        "publisher": "FORZA GAMES",
+        "rating": 18,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261001,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/6cef728d92999dfea04ac3ee83d47509865c752c1ee9370abd077f4e5e5b3631.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/56c1c400385b97631ec4f45036ddc6dd15fb32cd80d33b3c9b2551dfdc2144f1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c9f347a610fe4bee3a0072d75b7d48167212a193d1ab97c96c5eb36b7c7303cc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/229f9a6875879b34d351c1798c2871db898cbb69045db72732ffd4d8518da8cd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5f54d0a1477cedc9e785e46acbf3f209acf6c24b324d7fc58669b75d1f70515b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f13d57cd58b35aaa3a0884e399852c6adfeea9b7cdb625e0c3073fe97534ddff.jpg"
+        ],
+        "size": 5082447872,
+        "version": null
+    },
     "70010000135776": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5edb5692d546695d983cc1eb9561c3c717a8074aab5095ce2778e30110b6c88a.jpg",
         "category": [
@@ -899578,7 +899625,7 @@
             "https://img-eshop.cdn.nintendo.net/i/112cdc41e90df22cdd847bd5e2a56fd91253231f63b5a861eb08ce8a54ae2906.jpg",
             "https://img-eshop.cdn.nintendo.net/i/4b0f547d3bd95d543b25283e40389f563e8dbc6f83031dd628c03f0aba44571c.jpg"
         ],
-        "size": 727711744,
+        "size": 728760320,
         "version": null
     },
     "70070000040620": {
@@ -907290,7 +907337,7 @@
             "https://img-eshop.cdn.nintendo.net/i/ff1e5830b683402f132873b4a41a6e043403b45e5f4d824178d9dd9226e009d3.jpg",
             "https://img-eshop.cdn.nintendo.net/i/fae6e2a5dac4ac986043876394180567598204b67e63bb0098a47b70cf276c9b.jpg"
         ],
-        "size": 4627365888,
+        "size": 4628414464,
         "version": null
     },
     "70070000042818": {

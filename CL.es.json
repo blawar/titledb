@@ -610569,6 +610569,47 @@
         "size": 358612992,
         "version": null
     },
+    "70010000129796": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/17ee94c2272cad368b7b79bbcf0e12875ffb6c8fb856d5366b1a9d22d18591df.jpg",
+        "category": [
+            "Arcade",
+            "Rompecabezas",
+            "Juego de mesa",
+            "Simulación"
+        ],
+        "description": "Solitaire Dreams - Magical Girl Academy combina la clásica mecánica del solitario con encantadoras chicas anime.\n\nJuega al clásico solitario Klondike en modo de 1 o 3 cartas, donde la precisión, la estrategia y una jugabilidad fluida son clave. Cada partida completada te otorga puntos y experiencia, según tu rendimiento.\n\nGana experiencia, sube de nivel y desbloquea recompensas cosméticas: impresionantes diseños de cartas estilo anime, relajantes fondos inspirados en cerezos en flor y templos, y elegantes reversos. Cada carta tiene varios diseños y se puede personalizar individualmente.\n\nAntes de cada partida, puedes ajustar tu mazo y mesa a tu gusto. Tanto si prefieres tonos pastel suaves, detalladas ilustraciones de anime o un estilo más minimalista, cada partida es una experiencia única y relajante.\n\nSin presión de tiempo y con una progresión constante, Sakura Dreams ofrece horas de juego relajante y una colección cada vez mayor de hermosas cartas.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0f77cdc12bcb70c3e94a4de3576622ad3e3e13768cab53ce69070bc86f5f70ed.jpg",
+        "id": "010054A028E58000",
+        "intro": "El juego de solitario se encuentra con el mundo de las chicas mágicas. Te esperan momentos cálidos, relajantes y simplemente mágicos.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Solitaire Dreams - Magical Girl Academy",
+        "nsuId": 70010000129796,
+        "numberOfPlayers": 1,
+        "publisher": "EpiXR Games",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c7de48a4f6f4923fe265bebbe6ff38837d8cf4c1b9499a7fd151dac939625e83.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/978a504b90889f5745e1315c37d4315e44942c9639f2626686f2f4fab6026ec7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7238ebedf3867d184607e787b46a5cc086617584c1ecc168fd9520fad8423435.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee8e7f5ca2738a4dab540fee2cf906862b5582b1b850360e89fc9097a9fb679e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/275c5c38527110f3e334495529ffdc183f1f489136b1d390ef91bbe83f621e79.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/21d1abd937320b7b3c0454abb50c1987a563fdfb212733e3aaa503e5e6c02c97.jpg"
+        ],
+        "size": 332398592,
+        "version": null
+    },
     "70010000129806": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fce5e5bbcf06c92969c5d5f4330bb032276e081f3d2fa188e72c88259b2e5411.jpg",
         "category": [
@@ -624874,6 +624915,47 @@
         "size": 3881828352,
         "version": null
     },
+    "70010000133663": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/99791050e3758b0337b5df0c3fd4e4fb047bba3d3dabc8d2620d0b296a3062c7.jpg",
+        "category": [
+            "Estilo de vida",
+            "Utilidades",
+            "Entrenamiento",
+            "Herramientas"
+        ],
+        "description": "Tómate un momento para ti. Meditaciones Guiadas te ofrece meditaciones guiadas relajantes directamente en tu consola: un espacio de paz para relajarte, desconectar y encontrar la calma interior, tanto si tienes diez como veinte minutos.\n\nNo se requiere experiencia. Simplemente elige una sesión, tu estado de ánimo y deja que una voz cálida y suave te guíe con cada respiración. Sumérgete en imágenes relajantes y música ambiental tranquilizadora, diseñadas para disipar el ajetreo del día.\n\nTanto si quieres relajarte antes de dormir, calmar una mente inquieta o simplemente encontrar un momento de paz en tu rutina, esta app te invita a bajar el ritmo y simplemente ser.\n\nCaracterísticas\n\nMeditaciones guiadas relajantes para todos los niveles\nElige entre dos voces relajantes\nSesiones de diferentes duraciones para adaptarse a tu horario\nHermosos fondos de pantalla relajantes para elegir\nMúsica ambiental suave para profundizar tu sensación de calma\nUna experiencia sencilla y tranquila: siéntate, respira y relájate\n\nEncuentra tu calma, una respiración a la vez.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/81778e89ae732cf245d9b5681322bc2846a0bb881caefea35b4c7ceedbc2f194.jpg",
+        "id": "0100030029946000",
+        "intro": "Relájate y calma tu mente con meditaciones guiadas. Ponte cómodo y déjate guiar hacia un estado de serenidad.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Guided Meditations - Full-Body Relax",
+        "nsuId": 70010000133663,
+        "numberOfPlayers": 1,
+        "publisher": "TB Games",
+        "rating": 6,
+        "ratingContent": [
+            "Referencias violentas"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/85d8ecfe040c6c68a01790abeb6755c9df44613684dd9083694ffd770cb69370.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d4a697044ea29f24733161b042df3348aece4b7b712ac8ddd7ec91defcdb519.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/123143bd6247ff975f5f0cdc2dae2542e4f922c09b5213167bce2396d4b8ed03.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/be2ff7b84cafb2b0a4e605e320815aacd806c64d72c60332ade9527456bff408.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/49952806a668aae69edfa5317f97f6b96b13c224745c7591c0e2bdad3980c619.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5594d61fb3c3f793afd9f75186b07ca6cdf494ea7d22bdcfa420dde41ef9467.jpg"
+        ],
+        "size": 3872391168,
+        "version": null
+    },
     "70010000133681": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/22493c59ed483f6147fbda9874cf65ba7a38a9008242c1d404addaf467355e61.jpg",
         "category": [
@@ -633429,6 +633511,94 @@
         "size": 4351590400,
         "version": null
     },
+    "70010000137110": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f1959684f83d9107c53c6b938167d81addc2f89be0cdbd0166b093802790f4c4.jpg",
+        "category": [
+            "Arcade",
+            "Acción"
+        ],
+        "description": "\"KUNG-FU TAIKUN\" is an action game released by SEIBU KAIHATSU in 1984.\nPlayer 1 controls CHEN and Player 2 controls KIMPO. Knock on doors throughout the stage to reveal items and form pairs. Form pairs with all the items to make a golden egg appear and clear the stage.\nAlong the way, you can enjoy a variety of action scenes, such as summoning a cloud (Kinto-un) to move between levels or transforming into a winged horse to head toward the castle.\n\nThe \"Arcade Archives\" series has faithfully reproduced many classic Arcade masterpieces.\nPlayers can change various game settings such as game difficulty, and also reproduce the atmosphere of arcade display settings at that time. Players can also compete against each other from all over the world with their high scores.\nPlease enjoy the masterpieces that built a generation for video games.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c5207580cb1f09c14c00c4ad38256f13712a8339522c9650d2c1f592e007e7fc.jpg",
+        "id": "0100D2302A220000",
+        "intro": "Non-stop thrills and excitement!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives KUNG-FU TAIKUN",
+        "nsuId": 70010000137110,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 6,
+        "ratingContent": [
+            "Violencia moderada de fantasía"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/106c9f7e1eeda4aa00ca03940df676a3dec542f22eb422bbd23cfe8cbda6b458.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4e458b40075d7228421be2ee9acc99a4a804f636f667992ddc9fbe64a92b5601.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/975e4d7baa5cff760c60cf0939fc1c8dab92955dad296a308f8315a08911767f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b423a7ffe911785d8ff9d6514439ae68c69fe5cb4f6df16ab36d6f16d65b5a7d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/654400112ff59973a7b8fab05bcc5181ce743817505d1e39035003e4bbbe8115.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1ed7f64c5164a293ee94af9f48a5aa0292a8f0a07a39cc305b617c47d7151fc3.jpg"
+        ],
+        "size": 116391936,
+        "version": null
+    },
+    "70010000137116": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1352e258ca894c70ace0d9ad66be7aec3f42df9bb7ed0f92a81f36712a50bba7.jpg",
+        "category": [
+            "Arcade",
+            "Acción"
+        ],
+        "description": "\"KUNG-FU TAIKUN\" is an action game released by SEIBU KAIHATSU in 1984.\nPlayer 1 controls CHEN and Player 2 controls KIMPO. Knock on doors throughout the stage to reveal items and form pairs. Form pairs with all the items to make a golden egg appear and clear the stage.\nAlong the way, you can enjoy a variety of action scenes, such as summoning a cloud (Kinto-un) to move between levels or transforming into a winged horse to head toward the castle.\n\nThe “Arcade Archives” series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n“Arcade Archives 2” adds a new “TIME ATTACK MODE” to the lineup of “ORIGINAL MODE,” “HI SCORE MODE,” and “CARAVAN MODE” included in the Arcade Archives series. In “TIME ATTACK MODE,” players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the “Arcade Archives” series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3355095adebd01fd6fd24ba20aafc0dbbc769b4b9654988d87e7b5f7b3a6b9bd.jpg",
+        "id": "04002EB02A222000",
+        "intro": "Non-stop thrills and excitement!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it"
+        ],
+        "name": "Arcade Archives 2 KUNG-FU TAIKUN",
+        "nsuId": 70010000137116,
+        "numberOfPlayers": 2,
+        "publisher": "HAMSTER",
+        "rating": 6,
+        "ratingContent": [
+            "Violencia moderada de fantasía"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/10cd04d98952e89d4fabd2d01e6c5e5bc77569058a5b594e43ffb1a320bacc73.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad0ab23efcbf5085764ef95771260e7c9d8e3e98e8efcbd5badada081d4ce526.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/352c0b21b3cdb4e97b1998734dffafef88eaa8579cb9e9d26b5420e1a18f7f58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b407bc30aa06f468d97d2106165fb5896ddc6f2a8b1a19d8b3cca5d9e7704b70.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ad1493c6a9b9f7e59aad33b061bde9b7eeadd4ba518a7b3cdffd9a36710625a4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/738afb02bce5d86fae60fb4860eff34146cc7376a33af3d58d0c20fc285a8afb.jpg"
+        ],
+        "size": 0,
+        "version": null
+    },
     "70010000137171": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f262e7fef88c1b911b8702aed11791ed598b2719bd55ed72c0e90c3fbd81e6ee.jpg",
         "category": [
@@ -634533,6 +634703,98 @@
         "size": 214958080,
         "version": null
     },
+    "70010000137574": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e97863189cc4388ddf9103b9f8a979bcc656c7d9b53b1921811e62408b60f22b.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Rompecabezas",
+            "Utilidades"
+        ],
+        "description": "Nieve en los tejados, luces en cada ventana y un equipo de chicas Santa que han decidido que el mejor regalo de este año eres tú.\n\nEl trato es sencillo: gánales en sus propios juegos y desenvolverán algo solo para ti. Preguntas de cultura general, duelos de reflejos, retos de precisión. Cada victoria desvela una nueva imagen, y cada imagen hace que la siguiente sea aún más irresistible.\n\nAlgunas son dulces, otras tienen mucho descaro, y al menos una está sin duda en la lista de las traviesas.\n\n¿Tienes lo que hace falta para ganarte tu regalo?\n\n\nCARACTERÍSTICAS:\n\n● UN TRINEO CARGADO DE MINIJUEGOS: Trivias, pruebas de reflejos y retos de precisión hacen que cada ronda sea distinta. Supéralos para completar tu galería.\n\n● DESENVUELVE IMÁGENES EXCLUSIVAS: Cada victoria desbloquea una nueva ilustración. Consíguelas todas antes de la mañana de Navidad.\n\n● ¿BUENAS O TRAVIESAS?: Tímidas, atrevidas, juguetonas o mandonas. Cada chica Santa tiene su propia personalidad, y todas te animan, te provocan y reaccionan a cada uno de tus movimientos.\n\n● VARIOS FINALES: Tu forma de jugar decide cómo termina la noche.\n\n● UNA SORPRESA EN LA PREGUNTA 150: Llega hasta ahí y alguien te tendrá preparado un regalo muy especial.\n\n\nLa chimenea está encendida y los calcetines, colgados.\nLlevan todo el año esperando a alguien como tú.\n¡No las hagas esperar!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/770405d4f0a8896ed4dfdcf99ffa99a8c388b50954e2949a23a53e36610eed4a.jpg",
+        "id": "0100E8602A41A000",
+        "intro": "¿En la lista de los que se han portado mal? Mejor.\n¡Gana a las chicas Santa y descubre imágenes exclusivas!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Sexy Christmas: Santa Girls",
+        "nsuId": 70010000137574,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/58a186f3465bc48a8d37d7ea8e6b7e9e80b162e66dd1b8a8d179cd5a03bb3e96.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df1b502db9d9ffef56b07417a3989f287bffc38fe4e097bc68b4c8befa8f5721.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/97dfafc387b78468017c7cae1dc099ac1a6df5b020a3b59b0dba8d5bfc751704.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/040d736245eb31428fed0c863a56e45beb8adc42408a6bdf9a9b9bee230fd455.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/70efacb902d8132bc52ec6b978178522552d1132dea34f3544c354587d3c9d40.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1a48f11db370ae75c053963c889626f7d7f8d8aa4cfd3063edd762977fc49e8f.jpg"
+        ],
+        "size": 309329920,
+        "version": null
+    },
+    "70010000137580": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59b8ad135372a512398d9f4535a75d16989b6e820bca06d0850f3ae56b5a5052.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Rompecabezas",
+            "Utilidades"
+        ],
+        "description": "Cae la nieve, la cabaña está calentita y una pandilla de chicos Santa acaba de aterrizar con un solo nombre en su lista este año: el tuyo.\n\nCada minijuego es un pequeño reto de los chicos, y cada victoria trae premio. Acierta, reacciona rápido, calcula el momento justo y se desbloqueará otra imagen. Cuanto más ganes, más te dejarán ver cómo son de verdad.\n\nEl callado de sonrisa cálida. El seguro de sí mismo que nunca falla. El que siempre encuentra una excusa para quedarse contigo bajo el muérdago.\n\n¿Con quién conectarás más antes de que acabe la noche?\n\n\nCARACTERÍSTICAS:\n\n● MINIJUEGOS NAVIDEÑOS A MONTONES: Preguntas, reflejos rápidos y timing perfecto. No hay dos rondas iguales, y cada una que superas suma a tu galería.\n\n● IMÁGENES EXCLUSIVAS POR DESBLOQUEAR: Cada victoria desvela una nueva ilustración de los chicos Santa. Completa toda la colección.\n\n● CHICOS QUE VALE LA PENA CONOCER: Dulces, pícaros, misteriosos o atrevidos. Todos te animan y reaccionan a todo lo que haces.\n\n● VARIOS FINALES: Tus decisiones marcan adónde te lleva la noche.\n\n● ALGO ESPECIAL EN LA PREGUNTA 150: Llega hasta ella y descubre el momento que han guardado solo para ti.\n\n\nEl árbol brilla, el chocolate humea y los chicos ya te están esperando.\n¡Este año, el mejor regalo es el que desenvuelves tú!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/390642c6c28837a6049b8beaafa8c4ec4f6450414d504d90acca132c4854967b.jpg",
+        "id": "01006CD02A41C000",
+        "intro": "Está haciendo su lista y tú estás en lo más alto.\n¡Conquista a los chicos Santa y desenvuelve imágenes exclusivas!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Sexy Christmas: Santa Boys",
+        "nsuId": 70010000137580,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a5e010da99b733d45bd91d75b2ce295bac70cbe9662273d5132cf426ba4d816f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/57b0f23bce63550b91d1853342410f697268f1d874ca003d5da2525af0d199ee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f58f999c5056851918cc2b4f6321f2cadcd48f61ef449cfea81d99ae186d7a12.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/33256f72bb6a08d196efae5279e977b8e6f068bd6dbd6c5312f2b32b5aa77fe3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/61b05f348dec81cedae1f88fd1299fcc98ff71d0158be1e65638eb525717c2ee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/44cc4f8e294143d6759b55640c6cf4ce41393f93098a53964157cd56bfd3e0fd.jpg"
+        ],
+        "size": 309329920,
+        "version": null
+    },
     "70010000137586": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/62565795496a807df8f06c1c7daad60621d576d63411fdcd6292c42a25490bd2.jpg",
         "category": [
@@ -635145,6 +635407,46 @@
         "size": 121634816,
         "version": null
     },
+    "70010000137897": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73c8b7b41846600dc1ddaac1ad3e361f026e156003b4b52806cccc48e8c20cff.jpg",
+        "category": [
+            "Rompecabezas",
+            "Fiesta"
+        ],
+        "description": "¿Qué tal convertir una tarde tranquila en casa en un momento un poquito más especial?\n\nDisfruta hermosas fotos de una mujer relajándose en casa, retratada en momentos cálidos y cotidianos.\n\nGira cada sección hasta reconstruir la imagen.\n\nCómo jugar:\n・Observa la foto con atención\n・Gira las secciones hacia la dirección correcta\n・Completa la imagen para superar el rompecabezas\n\nLa mecánica es sencilla y fácil de aprender, ideal para quienes comienzan con los rompecabezas o buscan un reto relajante.\n\nTómate tu tiempo, fíjate en los pequeños detalles y completa cada foto a tu propio ritmo.\n\nDisfrútalo a solas o como una pausa breve para despejar la mente durante el día.\n\nUn momento cualquiera en casa puede sentirse muy especial. Gira, completa y disfruta cada foto!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/82fdeed5add5e6b19f7bef26814e5604f68fe91d086b0a2f29cea9fb170a2620.jpg",
+        "id": "0100DDC02A4E8000",
+        "intro": "¿Podrás completar estas fotos tan lindas?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "At Home with Someone Special: Photo Rotation Puzzle",
+        "nsuId": 70010000137897,
+        "numberOfPlayers": 1,
+        "publisher": "MASK",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/621123bdbf8a4419af6b34bae9d406a3b4e591f085155a56605a678fa86bdf56.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f11f68bcfd20efd648eb72ba3645e3ae2c388e6ef8ac13ca050d856a975727c4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ed6c0f9109e52b8f5e2dc3b0d9e0dd8e60ca01f9d835d4fb3e512f3f7e9fd5f2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d1959909bcdb16bc073764c62940ea637de1968ae64b513990091ab2471990e6.jpg"
+        ],
+        "size": 90177536,
+        "version": null
+    },
     "70010000137909": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/94a98d3d2b697f3001f472ceacd7839e1cbf9dea635f912dbb43740943af7e77.jpg",
         "category": [
@@ -635631,6 +635933,43 @@
         "size": 133169152,
         "version": null
     },
+    "70010000138031": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/beaf6220f1c5369703042c4a91b22d28bd1203b28ccc8101cacf0a41a99d3265.jpg",
+        "category": [
+            "Aventura"
+        ],
+        "description": "La lluvia cae sin parar sobre un edificio de departamentos en completo silencio.\nEn las habitaciones que deberían estar vacías, hay detalles extraños que no tienen explicación...\n\nObserva con atención imágenes de habitaciones inquietantes y descubre las huellas perturbadoras y anomalías ocultas en este juego de terror y acertijos visuales, con una pregunta y una respuesta por imagen.\n\n¡Las reglas son muy sencillas!\n・Examina cada imagen de una habitación inquietante\n・Busca una anomalía o un detalle sospechoso\n・Elige el lugar que parece fuera de lo normal para responder\n\nAlgunas anomalías podrían pasar desapercibidas a primera vista. Observa con cuidado, confía en tu intuición y descubre qué se oculta en la oscuridad.\n\nSu jugabilidad sencilla permite disfrutarlo durante un descanso corto o dedicarle una sesión de misterio por la noche.\n\nIdeal para quienes disfrutan de:\n・El terror, las historias de fantasmas y los ambientes inquietantes\n・Los fenómenos paranormales y los sucesos inexplicables\n・Los misterios y la deducción\n・Los juegos de observación y de encontrar diferencias\n・Los acertijos rápidos\n\n¿Podrás descubrir todas las anomalías ocultas en el edificio?\n\n...¿De verdad no hay nadie en esa habitación?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/25d4cd387543574714eb569d563f491e3cfa3cc3e7f890d9dcbda394b5dc4d65.jpg",
+        "id": "0100D4902A542000",
+        "intro": "¿Qué se esconde en una habitación vacía?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "No One Should Live Here: The Curse of Empty Rooms: The Curse of Empty Rooms",
+        "nsuId": 70010000138031,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f678c0f1104e5580452c169a29a4c4071f499277d058452d3e0ed688815d59eb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/19c342177b748abe83e9f9c5e5bbf6046dd1789807b95c81d6d4d2423e3e4f46.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/48b6f5497fc1eba2c00cfe67ec83d2a5520467092d31884f52152028ee8590fb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/31dde116dc4b618c8e392ae4b7f27a6e259c5dee41e8b89fb903d97712718df2.jpg"
+        ],
+        "size": 203423744,
+        "version": null
+    },
     "70010000138059": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d1e2e63229266b54c461f6fb7fe6801fd4189eee963e857e9d5165c11a09c4f.jpg",
         "category": [
@@ -635823,6 +636162,46 @@
             "https://img-eshop.cdn.nintendo.net/i/365798b3ec21a5939f4ad4f8912c3dddef4aa20480afaa18161791d17dd4da49.jpg"
         ],
         "size": 318767104,
+        "version": null
+    },
+    "70010000138089": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/af6e15b387905371b7e22fe3ae39c83feca9bed6d6b4fa237b60ed79dc83cf51.jpg",
+        "category": [
+            "Educativo",
+            "Rompecabezas",
+            "Entrenamiento",
+            "Simulación"
+        ],
+        "description": "Para salir, viajar o tomar fotos, ¿qué elegirías? ¡Tu sentido de la moda y tu intuición estarán a prueba!\n\nDisfruta un divertido quiz de moda con dos opciones, ilustraciones de chicas lindas y distintas situaciones.\n\n¡Jugar es muy fácil!\n• Observa la ilustración y el texto de la situación\n• Compara con atención los dos artículos\n• Elige el artículo que mejor combine con la escena\n\nEncontrarás vestidos, bolsos, bufandas y muchos otros artículos de moda.\n\n¡No se trata solo de elegir lo más lindo! También importan la utilidad y qué tan bien combina con cada situación. Pon a prueba tu capacidad de observación y tu criterio para encontrar la mejor opción.\n\n¡Incluye 40 etapas! Si no sabes cuál elegir, usa una pista y juega a tu propio ritmo.\n\nIdeal para quienes:\n• Disfrutan de las chicas lindas y la moda\n• Se interesan por combinar prendas y accesorios\n• Quieren jugar un quiz casual de dos opciones\n• Desean poner a prueba su observación e intuición\n• Buscan algo rápido para sus ratos libres\n\n¿Tú cuál elegirías? Encuentra el artículo perfecto para cada escena e intenta superar todas las etapas.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bf15dfcd9c970a30513bf6066def78a2f7a7a7e2742a0706e301c931e1678798.jpg",
+        "id": "01007C602A55C000",
+        "intro": "¿Qué artículo va mejor aquí?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Item Dress-Up! Happy Story",
+        "nsuId": 70010000138089,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/560ba1829331cd153fe9a985bbcbddf2e5c62e5712e893c8c8a99cba87f9bf55.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2c7b920ae9dba3feb8f02f9be2213744630601012f7e50e3bc57b8a7fdeb74d6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/20cdc3d88ac60c8d06a743e807ae40a2ba7a21753b8575913541ce29d30f05c1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5321b5fbd61de778824d082a655c4f7b883d1fcef5f158f02b2e56eb7963e029.jpg"
+        ],
+        "size": 264241152,
         "version": null
     },
     "70010000138102": {
@@ -637057,6 +637436,46 @@
         "size": 711983104,
         "version": null
     },
+    "70010000138448": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/85e3c1d26d80986001437c7b3d6ef4f934461de7be1e4f4bdc1ea5e89aebca4c.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Crees poder hallarlo antes de que se acabe el tiempo?\n\nEn cada imagen aparecen objetos cotidianos como patitos de juguete, frutas, útiles escolares, dulces y monedas. Encuentra el único objeto que no coincide en este desafío de observación.\n\nJugar es muy fácil:\n• Observa y compara los objetos alineados\n• Usa la lupa para elegir el diferente\n• Confirma tu elección para superar la etapa\n\nLa diferencia cambia en cada desafío: un objeto puede estar al revés, tener un color ligeramente distinto, estar incompleto o aparecer en una cantidad diferente. Comienza con etapas sencillas de unos 10 objetos y avanza hasta composiciones difíciles con más de 60 elementos.\n\nTienes 15 segundos para encontrarlo, así que tendrás que poner a prueba tu concentración y tu capacidad de observación. ¿Se acabó el tiempo o elegiste mal? Puedes intentarlo de nuevo todas las veces que quieras. Las etapas superadas quedan guardadas en una lista para que juegues unas cuantas cada día.\n\nLas reglas se entienden con solo mirar, por lo que tanto niños como adultos pueden disfrutarlo sin depender del idioma. Incorpora un reto rápido a tu rutina diaria y descubre lo difícil que puede ser detectar una pequeña diferencia.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3dd5ad71940affd9517dc94e02368e978b8c585e41e7a857453753aa35fb4ea3.jpg",
+        "id": "0100C9402A654000",
+        "intro": "¿Encontrarás al único diferente?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Odd One Out Challenge: Everyday Mind Workout",
+        "nsuId": 70010000138448,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/96c9948425858ce429066c38a6ca615e0cea7d497f1a26dffc7b07ddf80d21a7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5bc67fd58048e8d125d265fee5d03601787f28fb8867669b415509140fb9fca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3f97c5c612c045f25fa47691850d1de8f7fcae9526b561cb8c99b8c3aa54c8a2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5fec100af86f3a509953f11a3aab61c7321f6a5e4800dd7d6bb48a6f5d034cca.jpg"
+        ],
+        "size": 416284672,
+        "version": null
+    },
     "70010000138461": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/15132c02d1f439b44bf086d5e71ce4a86a99063d204e030e95f4ffb84cc9437d.jpg",
         "category": [
@@ -638145,6 +638564,47 @@
             "https://img-eshop.cdn.nintendo.net/i/816fb2a551507f83d7e1818bfa025078eda8e0fea976c606330feef68af819c2.jpg"
         ],
         "size": 0,
+        "version": null
+    },
+    "70010000138698": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7c763b0e79033a393a5fe82af30b6b0afab2eff8cd97ded5a81ace2dde834930.jpg",
+        "category": [
+            "Aventura",
+            "Simulación"
+        ],
+        "description": "The last train is a one-way ticket to death. Escape the subway of despair—\n\n[A thrilling death game loved by 2 million players, now unleashed on PC!] The massively popular mobile game with over 2 million downloads has been fully optimized for PC! Subway: 0% Escape is a multi-ending suspense adventure where your choices change the course of the story. Dive straight into the nail-biting tension with this complete premium package—no microtransactions or wait timers!\n\n◆ Story ◆\n\nThe midnight subway. 14 passengers, strangers to one another, board the last train for their own reasons. However, the train suddenly loses control, carrying them straight into a nightmare...\n\nOne by one, the passengers begin to die. \"Is the murderer one of us!?\"\n\nSurrounded by paranoia and doubt, can you escape this subway of death...?\n\n\n\nSohei Azumi\n\nA natural-born leader who usually takes charge and pulls others along. However, due to certain circumstances, he has lost his passion and approaches life half-heartedly. With no interest in career advancement, he just goes through the motions at work. Called back by his boss while drinking at a local bar, he begrudgingly heads to the office—only to get caught up in the incident along the way.\n\nMaika Kano\n\n A romantic at heart with a somewhat self-centered streak. Unable to move on from her ex-boyfriend, she hesitated to find new love—until she receives a text from him asking to get back together. Dressed up and on her way to meet him, she becomes entangled in the tragedy.\n\nYuzuru Satonaka\n\n Timid and lacking presence, he faces constant rejection even from part-time jobs. An aspiring game creator, he used to actively pitch his ideas, but after repeated failures, he has seemingly given up on life. Finally receiving a callback for an interview, he was rushing to the company when he was pulled into this nightmare.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/023bb833068a18b57e7d001cf8d1479c4023952ccc9a28d30566c24eb87d5fa2.jpg",
+        "id": "010062302A706000",
+        "intro": "With over 2 million downloads, this smash-hit suspense visual novel arrives on PC! Your choices determine the fate of 14 passengers trapped on a runaway subway train",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en"
+        ],
+        "name": "Subway: 0% Escape",
+        "nsuId": 70010000138698,
+        "numberOfPlayers": 1,
+        "publisher": "Voltage",
+        "rating": 13,
+        "ratingContent": [
+            "Violencia moderada",
+            "Uso de Alcohol y Tabaco"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b3db876b5be068d91c6d7e682fabece49df3b5b4fa83299819153056291cfa28.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d7a545b65d84dda5f6d3d3fbe8b7fe3cb66f40ff3d3bcbc30bf76495946fe16.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e3239df58ad381dc219c373f8099da2a5604d6a6cc18d036ba11e0adc598f315.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/afb0aa02209e5e5e97b00d5f9181c57b6ceac6fd5edababdabfba9ab72c8ec46.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/39a9878990991cd2b0b8e525aba7db7c9cd02f1e53f536a255fde326f5e800fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5ddcaa7745eeb6d6661765c50b55f4804b46ff385465962fb0573a3eef3adf89.jpg"
+        ],
+        "size": 860880896,
         "version": null
     },
     "70010000138755": {
@@ -640388,6 +640848,122 @@
         "size": 630194176,
         "version": null
     },
+    "70010000139457": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c52be2ac391839b40a047c1bf40f293281e48a8212bf18ec2e777c3ddbf49f72.jpg",
+        "category": [
+            "Rompecabezas",
+            "Aprendizaje"
+        ],
+        "description": "¿Y si la respuesta estuviera escondida entre números, símbolos y pistas que pasan desapercibidos?\n\nSeguro conoces esos acertijos que parecen fáciles… hasta que un pequeño detalle cambia la forma de verlos.\n\nEste juego de ingenio te reta a descubrir un código de tres dígitos a partir de notas misteriosas, ilustraciones y distintas pistas.\n\nCómo jugar:\n• Observa con atención la pregunta y la ilustración\n• Busca las reglas ocultas en los números y símbolos\n• Ingresa el número de tres dígitos cuando tengas la respuesta\n\nCada acertijo pone a prueba tu capacidad de observación y tu forma de pensar. Si una pregunta difícil te deja atascado, puedes usar la función de pistas para recibir ayuda.\n\nResuelve un acertijo a la vez durante un descanso o conviértelo en parte de tu ejercicio mental diario. Piensa por tu cuenta o comparte tus ideas con familiares y amigos.\n\n¿Listo para poner a prueba tu lógica y tu intuición? Descifra todos los códigos y completa la investigación!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4bb84dec831564ca02457905ecb562172ce58194d05ccc460614f36038987c26.jpg",
+        "id": "01004D902A942000",
+        "intro": "¿Podrás descifrar el código oculto?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Cipher Investigation Files -Can You Crack the Code?-",
+        "nsuId": 70010000139457,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/f6a5ee1f4338a8aaf1f37e75f5bee7b177dd26fc90302d48750080ad711b74f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7c889eb4244206b210650b1c3fffd91ef5b154b9b433d7caf97ce03a72a4a010.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/020c93cb4a2a7205cf81f6efd05c752863538c09e6635c8fc6fd4ef7255f4f31.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a8cb977ab4c2d52e0adbe5daed80e2057b8d56d94737716f91989c69c2190ca3.jpg"
+        ],
+        "size": 393216000,
+        "version": null
+    },
+    "70010000139463": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02d5ebe944e16570380d632cb870207a88fad5b7bc82b90f17551a18edf4cfe5.jpg",
+        "category": [
+            "Aventura",
+            "Fiesta"
+        ],
+        "description": "¿Y si una foto común ocultara algo que jamás debió aparecer?\n\nA primera vista, todo parece completamente normal. Pero si observas con atención, quizá descubras una anomalía inexplicable escondida en la imagen.\n\nExamina con cuidado fotografías paranormales de aspecto realista y encuentra la presencia aterradora que se oculta en ellas en este juego de acertijos visuales de horror.\n\nCómo jugar:\n• Observa la foto con atención\n• Busca los detalles extraños o sospechosos\n• Toca el lugar que encontraste para responder\n\nCuando aciertas, descubrirás una explicación de la anomalía, junto con una historia breve sobre el terrible suceso relacionado con ese lugar y lo que ocurrió después de tomar la foto.\n\nEncontrar la anomalía es solo el principio. Conocer la historia detrás de cada imagen hace que el miedo sea aún más profundo.\n\nLas escenas transcurren en lugares cotidianos como posadas, estaciones de tren, escuelas, cines y casas. Cuarenta fotografías paranormales te están esperando.\n\nSi te gustan el horror y las historias de fantasmas, buscar detalles extraños o los juegos que ponen a prueba tu capacidad de observación, este desafío inquietante es para ti.\n\n¿Tendrás el valor de descubrir todas las presencias ocultas y conocer las historias aterradoras que hay detrás?\n\nTodos los fenómenos paranormales y episodios de este juego son ficticios.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/86241887ac98c6fdcfc59a14e4c6225edd1f589bd5ca7397e78a8ba3ce8e6d4d.jpg",
+        "id": "0100AA002A944000",
+        "intro": "¿Lograrás detectar lo imposible?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Paranormal Photo Lab: Can You See Them?",
+        "nsuId": 70010000139463,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/90997896362c7377e8275f8b3e388ee495bfe3124e23c978206db27ab3747d97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8b48a66b26599b51ced948ec2395792c8797380476d32a4fccce3ed3dee02a89.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7dd595333c758b715234322107ad10ca99355f81eea7a18f7617d989acdfa37d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dc2d60ba279aedf8c0412368c7549e0ef2ea5bbd8c4a54d2ae825265a6a3c3e2.jpg"
+        ],
+        "size": 202375168,
+        "version": null
+    },
+    "70010000139475": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1522b91270e5818def706ddb4f2d5cfc9ba9bbf16ca5b20f13a61515fb139be4.jpg",
+        "category": [
+            "Aprendizaje",
+            "Rompecabezas"
+        ],
+        "description": "¿Podrías reconocer un país solo por su silueta?\n\nTal vez conoces su nombre, pero ¿conoces su forma? Aprende geografía mundial de una manera sencilla y entretenida con un cuestionario sobre las siluetas de los países.\n\nCómo jugar:\n• Lee el nombre del país que aparece\n• Elige la forma del país que corresponde\n• Colócala en el marco\n• Consulta su ubicación en el mapa del mundo y descubre datos interesantes\n\nHay países cuyo nombre conocemos, pero cuya forma puede ser mucho más difícil de reconocer de lo que parece. Cada respuesta ofrece un nuevo descubrimiento y ayuda a entender mejor el mundo.\n\nUna excelente forma de despertar el interés de los niños por la geografía, repasar conocimientos para los adultos o ejercitar la mente en familia. Juega unos minutos cuando tengas tiempo libre y conoce mejor los países del mundo.\n\nLos nombres, las formas y las fronteras de los países y regiones que aparecen en este juego pueden simplificarse con fines educativos y de jugabilidad. Las referencias a fronteras y territorios no respaldan ni afirman la soberanía o la posición política de ningún país o región en particular.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f2fcfdba8996a10da30fbc7a0fbd55abe812ba43e4b5236a2e22e6114aade526.jpg",
+        "id": "010091A02A948000",
+        "intro": "Reconoce la forma,\naprende del mundo",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Slot & Learn WORLD COUNTRY SHAPES",
+        "nsuId": 70010000139475,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/9e252bad9513cddca65af9296d61c24b72586f7e4872767f777260112c275515.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b270d40cb3efd782aa82a548915fa7c79d92e066038d0c4fa93f0effc8693ad6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7296282bca9bdbfaa4cefe2f29b1f07298620202716029683e9b608a3ab91c97.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/53523ac7ee4d4c488baaf294db44a11d3d1ed4e021e4ae47f06a244bf03e2f6a.jpg"
+        ],
+        "size": 330301440,
+        "version": null
+    },
     "70010000139487": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/83e7a6de3515ecd8088167f5561bc05d21294dfd6641fec383566e923647e16d.jpg",
         "category": [
@@ -640424,6 +641000,84 @@
             "https://img-eshop.cdn.nintendo.net/i/21ec022499a9978a7874e948bf4c9ee847ef4d451692acd32c04e8032c30cacf.jpg"
         ],
         "size": 149946368,
+        "version": null
+    },
+    "70010000139493": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/93ae9747b0313dea6c166ba77d76e3fa6687f020937367e9ddce00d4af1eeae3.jpg",
+        "category": [
+            "Rompecabezas",
+            "Aprendizaje",
+            "Entrenamiento"
+        ],
+        "description": "¿La solución está frente a tus ojos? Pon a prueba tu ingenio con acertijos de palitos que te harán pensar de una manera diferente.\n\nSupera 40 etapas usando la lógica y un poco de creatividad. Lee con atención cada desafío y descubre dónde colocar el palito.\n\nCómo jugar:\n・Lee el desafío que aparece en pantalla\n・Piensa dónde colocar el palito\n・Colócalo correctamente para cumplir la condición y superar la etapa\n\nEncontrarás desafíos muy variados: hacer que una ecuación sea correcta, formar una figura específica o cumplir una condición con números. Incluso el problema más difícil puede resolverse al cambiar un poco tu forma de verlo.\n\n¿Te quedaste sin ideas? Puedes usar pistas, así que quienes empiezan con los acertijos también pueden jugar con confianza. Piensa por tu cuenta o diviértete imaginando la respuesta con tu familia y tus amigos.\n\nIdeal para pasar el rato, ejercitar la mente todos los días o disfrutar unos minutos libres. ¡Usa tu ingenio y trata de superar todas las etapas!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c867c0f7339dc31c41a5bda2cda00b2003e79224e1bdd2e7489a6037b5d05616.jpg",
+        "id": "0100BA102A94E000",
+        "intro": "¿Dónde colocarías el palito?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Matchstick IQ Puzzles: Think Outside the Box",
+        "nsuId": 70010000139493,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4d864cd0d6b34e578f8e715f910b34fa5b0449d0bd9ed0124d393bf0bd20694c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/54a78b8ca647f968d68bebf3c0570ad40055f9f16e50c6ad3cf9c970e0142ffb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d665e8bdb28b62fa8d7593c7bf80ab389115bf94e81e92ca5421a069b57893e3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/75866e842832c33b2d618b3f3f28c03194d8ef2643cdd305c526efc160120c46.jpg"
+        ],
+        "size": 236978176,
+        "version": null
+    },
+    "70010000139511": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/288f5f4b5330b504a689b93d5c6cd58ea9b78e37aceec7f2371f47c0dba61f17.jpg",
+        "category": [
+            "Aprendizaje",
+            "Rompecabezas",
+            "Entrenamiento"
+        ],
+        "description": "¿Te animas a formar palabras en japonés, letra por letra?\n\nAprender un nuevo sistema de escritura puede parecer difícil, pero una imagen puede ayudarte a recordar cada palabra. Este divertido juego de preguntas para aprender japonés te permite familiarizarte con el hiragana mientras completas palabras sencillas.\n\nCómo jugar:\n・Mira con atención la imagen y piensa qué representa\n・Descubre qué hiragana falta en la palabra\n・Elige la letra correcta entre las opciones para completar la palabra\n\nDisfruta ilustraciones de comida, medios de transporte, objetos cotidianos y mucho más mientras te acercas a las palabras japonesas y al hiragana.\n\n¿No sabes cuál elegir? La función de pistas te ayuda cuando te quedas atascado. Avanza una pregunta a la vez: es ideal para practicar durante un descanso breve o darle un pequeño entrenamiento a tu mente.\n\nTanto si estás empezando a estudiar japonés como si quieres repasar lo básico, las reglas sencillas te permiten jugar a tu propio ritmo. Mira, piensa, elige un hiragana y completa la palabra.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e867b5ea7f4bb4bb3f70965cbb938bc8aa00505391c86e32578b7f3700004e5c.jpg",
+        "id": "010063702A954000",
+        "intro": "Mira, elige y aprende hiragana",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Pick & Learn HIRAGANA",
+        "nsuId": 70010000139511,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/bdd6fac9275d137c2b33ced477be88ac8298bc29c5bb65d933af7b370c283dca.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7a69adef2fe8bd4bf91e2bfbd2acca8da23b952f5b7fc858b6235c7cfd9f2dbc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/78374f185849be10468fef8e7102dfa70868364497164fe5f162e10625a373d0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/149e9fe6575d16edb269770aa4c0e2a8db9d515b069561e6c5d22fe09c5700fe.jpg"
+        ],
+        "size": 162529280,
         "version": null
     },
     "70010000139517": {
@@ -641986,6 +642640,90 @@
         "size": 263192576,
         "version": null
     },
+    "70010000140083": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ea71d9c4f00e4e700e2313de775a46ab7806d16cb540ae63fcd63d668279aa22.jpg",
+        "category": [
+            "Rompecabezas",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Puedes reconocer al animal correcto y armar su estilo? Si te gustan las ilustraciones de personajes y los rompecabezas rápidos, este reto salvaje es fácil de comenzar.\n\nTigres, lobos, gorilas, mamuts, leones y más aparecen como originales personajes furry masculinos. Cada ilustración está dividida en tres paneles horizontales que se mezclan para formar un rompecabezas de montaje.\n\nCómo jugar:\n• Revisa el animal indicado en el reto.\n• Desliza los paneles a la izquierda o a la derecha para cambiarlos.\n• No te dejes engañar por los demás animales y alinea los paneles del animal solicitado.\n\nHay otros animales mezclados entre los paneles. Observa con cuidado sus características y decide cuál corresponde. Disfruta del arte furry mientras pones a prueba tu capacidad de observación.\n\nIdeal para una pausa breve, un poco de entrenamiento mental o una partida divertida con tu audiencia durante una transmisión. ¿Listo para crear el montaje más salvaje?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aa6ff6310da6a86b74f014675d9c9b88ed34f3d9f5e3381da2e5d95ea3393c91.jpg",
+        "id": "010039602AA5C000",
+        "intro": "¡Arma un look furry salvaje!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Match & Howl! Wild Furry Montage Puzzle",
+        "nsuId": 70010000140083,
+        "numberOfPlayers": 1,
+        "publisher": "MASK",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2e01ee3d43a5ef37d89c3ba1b71472eb2ce45a69a1552e2da03da41970dcc975.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/618b24411e0d2899e409ae931f696716665640447abe23faece7e8bcb9441c96.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fb6102ac12af9da406f3a61c649fa013f0a6dfe94e9e7e0c0f643880b9012edf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/98f36e77efd69b51c0d508f4ee9e71a20a6aedc74053cdcbbbeb747fb4f9a59e.jpg"
+        ],
+        "size": 132120576,
+        "version": null
+    },
+    "70010000140089": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f85abebc5d1f043e24aa403c9e4f580194e2c4501bc9438e1902ee32dc3ff484.jpg",
+        "category": [
+            "Rompecabezas",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Qué hace que un uniforme se vea tan impecable?\n\nDisfruta el estilo pulcro y el atractivo confiable de hombres adultos con uniforme, representados en ilustraciones con aire de anime.\n\nGira los paneles y completa cada imagen en este relajado juego de rompecabezas.\n\nCómo jugar:\n• Observa los paneles con la orientación mezclada\n• Gira cada panel con un toque rápido\n• Alinea todo para completar la ilustración\n\nA medida que avanzas, las imágenes se dividen en más paneles y cada etapa ofrece un reto mayor. Examina cada detalle con calma o confía en tu intuición para colocar todo en su sitio.\n\nConoce una variedad de uniformes y personajes con diferentes rostros y edades. Encontrar a tu favorito es parte de la diversión.\n\nIdeal para quienes disfrutan de los hombres con uniforme, el encanto masculino con un toque inesperado, las ilustraciones estilo anime y los rompecabezas breves que ponen a prueba la observación. Juega a tu ritmo y disfruta una partida cuando quieras.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/205cd96a5aa49c1a491094bbb3decd27e130a4198696c1444907ed8395ab12e4.jpg",
+        "id": "010002302AA5E000",
+        "intro": "¿Les queda bien el uniforme?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Align Them! Uniform Hunks Puzzle",
+        "nsuId": 70010000140089,
+        "numberOfPlayers": 1,
+        "publisher": "MASK",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/317752364490f61f64b2d3f05e0d3ce8a513306884f41a9d8d5c3a7a67f80f31.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9fa1dfba9dd73106bf86a931ea4853c5e627b38a666d1c2659d3e9b98257f03e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fce1f365936f034855ba952ff9bee65ba098159d3aa419df32ae65f5e108f0e2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ec7af3f5dc9e97a348566cc9e6f74db538bcad6757ad734ce7801a58c5e98bef.jpg"
+        ],
+        "size": 127926272,
+        "version": null
+    },
     "70010000140095": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0b28b856abc234d87112f25a13c30a866ebf61bb5e65d5e9961daacdac5a803e.jpg",
         "category": [
@@ -642026,6 +642764,169 @@
             "https://img-eshop.cdn.nintendo.net/i/074dfebee9d32aa89d0ff723322a17026596afbaf385a4b08812edb30ac1e851.jpg"
         ],
         "size": 226492416,
+        "version": null
+    },
+    "70010000140113": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ee772d0c637ec14fe2ba57e27080760003257912a702462833af5be0b1e08cf5.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Cuántas cosas de todos los días esconden una sorprendente historia relacionada con la guerra?\n\nDescubre el lado menos conocido de la historia militar en un juego de trivia con cuatro opciones. Inventa­ciones inesperadas, estrategias ingeniosas, historias curiosas y el origen de objetos familiares aparecen en preguntas inspiradas en conflictos de distintas épocas.\n\nCómo jugar:\n・Lee con atención cada pregunta\n・Elige una respuesta entre cuatro opciones\n・Consulta la explicación detallada después de responder\n\nCuando un hecho histórico tiene varias versiones, el juego también presenta esas distintas posibilidades. No necesitas ser experto en historia: las pistas ayudan a que cualquiera pueda comenzar y aprender durante la partida.\n\nIdeal para quienes disfrutan la historia, la trivia militar y las curiosidades, para quienes quieren conocer el origen de cosas cotidianas o para quienes buscan un quiz rápido de opción múltiple. Pon a prueba tus conocimientos y comparte los descubrimientos más sorprendentes con tus amigos y tu comunidad.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bc58700ddef02958a6d3c17ef1f07e63810273f82a3ef6a26761a9145535cecd.jpg",
+        "id": "010097402AA66000",
+        "intro": "¿La guerra cambió nuestra vida diaria?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Quiz! Unbelievable War History",
+        "nsuId": 70010000140113,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/67927aec2d93459446c28920cd7b2b1fdc4700498944402ee5614aa7e736ff5f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/14da24cf8d60c2b85ee8ec8bc58bc78d5cd9556b3c161659189edc738f90c9f5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5b299c7c96bed88af4587b3ccae965b82e72e69c95a29f4c94ba51db9d440731.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6fafd4c83a7af5f4031ea45cb5a9e89a7a87bcc1fddc98bd4b68f681a9abb3b3.jpg"
+        ],
+        "size": 190840832,
+        "version": null
+    },
+    "70010000140125": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/be79b754945a1f4d83c3aafa8d7c936799b89d259328be03da6300575dd2fde1.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "Cuando una fórmula química tiene un espacio en blanco, ¿puedes recordar qué elemento falta?\n\nEste juego de rehabilitación química te ayuda a despertar tus conocimientos sin presión. Comienza con fórmulas conocidas de la escuela y avanza poco a poco hacia sustancias presentes en la vida cotidiana.\n\nCómo jugar:\n• Lee la consigna y observa la fórmula\n• Elige el elemento que falta entre cuatro opciones\n• Lleva tu respuesta hasta el espacio en blanco\n• Lee la explicación para conocer mejor la sustancia\n\nNo hay límite de tiempo ni puntuaciones, así que puedes pensar con calma y avanzar a tu propio ritmo. También hay pistas para cuando necesites un poco de ayuda.\n\nEs ideal si solo recuerdas algunas fórmulas, quieres repasar química de manera relajada, te interesa descubrir qué hay detrás de las sustancias cotidianas o disfrutas los rompecabezas y los juegos para ejercitar la mente. ¡Haz una pausa y dale un pequeño reinicio a tu cerebro!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3df63b443b23091516a80e9a1cfe2ed1037f23519da9f37afd27063f883c36b1.jpg",
+        "id": "0100F9802AA6A000",
+        "intro": "¿Tu cerebro químico despertará?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Brain Rot Rehab Chemistry Test",
+        "nsuId": 70010000140125,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/3068e37442ff14749b152f65adffbeb4ddd2ede2f6b72d45194c61b33a2e4d4c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9f5a8bcdb2d7a1e938a3b8fcf6ab508df3d4719f4c7954401fb4c3459acff8b6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c63b8fd4d87b564198808805c6c6820b8eefd7ed712df15d7d25dee84356e51c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e70b2ec14870d3e1229c2108e207521f08b08e5609a9edc1f7d8e5032ab4003a.jpg"
+        ],
+        "size": 236978176,
+        "version": null
+    },
+    "70010000140131": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ec8820ddba3112772e5370f6edfef5dcd79ba40724a944fb517be40207ff0619.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Sientes la mente un poco lenta después de ver tantos videos cortos? Dale un reinicio suave con un juego de rehabilitación de las cuatro operaciones.\n\nCompleta el espacio vacío de cada ecuación con el símbolo correcto: +, −, × o ÷.\n\nEjemplo:\n10 − 3 □ 2 = 4 → la respuesta es ×\n\nCómo jugar:\n・Mira la ecuación y piensa qué símbolo falta\n・Elige el símbolo correcto entre cuatro opciones y llévalo hasta el espacio vacío\n・Lee la explicación para entender el cálculo cuando aciertes\n\nNo hay límite de tiempo ni puntuación, así que puedes resolver todo a tu propio ritmo. Empieza con ecuaciones sencillas de dos números y avanza hasta las más exigentes, con cuatro números. También encontrarás el reto de recordar que la multiplicación y la división se calculan primero: un ejercicio ideal para activar la mente.\n\nAdemás, hay pistas disponibles, así que no pasa nada si las matemáticas no son lo tuyo.\n\nEs ideal para quienes sienten la mente oxidada por el exceso de videos cortos, quieren hacer trabajar el cerebro durante un descanso o desean volver a practicar el cálculo mental y las cuatro operaciones. A los fans de los rompecabezas y a quienes juegan con amigos o su audiencia les encantará preguntar: «¿Cuál será la respuesta?»",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b325aab400ec349c5e8510f3bc585162246b2dc9c7cd37ed2d0e897b1b33457e.jpg",
+        "id": "010048D02AA6C000",
+        "intro": "¡Despierta tu cerebro\ncon rehabilitación matemática!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Brain Rot Rehab Math Test",
+        "nsuId": 70010000140131,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2f65c27d2ca88cc2e3849e56786f5eec68e7a03c81b491f6e39bc6c511a32dfd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1b14646da43cca53bfbba0548e913d7d7ec5fe23c85bfaa411d50b84fa31ec58.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/deaa08db0d52c2f15c95877dd0a50e5f3043f4f2fac9e9fa501e7c4ffb1dab6e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a3c875a920c87134143070f22836bde2db96182651ef646efab01b50f6127bc5.jpg"
+        ],
+        "size": 231735296,
+        "version": null
+    },
+    "70010000140143": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9c90ec81b647be1ec7f046495900dfbb7ede9d4790497d4ae8a21e4a167226a8.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿El paisaje de una ciudad puede revelar en qué país se encuentra?\n\nTal vez reconozcas algunos de los lugares más famosos del mundo, pero ¿podrás elegir la bandera correcta cuando tengas cuatro opciones frente a ti?\n\nObserva escenas de ciudades con monumentos famosos y relaciona cada una con la bandera de su país en este juego de geografía.\n\nCómo jugar:\n• Mira el paisaje de la ciudad y piensa en qué país está\n• Elige la respuesta correcta entre cuatro banderas\n• Toma la bandera con el cursor táctil y llévala hasta el asta\n• Si aciertas, la bandera se izará y podrás leer un breve dato sobre la ciudad\n\nAvanza de los niveles iniciales a los intermedios y los avanzados. En los niveles más difíciles aparecerán banderas parecidas, así que compáralas con atención antes de elegir.\n\n¿Necesitas ayuda? Usa el botón de pista para saber en qué continente se encuentra el país.\n\nRecorre el mundo desde tu pantalla y conecta ciudades con sus banderas. Es ideal para quienes disfrutan la geografía, los viajes y los monumentos, para una partida rápida a solas o para jugar en familia y con amigos. También es una buena forma de animar a tu audiencia durante una transmisión de videojuegos.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d231e5c9afe24a60f6cc13e1b761454bc5ee2db147100a137e4f24e4bf0620a0.jpg",
+        "id": "01003BF02AA70000",
+        "intro": "¿Puedes colocar la bandera correcta?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Which Country Is This? Around the World City Quiz",
+        "nsuId": 70010000140143,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/dfbbaa03bd19e2a8d7225d01499e915f42636640cf28a879900067a8d5e3398b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3ac579a0585a118c805d81c53966cb33da91ea0708683cacda7b34053b45ef32.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d9d43c1c449195e2542cd96f1e235683adde3a68f57784228ca12e61e744d13d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e51c7f90ce9d39435d896534c186c57e9ff13a045c448589a9e93a329e0406a7.jpg"
+        ],
+        "size": 218103808,
         "version": null
     },
     "70010000140156": {
@@ -642503,6 +643404,88 @@
         "size": 109051904,
         "version": null
     },
+    "70010000140248": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/256437c6cbdafbb13d809715a5fcc85a4d20bca2c5692404ab3550e7378e83db.jpg",
+        "category": [
+            "Rompecabezas",
+            "Entrenamiento",
+            "Aventura"
+        ],
+        "description": "¿Qué fue lo que realmente le quitó la vida a la víctima?\n\nObserva ilustraciones de escenas de envenenamiento, revisa cada detalle y descubre qué alimento u objeto se usó para ocultar el veneno en este misterio de una respuesta por caso.\n\nUna comida cualquiera, un vaso a medio tomar o un objeto de uso diario… Hasta la escena más normal puede esconder una pista que lleve a la verdad.\n\n¡Jugar es muy fácil!\n・Lee la situación y observa la ilustración\n・Deduce qué se usó para envenenar a la víctima\n・Usa las pistas para encontrar la respuesta\n\nSolo necesitas capacidad de observación y razonamiento. Cada caso se resuelve con una sola respuesta, así que puedes disfrutarlo en cualquier rato libre.\n\nPiensa a solas o comparte tus teorías con familiares y amigos. ¿Qué parece sospechoso? ¿Qué pudo haber provocado la tragedia?\n\n¿Podrás descubrir la verdad detrás de cada muerte? Pon a prueba tu mirada detectivesca y revela el objeto inesperado usado en cada envenenamiento.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5429584594c607e514ea7012ce965b99c155e36855843279b39c56ad7ee57684.jpg",
+        "id": "010085A02AADE000",
+        "intro": "¿Una sola mordida\nrevela al culpable?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Drop-Dead Delicious!? Poison Mystery",
+        "nsuId": 70010000140248,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0820c407e54b4a8b69033bab37e1ebf708d51191bdecce2b400a80c9b77ffbe0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/52c52a097417a5608a5b22e4505dd90825b35f509681d3c77699fe3a5a09206e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7a31c8ed0857f7c5c5bf05c7491a916b03bd17e0efc13d6535faf155bbf61215.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0d6c2eec22cbd06fe7759bd80b46ed8abc671beba67d67d941777f810e616d9e.jpg"
+        ],
+        "size": 204472320,
+        "version": null
+    },
+    "70010000140254": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df866f5277894dab24260c6f49c29393b0423b64bda2fe62b3f6c4345813da54.jpg",
+        "category": [
+            "Aprendizaje",
+            "Rompecabezas",
+            "Entrenamiento"
+        ],
+        "description": "¿Qué tanto conoces las banderas del mundo?\n\nTal vez aprendiste algunas en la escuela, pero ¿todavía puedes relacionar cada diseño con su país? Observa una bandera y completa el nombre del país en este divertido juego de preguntas fácil de disfrutar.\n\nCómo jugar:\n• Observa con atención la bandera\n• Elige las letras correctas entre 12 opciones\n• Forma el nombre del país\n• Lee un dato curioso sobre la bandera después de responder correctamente\n\nDesde las banderas más conocidas hasta las más difíciles, ¿cuántos nombres de países podrás identificar?\n\n¿Te quedaste pensando en una pregunta complicada? Usa una pista para recibir un poco de ayuda. No necesitas ser experto en banderas para aprender mientras juegas.\n\nEl formato rápido de una pregunta a la vez es ideal para un descanso corto, ejercitar la mente o pasar un buen rato. Juega por tu cuenta, consulta con tu familia y amigos, o invita a tus espectadores a descubrir la respuesta contigo.\n\nObserva, piensa, aprende y conviértete en un experto de las banderas del mundo. ¿Podrás completarlas todas?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/93a831441edb72f4d5b0f37f0a3b005a5ce96dc2ae1e13dd4e42300f5821e6cb.jpg",
+        "id": "010081A02AAE0000",
+        "intro": "¿Puedes reconocer el país por su bandera?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Quick & Fun! World Flag Quiz ~ Pick Letters & Train Your Brain! ~",
+        "nsuId": 70010000140254,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7dedfb67489d47abefd4babde0469398c1386cde68bc4a664dec0151b52d83e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c09cdb1b8fdc81fc0d38446c46e714098c0d457d55824d700a31ee822ab809f3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3069d406fa3335251505f24669dbf9630c7b5ba371fdf9a430cddc37802ba62b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/946b9fe261d8773881879d8d18c595b448ad23e406dac773b8cae27d39d9ee66.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f35e4450a2351d2eb41ac23b309ee826be5fe9f084af73fe17d4906eed3d1ecd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7a8c25a45aa3271779e20175b62f1e36da9d6200eaf0dfedfef6573ddf8387de.jpg"
+        ],
+        "size": 135266304,
+        "version": null
+    },
     "70010000140260": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ed0eb3b63329adfa88ee7805f8b270834af9509c0f316709656a8c347c25ad27.jpg",
         "category": [
@@ -642578,6 +643561,45 @@
             "https://img-eshop.cdn.nintendo.net/i/90a55bbfcdaf644b4eea4bf8eff0bb400cc559663340041f6467ba339cfb051e.jpg"
         ],
         "size": 166723584,
+        "version": null
+    },
+    "70010000140272": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21665c6fc656ea3d5f67ec2707b2065ce3af02356e027a4d1558c16399b19604.jpg",
+        "category": [
+            "Rompecabezas",
+            "Entrenamiento"
+        ],
+        "description": "¿Listo para poner a prueba tu mirada?\n\nDisfruta del sol y del ambiente de una piscina en pleno verano con un rompecabezas visual protagonizado por mujeres hermosas en traje de baño y paisajes llenos de color.\n\nObserva la imagen con atención y busca la diferencia escondida.\n\n• Examina la escena detenidamente\n• Encuentra el lugar que no coincide\n• Descubre la respuesta correcta y pasa al siguiente desafío\n\nA simple vista, todo puede parecer igual, pero siempre hay un pequeño cambio esperando ser descubierto. Revisa los trajes de baño, los objetos cercanos y los detalles del fondo.\n\nSus reglas sencillas y su ritmo relajado lo convierten en una opción ideal para principiantes y amantes de los rompecabezas. Juega a solas o compara tus hallazgos con familiares y amigos.\n\n¿Podrás encontrar todas las diferencias? Relájate junto a la piscina y demuestra qué tan buena es tu capacidad de observación.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d980df1de434dea1718242a75a2a8a18465f285a18c8a58a3b9b8e1c4dd4767c.jpg",
+        "id": "010010102AAEA000",
+        "intro": "Verano en la piscina: ¿puedes notarlo?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Poolside Start with Swimsuit Beauties Summer Spot the Difference",
+        "nsuId": 70010000140272,
+        "numberOfPlayers": 1,
+        "publisher": "MASK",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8dcd864c4b26a1ee0466bd494c79624b545d2caba81b3f271f19ee0ac644491a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/84717d8cac34fa1f29b049a99dc01580b328bfe320b281c79c4003f96beab0ea.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/efe53a13d4eb677b090049de62c3513be24a592d8217eb3d7cff938890517529.jpg"
+        ],
+        "size": 226492416,
         "version": null
     },
     "70010000140288": {
@@ -643143,6 +644165,43 @@
             "https://img-eshop.cdn.nintendo.net/i/52766a80862c61023b48cc2d160aa43829721530fcaf68ebd77fb6004513cd22.jpg"
         ],
         "size": 6048186368,
+        "version": null
+    },
+    "70010000140506": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bab929d16de2a41f017eb9cee9e0a6d0fc2668d19fb57cb06c89d54f5a8011d1.jpg",
+        "category": [
+            "Rompecabezas",
+            "Fiesta"
+        ],
+        "description": "¿Te gustaría disfrutar de un descanso lleno de sol y rompecabezas? Este rompecabezas de rotación, fácil de entender, te invita a disfrutar de fotos veraniegas de la playa con chicas lindas en traje de baño.\n\nLas reglas son sencillas, incluso si no se te dan muy bien los rompecabezas. Observa la imagen con atención y usa tu capacidad de observación para descubrir la orientación correcta de cada pieza.\n\n• Revisa la imagen y encuentra las piezas que están al revés\n• Gira cada pieza hasta colocarla en la posición correcta\n• Alinea todas las piezas para completar la imagen\n\nLas coloridas escenas de playa transmiten toda la alegría del verano cada vez que completas una foto. Mira la imagen completa, identifica lo que debes corregir y confía en tu intuición.\n\nCon reglas simples y una jugabilidad rápida e intuitiva, es ideal para una pausa breve, un rato de descanso o para despejar la mente. Disfruta el ambiente de la playa y pon a prueba tu capacidad de observación.\n\n¿Podrás girar cada pieza correctamente y completar la foto perfecta del verano?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e13920e97d9a0350e6c6023fe0ac0ef2c4fd0baada9842d64008cb652c729f10.jpg",
+        "id": "010077002AB82000",
+        "intro": "¿Podrás completar la foto perfecta del verano?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Super Cute! Midsummer Beach Girls Puzzle",
+        "nsuId": 70010000140506,
+        "numberOfPlayers": 1,
+        "publisher": "MASK",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/a0abf234d36fcbb86857746bd1ca9b07f0ad34ef091d895558b0e9c1792ef4dd.jpg"
+        ],
+        "size": 91226112,
         "version": null
     },
     "70010000140584": {
@@ -644585,6 +645644,98 @@
         "size": 6239027200,
         "version": null
     },
+    "70010000141105": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d2f47ff9151f241b50dbdf503783359f32412f0955f1c81e8d3c73fa90cbcf55.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Comunicación",
+            "Juego de rol"
+        ],
+        "description": "Un mal día en la carretera y, al abrir los ojos, eres de plástico, naranja y estás plantado en mitad de la calle con más tráfico de la ciudad.\n\nVivir como un cono no entraba en tus planes. Hasta que las chicas empezaron a fijarse en ti.\n\nTodas las mujeres que conducen, van en moto o trabajan en esta calle llevan algo al extremo. Velocidad. Normas. Furia. Paciencia. Ninguna busca un cono, y a todas tendrás que conquistarlas una a una.\n\nCada palabra que dices cambia el camino entre los dos. La respuesta correcta abre una ruta, pero con la incorrecta, pasa de largo sin mirarte.\n\nEntre escena y escena, escríbele directamente por el chat del juego. Sí, los conos pueden mandar mensajes. Mejor no preguntes.\n\nLa piloto de carreras callejeras no frena por nadie. La agente de tráfico tiene la multa preparada antes de que abras la boca. La profesora de autoescuela te corrige todo, hasta tu forma de ligar. Y la operaria del turno de noche es la única que parece saber que no siempre fuiste un cono.\n\nGasolineras de neón, cruces colapsados y autopistas vacías al atardecer. Esta ciudad vive del tráfico, y en cada esquina hay una oportunidad de acercarte un poco más.\n\nEl reloj empezó a correr en cuanto tocaste el asfalto. Treinta días. ¿Cuál de ellas merece el viaje?\n\n\nCARACTERÍSTICAS:\n\n● UN ELENCO DE CHICAS IMPOSIBLES: Pilotos, policías, mecánicas y muchas más, cada una llevada al límite de su personalidad.\n\n● DIÁLOGOS CON CONSECUENCIAS: Cada respuesta cambia la relación. Si dices lo que no debes, pierdes terreno enseguida.\n\n● CHATEA CON ELLAS: Mándales mensajes entre escena y escena para que no dejen de pensar en ti.\n\n● UNA AFINIDAD QUE HAY QUE GANARSE: Las citas y los momentos íntimos se desbloquean a medida que crece el vínculo. Cuanto más difícil es la conquista, mejor es la recompensa.\n\n● IMÁGENES EXCLUSIVAS PARA LA GALERÍA: Las ilustraciones se desbloquean conforme avanzan las relaciones. Cada chica esconde su propia historia visual.\n\n● VARIOS FINALES: Cada ruta se desarrolla de forma distinta, y no todos los caminos acaban en romance.\n\n● 30 DÍAS EN LA CARRETERA: Cada día que desperdicias, una ruta se cierra para siempre.\n\n\nNo paran por un cono. Pasan de largo.\n¿Conseguirás que alguna pise el freno?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f878f8379a10afff36d30fd87047761cce5fee175eb3f016b0b48c3dd342a300.jpg",
+        "id": "0100F0202ACCC000",
+        "intro": "Sin brazos. Sin piernas. Naranja chillón.\nY las chicas más guapas de la ciudad se paran justo delante de ti una y otra vez.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Reborn as a Traffic Cone: Road to Love Girls",
+        "nsuId": 70010000141105,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/edc02240c92275a8f16b5878cf84bbf747b27e9e58062c184d20d67efa8760c5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/74e6aad4b9a4f76943d4266bc237a5218fd79a9fb16634b3cdd7c6a96111b6c9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3bd7d43859a685b3109b15c97cee153ec12d8f9da2ac7b7d50a6b86210c2297e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/74634456027863e6a8983e23b948028251bacbc8c5d4593419a4603a837dbe5c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4b427b6a6b691cb0d7da47b32ef102acb8bb270ca1df1b62bdb5dfabc37b648c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/caa90e6e53acf6e345e5ffd61770025823fa8b7bd38c8c942655360d3ac0cdc1.jpg"
+        ],
+        "size": 980418560,
+        "version": null
+    },
+    "70010000141111": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7602552204620941c047cbfd7d6a8b710b6a226ca78b7202bc3d9dce9b3fb08a.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Comunicación",
+            "Juego de rol"
+        ],
+        "description": "Solo ibas a cruzar la calle. Ahora eres naranja, de plástico y estás en mitad de la avenida con más tráfico de la ciudad, viendo pasar cada día a los chicos más atractivos del lugar.\n\nCada hombre de esta carretera vive a todo gas a su manera. Uno vive para la velocidad, otro se rige por las normas y otro lleva años sin calmarse. Para acercarte a cualquiera de ellos, tendrás que descubrir la versión que no enseña a nadie.\n\nTus decisiones marcan el rumbo. Di lo correcto y frenará por ti. Di lo que no debes y el semáforo se pondrá en verde. Entre escena y escena, escríbele por el chat del juego. Un cono con teléfono. Tú déjate llevar.\n\nEl motero nunca se queda quieto. El policía motorizado es todo profesionalidad… hasta que deja de serlo. El mecánico habla más con los motores que con las personas. ¿Y el camionero de la ruta nocturna? Últimamente pasa por tu esquina demasiado a menudo.\n\nGasolineras de madrugada, autopistas bajo el neón y cruces por los que todo el mundo acaba pasando. En esta ciudad, las conexiones surgen en la carretera.\n\nTienes 30 días. ¿Por quién merece la pena parar?\n\n\nCARACTERÍSTICAS:\n\n● UN ELENCO DE CHICOS INOLVIDABLES: Pilotos, policías, mecánicos y muchos más, todos atrevidos, intensos e imposibles de descifrar al principio.\n\n● DECISIONES QUE LO CAMBIAN TODO: Cada respuesta te acerca a él o lo aleja. Presta atención.\n\n● CHATS PRIVADOS: Escríbele entre escena y escena y construye algo que solo sea de los dos.\n\n● UN VÍNCULO QUE SE CONSTRUYE PASO A PASO: Las citas y los momentos íntimos se desbloquean a medida que crece la conexión entre los dos. Los que más se resisten son los que más merecen la pena.\n\n● IMÁGENES EXCLUSIVAS PARA LA GALERÍA: Desbloquea ilustraciones conforme avanzan las relaciones y descubre la cara oculta de cada chico.\n\n● VARIOS FINALES: Cada ruta lleva a un lugar distinto, y no todas terminan en amor.\n\n● 30 DÍAS PARA CONQUISTARLO: La cuenta atrás no se detiene. Si dejas pasar tu oportunidad, esa ruta desaparece.\n\n\nTodos los chicos de esta carretera van hacia algún sitio.\n¿Se quedará alguno por ti?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/732d06b0752b0958dd4c34f904e1a231a609d1cc73618219b148c992eb0e0847.jpg",
+        "id": "010031702ACCE000",
+        "intro": "Has vuelto a la vida como cono de tráfico.\nY, no se sabe cómo, todos los chicos de esta carretera quieren parar a tu lado.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "Reborn as a Traffic Cone: Road to Love Boys",
+        "nsuId": 70010000141111,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/955a242a6bf50ebc775fd5ec0e4ec49da6f3ac4c6d86e1ba5a7d1de9560bda57.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cc625269889a4241369ce25ac9dde05ba131b91f09cf33ebe923b5fdee193e4d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c8f96a925da4d3932654979e0a4358594cc1230fad1cfcee764cbfdf0ad5c5e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8552945f9dd0a6165e6da971a428b8b79fc98d1fb83472a5bc0f8aeb1b19df11.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/97d6e6425d91c10037e3d2994c43fff2e3ec0da13c5ca58c9dc47ca6715777fa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ea3edf5d81ee6ba7e47d97f41ea417b18a238688afc0e2f2e672b7ded5695bb9.jpg"
+        ],
+        "size": 980418560,
+        "version": null
+    },
     "70010000141128": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e27f0d266c97e541dce403b99ca2ddbd5b8ac78b7888305ec347d363968ec166.jpg",
         "category": [
@@ -645196,6 +646347,138 @@
         "size": 154140672,
         "version": null
     },
+    "70010000141246": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/46461514e68432bb2b170a3eb4e84cc87559e2ce4df3b7b026bfef8a7c720299.jpg",
+        "category": [
+            "Rompecabezas",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Podrás confiar en tus ojos cuando todo parece tan parecido?\n\nFrutas, objetos cotidianos, plantas y mucho más aparecen juntos en cada imagen. Entre ellos se esconde una sola gema verdadera, con colores y formas parecidos a los de los demás objetos. A simple vista, encontrarla no será nada fácil.\n\nCómo jugar:\n• Observa y compara con cuidado todos los objetos de la pantalla\n• Mueve la lupa hasta el objeto que creas que es la gema\n• Confirma tu elección: si aciertas, superas el nivel\n\nSolo tienes 15 segundos por reto. No hay pistas: tendrás que mantener la concentración y confiar en tu mirada. A medida que avances, aparecerán más objetos y la dificultad aumentará.\n\nIdeal para quienes disfrutan de las gemas, los juegos de observación y los desafíos rápidos para entrenar la atención. Pon a prueba tu concentración, encuentra el brillo oculto y descubre por qué siempre querrás jugar una ronda más.\n\n¡Busca la gema antes de que se acabe el tiempo!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f59d1e955c8ad4b77b4709c531edc20d8fc2cf86fd512970a0e98bc30ed13b62.jpg",
+        "id": "010069A02AD10000",
+        "intro": "¿Lograrás encontrar la gema real?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Real or Fake? Spot the Real Gem",
+        "nsuId": 70010000141246,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e88e1a2adf20a1f6a621c4955440d49f39d90771068868655ff7869dd33f0500.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ba9916f0ea9ef6edc90a333158224fec6ed2430d748d8dab4d7bb77f24e1109.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c8744553ca9caa687cd0e6c974c4b656bd31103d63f87abdb896f76077ada77b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dbd598b8f6f8a634e389885a98947aa002a3a77cc639ab39b93a9ef663bf8c85.jpg"
+        ],
+        "size": 244318208,
+        "version": null
+    },
+    "70010000141263": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c8a2747d8c2ffa27bdf3c7906ae33ef21fef7fb8724bdf2afdbb6e92af121f9c.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Juego de rol",
+            "Estrategia"
+        ],
+        "description": "Todo héroe sueña con domar a un dragón. Lo que nadie te contó es que el dragón acabaría pidiéndote un anillo.\n\nLucha contra dragones salvajes en combates por turnos, doma a los que derrotes y haz que evolucionen hasta convertirse en preciosas chicas anime que conservan todo su carácter de dragón. Después, llévalas de cita. Sí, en serio.\n\nAlgunas de las chicas que te esperan:\n\n● La Dragona de Fuego: temperamental, competitiva y siempre lista para chamuscar a quien se atreva a ligar contigo.\n\n● La Sierpe de Escarcha: fría, elegante e imposible de impresionar. Hasta que, de repente, sí.\n\n● La Dragona del Tesoro: obsesionada con el oro, las joyas y, por lo visto, contigo.\n\nQuerías una montura legendaria. Te ha tocado una prometida con alas. ¿De verdad vas a quejarte?\n\n\nCARACTERÍSTICAS:\n\n♥ DOMA Y EVOLUCIÓN: Derrota dragones salvajes, dómalos y mira cómo evolucionan en chicas anime con cuernos, escamas y mucho carácter.\n\n♥ COMBATE POR TURNOS: Elige tus movimientos, ataca sus debilidades elementales y consigue mejoras para domar dragones cada vez más grandes y fuertes. Primero la estrategia, luego el romance.\n\n♥ CITAS Y DECISIONES DE NOVELA VISUAL: Si aciertas con lo que dices, su afinidad sube. Si metes la pata, te hará el vacío. Por el camino, desbloquea escenas especiales e ilustraciones para la galería.\n\n♥ COLECCIÓN DE CHICAS DRAGÓN: Cada dragona tiene su propia forma evolucionada y una personalidad sacada de su elemento.\n\n♥ FINALES MÚLTIPLES: Tú decides quién acaba llevando el anillo. O si alguien llega a llevarlo.\n\n\nLa mayoría de los héroes matan al dragón. Tú estás a punto de casarte con una.\n¡Prepara el anillo y empieza a domar!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f7d9aac7db8f33244d1bce574f2d1414be553e5b5b03a469e714827ae2025038.jpg",
+        "id": "010092902AD32000",
+        "intro": "Querías una dragona y vas a acabar casándote con ella.\n¡Dómalas, hazlas evolucionar y llévatelas de cita!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "I Married a Dragon: Tame, Evolve & Date Anime Girls",
+        "nsuId": 70010000141263,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e001953632ab940866d8254d99625ef0338dc8d908ebeed1415e34d52db351f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a1c6da37c14246911ec2a73e3994868b5422b33e8d2773d21a1b8f70dc6a176d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/08ab192398be5f8ad09353710064c7e6939ce297cb8f8e15163b3f6cf5001501.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dfb036886c2db329b437b2dcc2cc6d42a1d68633dccf1932274430c76bf9ed2f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/46e96411ca336a502dab2e0b881e011106249d85803406817d803a6d3b220093.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2dc274a39cc167d4fcb3c409d6819d97f000191f80e13a1d4e9bab0668dd4ba1.jpg"
+        ],
+        "size": 1509949440,
+        "version": null
+    },
+    "70010000141269": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/062a3ad765fe4eaa42bf0fad05717d700f52ef1576676383cc6b894fbc786ca0.jpg",
+        "category": [
+            "Estilo de vida",
+            "Simulación",
+            "Juego de rol",
+            "Estrategia"
+        ],
+        "description": "Las leyendas te decían que mataras al dragón. Lo que no contaban es que estaría así de guapo después de evolucionar.\n\nLucha contra dragones salvajes en combates por turnos, doma a los que derrotes y haz que evolucionen en atractivos chicos anime que conservan el fuego, las escamas y el orgullo de su forma de dragón. Después, invítalos a salir. Algunos te dirán que sí a la primera. Otros te lo pondrán difícil.\n\nTe presentamos a algunos de ellos:\n\n● El Draco de Fuego: impulsivo, protector y mucho más tierno de lo que sus llamas dan a entender.\n\n● El Dragón de Escarcha: distante, mordaz y digno de cada grado que logres derretirle.\n\n● El Dragón de la Tormenta: ruidoso, temerario y ya está planeando la próxima aventura para los dos.\n\n\nSaliste a domar a una bestia. Puede que acabes entregándole tu corazón. ¿Te atreves a decir «sí, quiero»?\n\n\nCARACTERÍSTICAS:\n\n♥ DOMA Y EVOLUCIÓN: Derrota dragones salvajes, dómalos y descubre en quién se convierten: chicos anime con cuernos, alas y mucho carácter.\n\n♥ COMBATE POR TURNOS: Analiza el campo de batalla, usa sus elementos en su contra y consigue mejoras para domar dragones más raros y poderosos.\n\n♥ CITAS Y DECISIONES DE NOVELA VISUAL: Conoce a cada uno en citas de verdad. Las decisiones correctas generan confianza, desbloquean momentos a solas y llenan tu galería de nuevas ilustraciones.\n\n♥ COLECCIÓN DE CHICOS DRAGÓN: Cada dragón evoluciona en un chico único, con una personalidad marcada por su elemento.\n\n♥ FINALES MÚLTIPLES: Tú decides quién se lleva el anillo. Y quién se marcha.\n\n\nDómalo. Hazlo evolucionar. Cásate con él.\nSí, técnicamente sigue siendo un dragón.\nNo, eso no es un problema.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a53d2f1665ed742765bacaf37467f93669d9e614372fa9da51a67da6093c7bfb.jpg",
+        "id": "010008D02AD34000",
+        "intro": "Doma a un dragón.\nMíralo evolucionar hasta convertirse en el chico más guapo del reino. Y ahora, intenta que no te robe el corazón.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hans",
+            "zh-Hant"
+        ],
+        "name": "I Married a Dragon: Tame, Evolve & Date Anime Boys",
+        "nsuId": 70010000141269,
+        "numberOfPlayers": 1,
+        "publisher": "Red Fables",
+        "rating": 13,
+        "ratingContent": [
+            "Temas insinuantes"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e001953632ab940866d8254d99625ef0338dc8d908ebeed1415e34d52db351f9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/491bc92a22eb671dd887eab21345a558c9cd6a93ecba72b1d3c8017d342bc367.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/147382761647562a789a4d11f8a36aeccc6e43524d46a654839e13536f35ece3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f87763b96649dc53c2dd8f5184c0ce283213cea004535eed001ceeea5493fe13.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b0f8d2c5e7930f090f55218f47d3cb354e5488a48d0a209dffd07827b38a1b4d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d7ed89953783248dad9a8add110315446b1c0c3351c9a4e26f672d77de8a07d7.jpg"
+        ],
+        "size": 1509949440,
+        "version": null
+    },
     "70010000141294": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f4ecb181d5ee691b2f167cfbe937bfe7601225a1e6029459897537f0baad4c0d.jpg",
         "category": [
@@ -645802,6 +647085,54 @@
         "size": 0,
         "version": null
     },
+    "70010000141481": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3d49c69ac9a9244ee7ce33865056a069f83332d42c37e2cbae0bc8beec888963.jpg",
+        "category": [
+            "Disparos",
+            "Acción"
+        ],
+        "description": "Hay personas que dependen de tu equipo para volver a casa. ¿Podrás mantener la calma cuando aumente la presión?\n\nLidera a una unidad de intervención en un juego de acción con vista desde arriba, centrado en el rescate de rehenes. Sigue a todo tu escuadrón mientras avanza la misión, reacciona a los imprevistos y mantén la atención en las personas que viniste a rescatar.\n\nLa misión comienza al reunir a tu equipo y elegir su equipo de operaciones. Escoge entre rifles, escopetas, granadas y equipo especializado. Prueba distintas combinaciones hasta encontrar una que encaje con tu manera de jugar.\n\nCada rescate pone a prueba tu capacidad para tomar decisiones y coordinar al escuadrón. Desde el inicio del operativo hasta que los rehenes estén a salvo, el equipo depende de tu criterio.\n\nCARACTERÍSTICAS\n\n• Misiones de rescate de rehenes con vista desde arriba\n• Escuadrón que puedes formar y personalizar\n• Armas y equipo especializado a elegir\n• Situaciones que ponen a prueba la coordinación y los reflejos\n\nTu escuadrón está listo. ¿Puedes llevar a todos a salvo?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/efd0981e49fc60694ed839cd27abeee321bdd49153d06d1fa16f580cf1da9c28.jpg",
+        "id": "0100D5C02ADB6000",
+        "intro": "Lidera a tu escuadrón en misiones de rescate y lleva a los rehenes a salvo.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "pt",
+            "ru",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Alpha Squad: Tactical Shooter",
+        "nsuId": 70010000141481,
+        "numberOfPlayers": 1,
+        "publisher": "PRIME",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia de fantasia"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d934508ebd255dba313056af93c2238ac858daee0de3f358f7760272bc2e0ab9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/233a7b13e1fa3eff1fd7b8a2370c85b54bbab85b9a620d81b0cfc4e340884a07.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cb59521cf20c371aa787c832e647304589a60029eafe04273b797c07da0e7df2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a3ef6838be04ada3055b4f1053b038b7c5ebf275db030ab698bda1473e839a66.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/989308f7567e7c21011a92237fef15c4438d94a0711d1cf0a343306a1a3d1243.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/857ea09758b613ef08fabea5040ad7be820162a69a6c2b5a4ff28510ae342431.jpg"
+        ],
+        "size": 254803968,
+        "version": null
+    },
     "70010000141487": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/222c85dfe9d0806a2278706dac77bad0c4816c1f3f5a15e356bdcdc3c3e91f60.jpg",
         "category": [
@@ -646239,6 +647570,128 @@
             "https://img-eshop.cdn.nintendo.net/i/44fdc709c7aeb82c43cfe6323ac7e96a2b655e06767586a21131cc587cbbfc4a.jpg"
         ],
         "size": 557842432,
+        "version": null
+    },
+    "70010000141714": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b1cee7d54aeed0477c44b74e95637872c867acbad1ed9fce9d947e95eaf78cb.jpg",
+        "category": [
+            "Rompecabezas",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "Cuatro estrellas sonrientes te esperan frente a ti, pero solo una es la indicada para darte la mano.\n\n¡Bienvenido a una fiesta de saludos llena de sorpresas! En cada escena aparecen cuatro artistas dispuestos a saludarte. Mira con atención y encuentra a la persona que realmente debes elegir.\n\nLos detalles inesperados y las situaciones divertidas hacen que quieras mirar cada escena una segunda vez. Compara a los cuatro con calma y confía en tu capacidad de observación.\n\nCómo jugar:\n• Observa detenidamente a las cuatro estrellas\n• Encuentra a la única persona correcta\n• Toca su mano para completar el saludo\n\nNo hay límite de tiempo, así que puedes tomarte todo el tiempo que quieras. Si te equivocas, vuelve a intentarlo y sigue buscando hasta encontrar la mano correcta.\n\nIdeal para quienes disfrutan la emoción de las estrellas pop, los juegos de observación y las búsquedas visuales. Juega a solas o diviértete con tus amigos y tu audiencia.\n\nLa satisfacción de descubrir el detalle decisivo y completar el saludo está a tu alcance. ¿A quién elegirás?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5a8ee310e3e661487ae92768c27a12ae24b452bc2290e9c77a4d6ee6552f39cb.jpg",
+        "id": "010095402AE76000",
+        "intro": "¿Puedes encontrar a la estrella ideal?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Happy Handshake Party: Whose Hand Will You Hold?",
+        "nsuId": 70010000141714,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/025e60d835aac8d829439cb0cef4750165ebf51107c1a46a9101e798389d2547.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/01fb5e299dbdde14bdd0ff0a7c3dfa5cc14777d57d842b5a73a9bde02cd71267.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/86f95905f4449b1e5fc4c098681a8c6f9b0ab9403690158f9bba0abc00cb5fed.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/757a0519ecec3aef926298fff79ac7d189cd0aaca3ec62030bf597e4a688c6ea.jpg"
+        ],
+        "size": 298844160,
+        "version": null
+    },
+    "70010000141720": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d1c9d270dcf85878412873507ac153f369075d0d710934b9263f91a356da15cf.jpg",
+        "category": [
+            "Rompecabezas",
+            "Educativo",
+            "Entrenamiento",
+            "Fiesta"
+        ],
+        "description": "¿Podrás resistirte a la respuesta más obvia?\n\nLas imágenes parecen indicar una respuesta, pero aquí pensar diferente es la clave. Este divertido juego de palabras te reta a crear una palabra que no existe en el mundo real.\n\nAparecen tres ilustraciones junto a una palabra con una letra faltante. Elige la letra que forme una palabra totalmente inventada, sin relación con ninguna de las imágenes.\n\nCómo se juega:\n・Mira las tres ilustraciones y la palabra con el espacio vacío\n・Elige una de cuatro letras para completar el espacio\n・Forma una palabra que no corresponda a ninguna ilustración para acertar\n\nNo hay límite de tiempo, así que puedes pensar con calma. Si te atoras, también puedes usar una pista.\n\nIdeal para quienes disfrutan:\n・Las ideas poco convencionales y llevar la contraria\n・Los juegos de palabras y las preguntas capciosas\n・Las partidas rápidas durante un rato libre\n・Poner a prueba la imaginación y la creatividad\n・Pensar con calma hasta encontrar una respuesta inesperada\n\nNo dejes que las imágenes te engañen: piensa al revés y sé más ingenioso. ¿Podrás convertirte en el gran creador de palabras inventadas?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d1c755c4602018e365343f79e16752cb0d8e23cc9b11f635196b7009a0b6761.jpg",
+        "id": "010015002AE78000",
+        "intro": "¡Sigue las imágenes y pierdes!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Fake Word Master: Contrarian Quiz",
+        "nsuId": 70010000141720,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c8ddf272e681da89c76eaff561f1ca03b74d7ede8e0b23774ba2481b98f6edc0.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7001360757ab9b4893b1db4d65600e2df2792b9c23623f29c2f70f025baa80ef.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2b148928f05b7ed7b63fc222beb1fd8d26bbcc18e96d8c1ce3c0138b3f0b2219.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b5888eb705d222dabf8f2b405323cf3547f7d7ecc5d4a8b3dad25b5ac2f24502.jpg"
+        ],
+        "size": 190840832,
+        "version": null
+    },
+    "70010000141726": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4bc578cc3fcecb50a364b118b8037c2dad1afd9577b2ff43a08d0414ba8a753d.jpg",
+        "category": [
+            "Aventura",
+            "Fiesta"
+        ],
+        "description": "¿Qué ocurrió antes de que estos lugares quedaran en silencio?\n\nEres una persona encargada de investigar edificios abandonados y registrar sus últimos rastros. Un hotel turístico en una isla, un parque de diversiones descolorido, una casa señorial lejos de todo... Alguna vez fueron lugares llenos de gente. Ahora, en medio del silencio, quedan pistas que pueden revelar por qué todos se fueron.\n\nJugar es muy sencillo:\n• Lee la pregunta y observa con atención la ilustración del lugar abandonado\n• Encuentra el rastro relacionado con lo que sucedió allí\n• Selecciona la pista que descubriste\n\nTodas las preguntas tienen una pista, así que puedes comenzar aunque sea tu primera experiencia con los acertijos.\n\nUna atmósfera algo melancólica y, de vez en cuando, escalofriante. Sigue las huellas y reconstruye los recuerdos que quedaron en cada lugar olvidado.\n\nIdeal para quienes disfrutan de:\n• Los lugares abandonados y los paisajes solitarios\n• Los misterios y los juegos de deducción\n• Una partida rápida durante un rato libre\n• Poner a prueba su capacidad de observación\n• Resolver misterios en calma y a su propio ritmo.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/87bf590ed31c3739ffa92ab1109ee53e1ad627487f1b1c74a5c5854d3925ef48.jpg",
+        "id": "0100B9E02AE7A000",
+        "intro": "¿Puedes leer las ruinas?\nCada rastro guarda un misterio",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Abandoned Places Mystery: Traces of Memory",
+        "nsuId": 70010000141726,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia moderada"
+        ],
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/4300352775e5d1c32c3cd76794735df8bd0cfd03846ed0f3168a24d70e4d63d1.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2a64b0d2453710bc8f2652532bb2c3598eff66c214ed3783acc3c406c4f78722.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d816a74bd9d22b47ec9411f8f34debabb66bcba59b6c3bb127bb4e18e3007165.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3864f0c9d61d2768cbf973eb4e284c11e10304624559f4c85facaf58a59b8c83.jpg"
+        ],
+        "size": 246415360,
         "version": null
     },
     "70010000141738": {
@@ -646954,6 +648407,47 @@
         "size": 1212153856,
         "version": null
     },
+    "70010000142034": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/828c51eaea615428a0d46b2b4e27cc7c4a77c746fd1b0422b6a047f888d7a7f3.jpg",
+        "category": [
+            "Aprendizaje",
+            "Educativo",
+            "Rompecabezas",
+            "Entrenamiento"
+        ],
+        "description": "¿Qué tienen en común todas esas piezas dispersas?\n\nEn la pantalla aparecen ilustraciones, números y figuras mezclados. Lee el tema, encuentra las cinco piezas que encajan y júntalas en este rompecabezas de observación e ingenio.\n\nCómo se juega:\n・Lee el tema que aparece arriba y busca las piezas que correspondan\n・Atrapa cada pieza con el cursor en forma de grúa y llévala a uno de los cinco espacios vacíos\n・Presiona OK para comprobar tu respuesta y leer la explicación al acertar\n\nSi eliges una pieza incorrecta, aparecerá una X, pero puedes continuar e intentarlo de nuevo. No hay límite de tiempo, así que puedes pensar con calma. ¿Te atoras? Usa la pista de la bombilla para recibir una pequeña ayuda.\n\nAl resolverlo, las cinco piezas aparecen juntas con una breve explicación. ¡De pronto todo tiene sentido!\n\nDisfrútalo a solas o juega en familia y compartan sus ideas. ¿Puedes encontrar las cinco?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/11cba277152359d2dec3025d417ad5d60d24e2ea44a039150c1c4feb6bd8b901.jpg",
+        "id": "010048602AF26000",
+        "intro": "¿Qué piezas forman un grupo?",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Group Up! Brain Sorting Puzzle",
+        "nsuId": 70010000142034,
+        "numberOfPlayers": 1,
+        "publisher": "TT",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270107,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e98dc49456ed4db9eb54d438b19e6edbbd386acb3e1ba2b94b2ed8086f4117ae.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ea4bef53b93422b96d9278936e2d4e3fe7bfb398a2eb86e42e49d2cd287c76ff.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9cd94347ff064b80008195571e8e6cc9399d51f56d6ca04a170e291a214cd570.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4d223edf16f97f3421f150fb6cd152cf0c2c1416def0bf39c330d3493d8c0575.jpg"
+        ],
+        "size": 308281344,
+        "version": null
+    },
     "70010000142062": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a8c27055daeaf072a2069e81a08697e4250ac067534832e833b76b7dfb360082.jpg",
         "category": [
@@ -647209,6 +648703,41 @@
             "https://img-eshop.cdn.nintendo.net/i/2cea55fe87193bc08253c0e63bcbd2deb1cada5004da12401a636a5a3088e626.jpg"
         ],
         "size": 538968064,
+        "version": null
+    },
+    "70010000142182": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9d9bb0af78dbc2b8f94737e0140cfaa905ea8afc4b54557e319d8db6dc2b97b6.jpg",
+        "category": [
+            "Rompecabezas"
+        ],
+        "description": "Control two cubes at the same time in a clever puzzle-platforming challenge where every move sends them in opposite directions.\nGuide both cubes through obstacle-filled stages packed with spikes, moving platforms, portals, and narrow paths. Because each input affects both characters at once, you will need to think carefully about how every movement changes the position of each cube.\nPlan your route, time your jumps, and use the environment to keep both cubes safe. What looks like a simple path for one cube may create a dangerous situation for the other, turning each level into a test of coordination, logic, and precision.\nReach both goal platforms at the same time to complete each stage and move on to the next challenge.\nFeatures:\n- Control two cubes simultaneously.\n- Opposite movement creates unique puzzle challenges.\n- Navigate spikes, portals, platforms, and other hazards.\n- Plan each move with both cubes in mind.\n- Increasingly difficult levels that test coordination and timing.\n- Simple controls with a clever dual-character mechanic.\n- Combine puzzle solving with precise platforming.\n- Reach both goals together to complete each stage.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e0579867a5515889450507c46bd2aede2f92a858b10acf2aedc1ab9a2197bc35.jpg",
+        "id": "01004CE02AFAE000",
+        "intro": "Control two cubes at the same time as they move in opposite directions!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Opposite Cubes",
+        "nsuId": 70010000142182,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": 6,
+        "ratingContent": [
+            "Violencia moderada de fantasía"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/281d4280caa0963a6ec81dad1d947f2882127d739a2e991da7a05f59d459bf1d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/ee8e16be2c877608d8945f132bf38d2b9d4fab92ba15248f617d09aa97152fbc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/38cb282a619ac9408391bbd84a4c64343f5a6e04a9e8db1687e82d5f6ce15426.jpg"
+        ],
+        "size": 72351744,
         "version": null
     },
     "70010000142190": {
@@ -647779,6 +649308,39 @@
             "https://img-eshop.cdn.nintendo.net/i/9a660377a8a551c390d579608f6fc9507621a861a2b064b5b95e6c010b5b4e80.jpg"
         ],
         "size": 179306496,
+        "version": null
+    },
+    "70010000142449": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1aac4a80c6e470cede64916cacfd305e7afac4198793099f30f3460e21a44d69.jpg",
+        "category": [
+            "Arcade"
+        ],
+        "description": "Race along an endless twisting track suspended high above the void, where every turn demands perfect timing and quick reactions.\nYour path constantly changes direction, forcing you to stay focused and react at just the right moment. Tap to turn, keep your momentum, and avoid slipping over the edge as the track becomes more demanding the farther you go.\nThere are no complicated rules and no time to hesitate. The challenge is simple: stay on the path for as long as possible, improve your best distance, and master the rhythm of every sharp turn.\nWith fast arcade gameplay and an atmospheric floating-world setting, each run becomes a test of concentration, reflexes, and precision.\nFeatures:\n- Endless arcade gameplay focused on quick reactions.\n- Tap to change direction and follow the twisting path.\n- Stay on the track and avoid falling into the void.\n- Increasing challenge as your run continues.\n- Simple controls that are easy to learn and difficult to master.\n- Compete against your own best distance.\n- Atmospheric floating environments high above the clouds.\n- Fast restart times for quick, addictive replay sessions.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1bf1a6414a0a920c6b5c3f4d57b6ffd5c8922e8675b8ad9ebb35d2646e5d1e09.jpg",
+        "id": "010028102B02C000",
+        "intro": "Stay on the track and react fast as the path twists endlessly ahead. Tap to change direction, avoid falling into the void, and see how far your reflexes can take you.",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "en"
+        ],
+        "name": "Endless Turn",
+        "nsuId": 70010000142449,
+        "numberOfPlayers": 1,
+        "publisher": "Eathrabaria",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/dfd4a07bed4e3bfd3329c488b48a05ea1df99915198b4ae1a41a6ad2ed95dcc7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d4ae51a47bc82aa85477b6a4f2853c0e0d9fedfe1090436881ed7464626973e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af62a44b017f8dabe253c2459ae10d94d546c44226d22c49eb08bdb54e61c021.jpg"
+        ],
+        "size": 77594624,
         "version": null
     },
     "70010000142464": {
@@ -650003,6 +651565,51 @@
             "https://img-eshop.cdn.nintendo.net/i/24d91f4c26cace6c7ed309e5792d1734692bab609c507148a217551a780ef9ef.jpg"
         ],
         "size": 547356672,
+        "version": null
+    },
+    "70010000145474": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/666746287304098c8642d790c83d2dfd5cd97ee9fb475b78dfde053ffc787d0e.jpg",
+        "category": [
+            "Aventura",
+            "Plataformas"
+        ],
+        "description": "¿Un gatito en lo alto de un árbol? ¿Un dragón al otro lado de la lava? Tu próximo hallazgo podría estar justo encima de ti.\n\nEmbárcate en una búsqueda en 3D por seis mundos temáticos. Explora praderas y cuevas del desierto, cruza las plataformas de un castillo de lava y sube a las azoteas de una ciudad de neón. Cuida tus pasos en la nieve y acostúmbrate a la baja gravedad de una estación espacial.\n\nAlgunas mascotas saltan a la vista. Para encontrar otras, tendrás que observar bien, saltar en el momento justo o volver por un camino distinto. Usa el supersalto para llegar más alto, el impulso de velocidad para recorrer más terreno y el radar cuando necesites una pista.\n\nCARACTERÍSTICAS\n\n• 150 mascotas ocultas, desde gatos y perros hasta dragones y extraterrestres\n• Seis escenarios en 3D con obstáculos diferentes\n• Recorridos de parkour que ponen a prueba tus reflejos y tu observación\n• Mejoras de salto y velocidad, y un radar para guiar la búsqueda\n\n¿Qué mascota será la última en sumarse a tu colección?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ae353ddaad6d97d2f07d8d51f4d252496c185f4143e2b1a14a5f51c33ff1ba1b.jpg",
+        "id": "0100D4102B7DE000",
+        "intro": "¡Explora seis mundos llenos de color y encuentra 150 mascotas escondidas!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ru",
+            "ko",
+            "zh-Hant"
+        ],
+        "name": "Obby Parkour: Pet Collector 3D",
+        "nsuId": 70010000145474,
+        "numberOfPlayers": 1,
+        "publisher": "PRIME",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/8453fac2107151b8941ed7fbca646bd0bfcbaecdde850f05daa5bd3cc888ad4b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c8041d1efc4209dd8dc9dad12b94762ea311a580d93f21344d100e632af1b17.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/946675dbacdc940d53af340b1a6621aba11348d86799313f3ec874506cd853b6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/76b1a350a53041c56808eb21c1ddecc16b1b40ffffcae916964c7fb36b847a0c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fe2fe50f0fa1e02cf8f8157106d6561cea0146bee388b4175f09eeb8349175fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/03f888e9b05e750486ba06836d0e9ed535b7425d8dd7b8f17face38cab085589.jpg"
+        ],
+        "size": 184549376,
         "version": null
     },
     "70030000000042": {
@@ -1144567,6 +1146174,38 @@
         "size": 401604608,
         "version": null
     },
+    "70070000042663": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a626610f48e9552c9c73e6d32ef21ebdb31cea201d50364625cff7b3d80265d4.jpg",
+        "category": null,
+        "description": "Bienvenido a un mundo de organizadores locos, bolsas de maquillaje explosivas y estantes de cocina que apenas aguantan el peso de cosas aleatorias. En Stuff It, solo hay una regla: todo tiene que caber... ¡en algún sitio!\n\n\n¿Tu misión? Colocar las combinaciones más absurdas de objetos en espacios reducidos. Cepillos para el pelo, secadores de colores, cucharones gigantes, demasiadas baratijas e incluso patitos de goma... ¡todo a la espera de tus habilidades como maestro del embalaje!\n\n\nCada nivel te plantea un reto totalmente nuevo: formas extrañas, objetos rebeldes y, a veces, cosas que ni siquiera recuerdas haber tenido. Pero, ¡que no cunda el pánico! Usa tu superpoder organizador, haz sitio y... ¡a meter!\n\nEste bundle incluye el DLC Sushi.\n\nNo preguntes de dónde ha salido esa cuchara gigante: ¡encuéntrale un sitio!\n\nStuff It, porque ¿quién dijo que limpiar no puede ser épico?",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Mételo, apílalo, arréglalo!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Stuff it! Sushi Pack",
+        "nsuId": 70070000042663,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/020354c01d690a78b1edec4358c2ab3e20f7d1cedd44f3b12221a400b34671be.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/29848b811190f204b88e9d261e963a4c6143d094135cdecdd3838b763995844d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/74875b26d655d2c2bb71e5ca7b06591925f0e80b83c3e01d365d0dd58b032681.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5bb5e48951b42c26f8b6479892b4e618601d18977f09e58caecaf7084b095c7c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d462a65ff1034f2cac1c96870aea37ca31f86a50bbb757e4ebd25f06e899cff3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8eddfafceddde637a84ce44ac3f1a1c26c677c0069206303b1cd2a5b87b38cc7.jpg"
+        ],
+        "size": 490733568,
+        "version": null
+    },
     "70070000042665": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/365775a41df89aad4aa950704fa84179147b60747da1968ef87a7130dbe47a1e.jpg",
         "category": null,
@@ -1145215,6 +1146854,38 @@
         "size": 2447376384,
         "version": null
     },
+    "70070000042795": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cce45da722c23b8e382481bef0088a031fbb3047f33cdb3b16f3ea06ea75f6f5.jpg",
+        "category": null,
+        "description": "Build your career as a professional truck driver and experience the challenges of life on the road. Take on diverse delivery missions, explore different routes, and customize your vehicles to suit your driving style.\n\nThis bundle includes:\n1. Truck Simulator Driver 2026\nExperience realistic truck driving, complete transport missions, manage resources, and develop your skills across a variety of challenging roads. Plan your routes, deliver your cargo, and keep your trucking career moving forward!\n\n2. Truck Simulator Driver 2026: Ultimate Cargo Pack\nExpand your garage with the distinctive Uncle Jeb truck and take it on your next delivery adventures.\n\nEnjoy a complete trucking experience with exciting missions, vehicle customization, and new opportunities behind the wheel.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Take your trucking career further with new journeys and exciting challenges.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Truck Simulator Driver 2026: Deluxe Edition",
+        "nsuId": 70070000042795,
+        "numberOfPlayers": null,
+        "publisher": "Ana Raciula",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/7e20af9849fb6ad8ae7386344b2836eae052990116c8cc18e74b228402f7f5db.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/036bbad427e0502c5a9f813dde509bdc62c5a9666c2cc327a9b075ef614a8d82.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e934f46bcb10e92311467b6b3be63062f1cfe81273bcb73af3a884f7acd74445.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b21bf0a601ecca1745763cae2ab90ae2d7d51a4747442c57e48d8d7291c3ccf5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/47d47e49a4b54bae210ba7bcf431f43852b6a9eda7e116177391972bcbeb5dd8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/4ce11e5ea6ae591d4e818d805aa9b625a6b785bcd21d038a4435954fdcc3cf40.jpg"
+        ],
+        "size": 2193620992,
+        "version": null
+    },
     "70070000042801": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/257291bceb72eee92a61cc40105c025596234b9ab1f23ec62dac39b86fa99cdc.jpg",
         "category": null,
@@ -1145316,6 +1146987,38 @@
             "https://img-eshop.cdn.nintendo.net/i/e0c29adc4d27ae8560496f7c1a8b6d122c2d06d5f07e9216f041e7b71ee51bdc.jpg"
         ],
         "size": 2234515456,
+        "version": null
+    },
+    "70070000042894": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/923983c0cba8a2f8b900132c45ec346c2700fb6b9b621e0bc71c25652ad7bd79.jpg",
+        "category": null,
+        "description": "ump into an exciting cycling adventure where skill, balance, and creativity are the keys to success. Explore diverse environments, perform impressive tricks, customize your rider and bike, and complete challenging missions as you work toward becoming a skilled BMX rider.\n\nThis bundle includes:\n- Full Game: BMX CITY RUN - Explore a variety of locations, from city streets and public parks to rooftops and unusual terrains. Choose your character, customize your outfit and bike, perform spectacular stunts, and earn points to unlock new bike models. Complete missions across different environments and test your riding skills with realistic cycling physics.\n- BMX CITY RUN: Stunt Rush - Adds new missions to the existing map, giving you more objectives to complete and additional opportunities to showcase your BMX skills. Return to familiar locations, perform daring tricks, and take on fresh challenges as you continue your riding adventure.\n\nDiscover new ways to enjoy every ride, improve your stunt skills, and push your limits as you take on more challenges across the city.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Explore more, perform better, and keep your BMX adventure going.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "BMX CITY RUN: Street Velocity",
+        "nsuId": 70070000042894,
+        "numberOfPlayers": null,
+        "publisher": "MlME Games",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/c6ae004ef1ceb4ed874ba5619ee49cd2fffb9dc0de192e7b854e53cd1178f163.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a490d30d51707684d72b20de2647110e0cf487ec12f5d36e32a1231655ab64e9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1bef29f989b42b230cc1d824626cc781bed0661505e2115618dabfd99a9cd134.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/58e99e484f5e079ac90386409a3145b8d4c4f5fde9379d13cb40a2e4124e1dbb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e033ca5e1c9977f03bf9bfcc174e177b6d7045f5da91fe9ba9cc15a0f4954733.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c06e19f45c185db9e201e28cd99eb2669b0435fab1dc831e57ea3509d54644ba.jpg"
+        ],
+        "size": 1828716544,
         "version": null
     },
     "70070000042910": {
@@ -1145517,6 +1147220,41 @@
             "https://img-eshop.cdn.nintendo.net/i/b67e247a779c951dcc14b692d22dde48a0d38104f1d3028cb9b679dcea8420e5.jpg"
         ],
         "size": 632291328,
+        "version": null
+    },
+    "70070000042957": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8225fa42effd7264ac4d7b7d34a9fd8197fe531e0180a959fa69fdbbc8d62b44.jpg",
+        "category": null,
+        "description": "FUSIONA, CONSTRUYE Y DEFIENDE\n¡Tu fortaleza está bajo ataque! Coloca construcciones, fusiona las estructuras iguales para hacerlas más fuertes y prepárate para oleadas incesantes de monstruos. Entrena a caballeros, jinetes, arqueros y magos, y apóyalos con torretas y barricadas que dañan o ralentizan a los enemigos que se acercan.\n\nAPROVECHA CADA CASILLA\nEl espacio es limitado, así que planifica cuidadosamente tu distribución. Retira árboles para desbloquear nuevas casillas, elige las mejores posiciones para tus construcciones y crea una fortaleza que equilibre el ataque y la defensa. Deja espacio suficiente para colocar y fusionar estructuras mientras tu ejército se vuelve más fuerte.\n\nEMPIEZA CON 2500 GEMAS\nUsa tus Gemas para apoyar tu progreso, fortalecer tus fuerzas, mejorar tu fortaleza y acceder a opciones útiles durante las batallas. Renueva las construcciones disponibles cuando necesites una opción mejor y adapta tu estrategia a los desafíos que te esperan.\n\nLIDERA A TUS HÉROES\nDespliega héroes únicos para que luchen junto a tu ejército. Mejora sus estadísticas, equípalos con equipo poderoso y usa sus habilidades de combate y bonificaciones permanentes para obtener ventaja frente a enemigos más fuertes.\n\nCARACTERÍSTICAS:\n• 2500 Gemas - Úsalas para renovar construcciones y habilidades, comprar cofres, retirar árboles y desbloquear distintas mejoras\n• Unidades y Defensas - Construye estructuras que produzcan diferentes unidades o protejan tu fortaleza\n• Colocación Estratégica - Retira árboles, administra el espacio limitado y equilibra el ataque y la defensa\n• Fusión y Mejora - Combina construcciones iguales para crear estructuras más poderosas\n• Lidera a Tus Héroes - Mejora a tus héroes, equípalos con equipo poderoso y usa sus habilidades de combate\n• Enemigos Poderosos - Enfrenta esqueletos, slimes, dragones, gigantes, jefes y amenazas inesperadas\n• Opciones de Mejora - Obtén experiencia y elige nuevas bonificaciones a medida que avanzas\n• Gestión del Oro - Protege las minas de oro y gasta tus ganancias para renovar la selección de construcciones\n• 3 Modos de Desafío - Pon a prueba tu estrategia en Gran Batalla, Batalla contra el Jefe y Batalla de Héroes\n• Campos de Batalla Variados - Adapta tu fortaleza a diferentes entornos, obstáculos y distribuciones\n\n¡Construye tus defensas, desarrolla tu ejército y comienza tu aventura con un poderoso impulso!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Fortalece tu fortaleza y amplía tu estrategia con 2500 Gemas!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Fortress Merge: Gem Bag Edition",
+        "nsuId": 70070000042957,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia de fantasia",
+            "Compras dentro del juego (Incluye artículos aleatorios)"
+        ],
+        "region": null,
+        "releaseDate": 20261231,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/b7bf7cb0def9139fd26dd3c3ecab8b48703fd91b26743fa83d33559121e1b2e5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f1453127a7990b20a0f3809c94ea66ae2cde644b2814fc6631a018f3e795adeb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/945522df4234e411daa132411e51bb712c847332a754a7f187d94145c9d51b91.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/425574971d6a0e7828802c874b9fa567631305b59e31720d13a5e962c0ed59b4.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c871de748b3a86cbfe82ad9ea61bc5245d023b2663a9ae10d55f61ec369d4889.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/024fdfee1cd78753b05b5d050a21cf0987c2174080f13e71f6233da872d1cedd.jpg"
+        ],
+        "size": 1289748480,
         "version": null
     },
     "70070000042960": {
