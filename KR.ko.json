@@ -931315,6 +931315,38 @@
         "size": 1326448640,
         "version": null
     },
+    "70070000043222": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/97fc67ffef6d5f29b29a3b5809f1ce058ce66a2de73859faeb0f0f88318c688b.jpg",
+        "category": null,
+        "description": "골판지 상자를 상상해 보세요. 푹신한 고양이 한 두 마리가 들어갈 수 있는 크기인가요? 다섯 마리는 어떨까요? 스무 마리는 어떨까요?\n\n핏 마이 캣은 모두 자기에게 맞는 곳에 앉고 싶어하는 귀여운 고양이들을 제공합니다. 그렇지만 공간이 부족해서 고양이 정리함을 진지하게 찾고 있습니다. 이를 위해 잠시 시간을 내주실 수 있다면 정말 감사하겠습니다.\n\n고양이들은 모두 훈련이 되어 있고 공간 관리에 능숙하니, 원하는 대로 집어들고 회전시켜 보세요.\n\n일부 상자에는 털실 공이나 통째로 들어 있는 고양이가 있을 수 있지만, 그렇다고 해서 고양이가 안으로 들어가려는 시도를 막을 수는 없습니다.\n\n여러분의 실력을 시험하고 고양이 무리는 재미의 시작이라는 것을 세상에 보여주세요!\n\n이 번들에는 「고양이 친구들 팩」 DLC가 포함되어 있습니다.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "퍼펙트한 고양이 정리함 - 모든 고양이에게 적합",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "핏 마이 캣 고양이 친구들 에디션",
+        "nsuId": 70070000043222,
+        "numberOfPlayers": null,
+        "publisher": "REDDEER.GAMES",
+        "rating": 0,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270102,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/cb9f1aa98f2d9816c69f7eb5bb8de1e15daf8dddcb0fd142a206aec8f7b9dfb5.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c48e37ad01d9df1cd57522178b9bcb5360f581013aec928b3eb0d4a3d462ccaa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d3cd58d74cd70d9a84e5b8103af0792348aa144c47f6271f54e32ac883c3cb0b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/df072e6e679df700f15b9ca1fabea684e695b7be6dc9711aa0ed76164f3ac175.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b16f3b2db0b96d8bb75c958a21f9f9d6dcc7ec946bed802ce3da4b08c85f9703.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9b8113526748427d2aac9d2de5f7f35f166a6d52b1c2c0ac0f7c5760967b337f.jpg"
+        ],
+        "size": 1830813696,
+        "version": null
+    },
     "70070000043225": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2522cec9f9428a901d1e4e8b662488b9fcc37216a33caee805ce975cf73ff34d.jpg",
         "category": null,

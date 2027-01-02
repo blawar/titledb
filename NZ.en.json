@@ -829008,6 +829008,49 @@
         "size": 100663296,
         "version": null
     },
+    "70010000143690": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7521a8414fb26616e83afb479dbd411507a5bf762e0f1d440f1c0cee9dfe8f67.jpg",
+        "category": [
+            "Racing",
+            "Sports",
+            "Simulation",
+            "Arcade"
+        ],
+        "description": "This pack includes the games: Grand Prix & Hypercar Racing.\n\nGrand Prix Rock 'N Racing gives you the fastest, most exciting races. You can evolve your car, improving the engine, brakes, tires and more until you've achieved the perfect evolution to win the Championship!\n\nIn Hypercar Racing you'll enjoy the dirtiest, fastest, and most spectacular races at speeds over 200 Mp/h, avoiding multiple collisions against 8 adversaries. The game has different modes, such as Championship, Arcade, and 4-player multiplayer.\n\nFeatures:\n\n- Wide variety of tracks.\n- Multi-player with 4 players.\n- Races with 12 opponents.\n- Realistic driving physics.\n- Lots of Rock 'N Roll music.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6927d77bbb45e29972e0074891d2a0051770a52eeafb9e95bfe4e8d7f03d91e1.jpg",
+        "id": "010093502B3C6000",
+        "intro": "Enjoy 2 games in 1 with this irresistible speed games pack!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es"
+        ],
+        "name": "Speedy Bundle Grand Prix & Hypercar",
+        "nsuId": 70010000143690,
+        "numberOfPlayers": 4,
+        "publisher": "SuperPowerUpGames",
+        "rating": 0,
+        "ratingContent": [
+            "General"
+        ],
+        "region": null,
+        "releaseDate": 20270206,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e84fdb9335746333a52170af457178f7e9db1aca246fe69200b040c037c4d60e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e46c6d342947a101f8c7c49896a6338081ac466130c44c4e2ed234060ec008bd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a82da6b22f607b706fb15a57b88a58e1f586dfa294c6e628eebcec2314964329.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/72d1ec3fdb5e8ce8ff171fb9880d8657f4168b93d2a06ba3e55b90a29621f536.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cc211aff89ee9d8ea3b2b21c71c3ab100e3871742228d456e6efc4ddc3099568.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f3665dee095fb81ce43f5e2f9f571bfef0659ca406a05f0d039a15feea54dd49.jpg"
+        ],
+        "size": 860880896,
+        "version": null
+    },
     "70010000143692": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e96f5369594b299cf3d0844c6ff7aac40f3a5da770e5dc84174c814bbef694e1.jpg",
         "category": [
@@ -1429582,6 +1429625,40 @@
         "size": 1674575872,
         "version": null
     },
+    "70070000042891": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0235927156ef43d74c0c7edeab6ed2cf5c221c0ff53f1511a42ee9ddeffb3168.jpg",
+        "category": null,
+        "description": "Ready to line things up and see where it leads? Match colorful pieces, chain together juicy combos, and clear the board to reveal a gorgeous surprise waiting underneath.\n\nEvery move clears a little more of the picture. Keep crushing tiles, breaking through tougher boards, and revealing beautiful girls piece by piece. The deeper you go, the hotter it gets... so stay sharp and keep the matches coming.\n\nFeatures:\n- A quartet of beautiful women with a clock display\n- Unique music for every girl\n- Simple and engaging match-3 gameplay\n- Satisfying combos and challenging stages\n- A treat for your eyes\n\nYour crush is waiting for you.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Cause chaos, one crush at a time.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Ecchi Crush: Punk Edition",
+        "nsuId": 70070000042891,
+        "numberOfPlayers": null,
+        "publisher": "YABAI.GAMES",
+        "rating": 13,
+        "ratingContent": [
+            "Sexual References",
+            "In-Game Purchases"
+        ],
+        "region": null,
+        "releaseDate": 20270102,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/d02f048f2d615eb9de4243446bb7c200a9dc20d0c2f7bb2cc527c1ee321e5778.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/494d04c3266bfb46b153afb37257701a8775fea1ac952e35cc08a7fead96d638.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/aa72cb95bbe61190e7253e72ccd4443ff9e59c41323f3656ff6bd34e564a8ca9.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dcbb74d67f0fd36ad185768746893d45b44602f4bf52fe2a7fe6f3c7b8ea40fe.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5bd1567716e46a64fb35cf0d31fc073b8a78035f7dbb4b12009802c654fade0c.jpg"
+        ],
+        "size": 325058560,
+        "version": null
+    },
     "70070000042893": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/923983c0cba8a2f8b900132c45ec346c2700fb6b9b621e0bc71c25652ad7bd79.jpg",
         "category": null,
@@ -1429994,6 +1430071,40 @@
         "size": 689963008,
         "version": null
     },
+    "70070000042966": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a893739052c3de61830efdaa0fc28a41be8337e3b0742b1d0ed286b085404f47.jpg",
+        "category": null,
+        "description": "Puzzle Book: Platinum Edition offers 60 different puzzles to solve, divided into themes - from fantasy to dinosaurs. Arts for this game were made by artist specialized in various styles. They are beautiful paintings of creatures and landscapes or simpler drawings for kids. There is something for everyone!\n\nSpeaking of everyone, you can adjust the difficulty by selecting the number of fragments per puzzle - from 6 to as much as 150! It’s a great title for both children and adults. Add peaceful music that plays in the background and you’ve got a great, relaxing afternoon.\n\nHungry for some competition? Or you just want to assemble pieces with friends or family? Try co-op mode! Just share a Joy-Con™ with another person and start doing puzzles together.\n\nFeatures:\n- 60 different puzzles to solve, divided into themes\n- Each stage has 6 difficulties - from 6 pieces to 150\n- Beautiful arts created by various artists\n- Play solo or with a friend in co-op mode\n- Use the touchscreen or Joy-Con™ controller",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "If you’re missing the magic of doing jigsaw puzzles, then you’ve come to the right place!",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Puzzle Book: Platinum Edition",
+        "nsuId": 70070000042966,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 0,
+        "ratingContent": [
+            "General"
+        ],
+        "region": null,
+        "releaseDate": 20270102,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/42d2bf6075b588be66b975573413dd36f13742bf2ff211a08d718e752f1ea4fa.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/af8920c6646d6c38ef29aab988109c749af71aba058950c82c47f02a6ea7bbaf.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ba46aa249c58670804e6fdfd0c0b03f858bd8a6a4ed402cb7ea34d81ef85dbc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/436be8fce03789606af4929b5473cca4f68cf770c93e85974dadcac10bf2ddc8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/5d850ba8b62fa17ad0f79d3c91707c455ce27ebfaed4d32edf1a06806abe15bc.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/608f371cc182756de68f0312053dd21c8b88bb9d596538c29472b15dfd5c0e12.jpg"
+        ],
+        "size": 520093696,
+        "version": null
+    },
     "70070000042989": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6b922627f54686524e3950329b366f9e57cf73bd70afdb8906a90761b85dccdb.jpg",
         "category": null,
@@ -1430060,6 +1430171,40 @@
             "https://img-eshop.cdn.nintendo.net/i/9b91bdc69f2b40d6d6ebf1e26a7d202641abe37aa72183d4d45dd2989a5ffc65.jpg"
         ],
         "size": 2178940928,
+        "version": null
+    },
+    "70070000043014": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8cb05ee105d21df7155c7e27f5169caacdc3fc56f5ea51f736ba1cfd586c141e.jpg",
+        "category": null,
+        "description": "Step into the exciting world of storage auctions, where every locked unit holds a mystery and every bid brings a new opportunity. Test your instincts, outsmart your rivals, and turn unexpected discoveries into valuable profits as you build your auction business.\n\nWhat’s included:\n1. Storage Hunter Bid War Simulator - Compete against rival bidders in exciting storage auctions, win hidden units, discover valuable items, and grow your business by selling your finds.\n\n2. Storage Hunter Bid War Simulator: Bidder’s Fortune - Get an additional 500 in-game currency added directly to your balance. Use the extra funds to participate in bidding wars, secure promising storage units, and invest in valuable discoveries.\n\nTake your storage hunting adventure further, make smarter bids, and work your way toward becoming an auction legend!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Discover hidden treasures, outbid your rivals, and build your own auction success story.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Storage Hunter Bid War Simulator: Storage Tycoon",
+        "nsuId": 70070000043014,
+        "numberOfPlayers": null,
+        "publisher": "Dragon Path Games",
+        "rating": 0,
+        "ratingContent": [
+            "General"
+        ],
+        "region": null,
+        "releaseDate": 20270102,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/2f4e75809addd44cddd842fcdd9109158dd6cf2edbb466d625681b851b3a6238.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9ecf6b220d4adabf3926e3a4272868fcb12f1aebc41fe33328a99b5a57982898.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f7fe8ea36a461fd3858dbab221ba8190cf43dba9af8fc604380364c12c4d8959.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/dd2430f593b7ff281084b9c4b8c5c08c5c0854d2d6f9dea6c82af81781e9977b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2c3ee03d42f3c6a2eb28f379090996b9209e0c490fe41ac62cfffc6d9734090b.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2cc3f8c9b7ee59cdaa31970108bc1268fbf5161df7ee1de62d058f3fb4b91178.jpg"
+        ],
+        "size": 1093664768,
         "version": null
     },
     "70070000043317": {

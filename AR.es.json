@@ -650920,6 +650920,54 @@
         "size": 233832448,
         "version": null
     },
+    "70010000138114": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/47cc5c510bb139a6d00caf44eee2669974a4a1d33dbcba33b2a334466bc25862.jpg",
+        "category": [
+            "Rompecabezas",
+            "Arcade",
+            "Educativo",
+            "Entrenamiento"
+        ],
+        "description": "¿Te encantan los puzles?\n\n¡Agarra tu mando y mira qué imágenes increíbles puedes armar en tu pantalla!\n\nMucha diversión colorida te espera en 5 mundos fantásticos:\n*Princesas de cuento – ¡Visita un castillo mágico lleno de maravillas!\n*Animales adorables – ¡Conoce amigos peludos y simpáticos de todo el mundo!\n*Vehículos geniales – ¡Coches rápidos y máquinas increíbles en acción!\n*Dinosaurios – ¡Viaja al pasado, a la tierra de los gigantes poderosos!\n*Mundo submarino y sirenas – ¡Sumérgete en el mar junto a peces coloridos y amigos míticos!\n\n¡Juega como más te guste!\nEmpieza con un puzle fácil de 6 piezas o desafíate con otros más grandes – ¡elige entre 7 niveles de dificultad (6, 12, 20, 30, 42, 56 y 72 piezas)!\n\nMúsica alegre y pegadiza suena de fondo para hacer que cada puzle sea aún más divertido – sin prisas, sin presión, ¡solo pura diversión!\n\n¡Encaja cada pieza, completa cada imagen y conviértete en un verdadero maestro de los puzles!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ea88845387fa8b8f674d362a27fc300b627907ef3e9532bb47d303fb33642c29.jpg",
+        "id": "01000AA02A56E000",
+        "intro": "¡Animales adorables, dinosaurios poderosos y pura diversión de puzles!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "pt",
+            "es",
+            "fr",
+            "de",
+            "it",
+            "ko",
+            "zh-Hant",
+            "pl"
+        ],
+        "name": "Kids Corner: Jigsaw Puzzle",
+        "nsuId": 70010000138114,
+        "numberOfPlayers": 1,
+        "publisher": "Baltoro Minis",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0a3efd6c45ae71f46b69c164647665ae19f1eb04129081181d8ace0f010089f8.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/72da84d5cec33fb4d78579e2a5ca39a86bcc63e98e8d78c51a404675f510ff20.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fba92abc1635e6fdead92c4f6351d8d922c44b1e9ed2714086e40f607def1a42.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/de084a34c9690c5b5204f4af540424b37c91ff662b44f9f6e8dca2d8e21b4374.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b69d807fdc45fcb4309ab5484e645b219bfc6342e695f32e9e03f8ddadc8994c.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f994ec3af15561663beded4614ecf7e41f3ce114328b1712e706edeca512a467.jpg"
+        ],
+        "size": 192937984,
+        "version": null
+    },
     "70010000138120": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/26b11873a919026e0b00b01730100eda43281dc9f8852f111aa3ea6512acb12e.jpg",
         "category": [
@@ -664722,6 +664770,47 @@
             "https://img-eshop.cdn.nintendo.net/i/702293b497863abe97de85a70e3995230e58112c75172f447362be86791ce818.jpg"
         ],
         "size": 100663296,
+        "version": null
+    },
+    "70010000143689": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7521a8414fb26616e83afb479dbd411507a5bf762e0f1d440f1c0cee9dfe8f67.jpg",
+        "category": [
+            "Carreras",
+            "Deportes",
+            "Simulación",
+            "Arcade"
+        ],
+        "description": "Este pack incluye los juegos: Hypercar & Speedway Racing.\n\nGrand Prix Rock 'N Racing te ofrece las carreras más rapidas y emocionates, Podrás evolucionar tu\ncoche, mejorando el motor, frenos, ruedas y mas, hasta conseguir la evolucion perfecta para\nganar el Campeonato!\n\nEn Hypercar Racing disfrutarás de las carreras más sucias, rápidas y espectaculares a más de 200 Mp/h evitando colisiones multiples contra 8 rivales. Dispones de varios modos como Campeonato, Arcade y multijugador a 4 jugadores.\n\nCaracterísticas:\n\n- Gran variedad de circuitos.\n- Multijugador con 4 jugadores.\n- Carreras de 12 oponentes.\n- Física realista para la conducció.\n- Mucha música Rock´N Roll.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6927d77bbb45e29972e0074891d2a0051770a52eeafb9e95bfe4e8d7f03d91e1.jpg",
+        "id": "010093502B3C6000",
+        "intro": "Disfruta de 2 juegos en 1 con este irresistible pack de juegos de velocidad!",
+        "isDemo": false,
+        "key": null,
+        "languages": [
+            "ja",
+            "en",
+            "es"
+        ],
+        "name": "Speedy Bundle Grand Prix & Hypercar",
+        "nsuId": 70010000143689,
+        "numberOfPlayers": 4,
+        "publisher": "SuperPowerUpGames",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270205,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/e84fdb9335746333a52170af457178f7e9db1aca246fe69200b040c037c4d60e.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/e46c6d342947a101f8c7c49896a6338081ac466130c44c4e2ed234060ec008bd.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a82da6b22f607b706fb15a57b88a58e1f586dfa294c6e628eebcec2314964329.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/72d1ec3fdb5e8ce8ff171fb9880d8657f4168b93d2a06ba3e55b90a29621f536.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/cc211aff89ee9d8ea3b2b21c71c3ab100e3871742228d456e6efc4ddc3099568.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/f3665dee095fb81ce43f5e2f9f571bfef0659ca406a05f0d039a15feea54dd49.jpg"
+        ],
+        "size": 860880896,
         "version": null
     },
     "70010000143691": {
@@ -994499,6 +994588,134 @@
         "size": 3145728,
         "version": null
     },
+    "70050000084507": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b67bdb8ed4236fcbc654844c57ca9ced6b61389aa3e3c331ee0c8cad1d801022.jpg",
+        "category": null,
+        "description": "¡Nuevos desafíos te esperan!\nAumenta la creatividad y la diversión con 5 nuevas escenas únicas por descubrir y completar.\n\nContenido:\n5 nuevos rompecabezas",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01000AA02A56F001",
+        "ids": [
+            "01000AA02A56F001"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Kids Corner: Jigsaw Puzzle Expansion Pack #1",
+        "nsuId": 70050000084507,
+        "numberOfPlayers": null,
+        "publisher": "Baltoro Minis",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/1a5ae0252fd9fcae1c354200fd572cadac31320a7205e5c28ba16253bdd629f2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b23aa11190d11f786b39bb93b31818995000ef4666657b32ecfdd17662774ed3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/b262ce87cee5f0619e4a961b80ac620dd7b61bb3da2f50c3311b7ca28b2a3458.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084508": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6b30c8b69f27a00d077ab2ff0572a47fd6c57e398be275793d9282babd2f14db.jpg",
+        "category": null,
+        "description": "¡Nuevos desafíos te esperan!\nAumenta la creatividad y la diversión con 5 nuevas escenas únicas por descubrir y completar.\n\nContenido:\n5 nuevos rompecabezas",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01000AA02A56F002",
+        "ids": [
+            "01000AA02A56F002"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Kids Corner: Jigsaw Puzzle Expansion Pack #2",
+        "nsuId": 70050000084508,
+        "numberOfPlayers": null,
+        "publisher": "Baltoro Minis",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/98b677de97ee8dfea3352a30b192878430846f44d8aaf0d5831307ba6da3e422.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/05322b962ba4003852a17eb87dd0666e846bc3ebd2fe2eec619667e82a3a59ee.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/903b08f9adad4fb868f60379c601552f26e9b907d29e5537ee8d84c807d639db.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084509": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2555a6cff90d587fea9d6370d0e3c5ffefc8ce028661db8e945df1ce28989780.jpg",
+        "category": null,
+        "description": "¡Nuevos desafíos te esperan!\nAumenta la creatividad y la diversión con 5 nuevas escenas únicas por descubrir y completar.\n\nContenido:\n5 nuevos rompecabezas",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01000AA02A56F003",
+        "ids": [
+            "01000AA02A56F003"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Kids Corner: Jigsaw Puzzle Expansion Pack #3",
+        "nsuId": 70050000084509,
+        "numberOfPlayers": null,
+        "publisher": "Baltoro Minis",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/efa48c6ba8f5f042bab85bba03f4ef77932eacf1c640b88efeb10af574194520.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/fbd306bccc2758b981b0fcda00222d4ce7e64046239d97979b47fddace1e2c6d.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2b0e11132f9bae86c4eec6f1892113bcaed351f6ea0f9ad2a38a773a82cc929a.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
+    "70050000084510": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/134241a0423f60e0ce2b50de7d1af2888021cbb4c7be8dacbcd14ad5cccf31a2.jpg",
+        "category": null,
+        "description": "¡Nuevos desafíos te esperan!\nAumenta la creatividad y la diversión con 5 nuevas escenas únicas por descubrir y completar.\n\nContenido:\n5 nuevos rompecabezas",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": "01000AA02A56F004",
+        "ids": [
+            "01000AA02A56F004"
+        ],
+        "intro": null,
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Kids Corner: Jigsaw Puzzle Expansion Pack #4",
+        "nsuId": 70050000084510,
+        "numberOfPlayers": null,
+        "publisher": "Baltoro Minis",
+        "rating": 6,
+        "ratingContent": null,
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/100591cc7eaa8d55b10e8b58ed8c507d1139173a28fdcd9f54493ada5460375a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d50a66ba988319ecbf9ded31899b7c1adcf1df642adb4af1b4f4a05f7ec09279.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1d97d5f71d84072f7605ef8034c5bc3aac7367d4b68954f8fc2aa841baae2742.jpg"
+        ],
+        "size": 3145728,
+        "version": null
+    },
     "70050000084521": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3f485c43d499af2ff838eacfb2c8a0a3d2b33fdef4e0d6b89827511a10191545.jpg",
         "category": null,
@@ -1166765,6 +1166982,41 @@
         "size": 2234515456,
         "version": null
     },
+    "70070000042863": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f983dfa9030605ff00fe372a78a44c6a4d52b3bc5907d256ca2261a8ea7c98bb.jpg",
+        "category": null,
+        "description": "Guts 'n Grunts\nGuts 'n Grunts es un juego retro de acción en 2D con muchas escenas de disparos, natación y rodadas. Una carnicería divertida a un ritmo constante, con una dificultad equilibrada y una variedad de mejoras que puedes adquirir.\n\nBuck Blastem\n¡Buck debe destruir una horda de plagas cibernéticas, entre las que se incluyen escorpiones mortíferos, moscas gigantes y arañas cibernéticas!\n\nD.U.M.B. Ducks\nDUMB Ducks es un juego de plataformas retro lleno de acción. Acaba con caracoles gigantes. Lucha contra bestias gigantescas. Compra armas mejores. Haz estallar paredes. Recoge montones de dinero.\n\nCave Ranger\nCave Ranger es un juego de plataformas retro inspirado en los 8 bits. Rescata ovejas, lucha contra forajidos y enfréntate a criaturas peligrosas.\n\nM.A.D. Cows\nM.A.D. Cows es un emocionante juego de plataformas de acción retro. Acaba con los extraterrestres. Compra mejores armas. Rescata vacas, perros, mapaches y más.\n\nMighty Aphid 2\nMighty Aphid regresa para enfrentarse una vez más a Lady Bug y su horda malvada.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "¡Seis increíbles juegos retro de plataformas y acción reunidos en un solo paquete! Incluye juegos de plataformas tanto al estilo de 8 bits como de 16 bits.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Retro Action 6-Pack Vol 1",
+        "nsuId": 70070000042863,
+        "numberOfPlayers": null,
+        "publisher": "Cascadia Games",
+        "rating": 13,
+        "ratingContent": [
+            "Sangre",
+            "Violencia"
+        ],
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0b72232ee9915312ee4c616a9a74da0f3de3ea033968d05bc9072137ebe5ade2.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c62bb3a27196616d454f11be1acbfda0ab71f9a12c439107df07c8f417be28a.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6c4b3ebcb2b5c37cde177097be45ab4032daca659a423c5f7534b2877925ff43.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8384b292384c50bd88a7e7383a13e861f4626e047e37121dad0c2c4cb2e6286f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/1cbbd75569105cf0bb1a2a2a0fc564beb0da68ac57e3eb0eb86e9845f404c491.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/270d6ae3494871f63322a5ea7bb19c120c3a00454f8d174d562cd8c6d03d4942.jpg"
+        ],
+        "size": 2958032896,
+        "version": null
+    },
     "70070000042894": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/923983c0cba8a2f8b900132c45ec346c2700fb6b9b621e0bc71c25652ad7bd79.jpg",
         "category": null,
@@ -1166862,6 +1167114,38 @@
             "https://img-eshop.cdn.nintendo.net/i/cb566785994fca61ebb6ec56e72920bf2f656b00eefc2af5abd1c65714b72311.jpg"
         ],
         "size": 1211105280,
+        "version": null
+    },
+    "70070000042925": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/76f7804102648996d880ebcd1ab2f2dba39e8eb277293f84d630362a2f088f8e.jpg",
+        "category": null,
+        "description": "Take your fast-food business to the next level and create a more enjoyable restaurant experience. Manage daily operations, keep customers satisfied, and bring a fresh new style to your business.\n\nThis bundle includes:\n1. Drive Thru Fast Food Simulator\nRun your own drive-thru restaurant, prepare delicious meals, manage supplies, and serve customers efficiently. Handle busy hours, maintain cleanliness, and build a successful fast-food business.\n\n2. Drive Thru Fast Food Simulator: City Wheels\nGive your vehicle a fresh appearance with a redesigned look that adds extra style to your drive-thru experience.\n\nBuild your restaurant, improve your daily operations, and enjoy a fresh visual touch along the way. Make every day behind the counter a step toward creating a thriving fast-food destination!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Build your restaurant business and make every drive count.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Drive Thru Fast Food Simulator: Food & Wheels",
+        "nsuId": 70070000042925,
+        "numberOfPlayers": null,
+        "publisher": "Play Games",
+        "rating": 6,
+        "ratingContent": [],
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/09f0664907a5468bbd380efdd06237d6930a4b9d914d1efb3685fb9949659a3f.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c8dcf2d087c4ad6c7e5882cd7b702fde923888c92cd010d607f7b5ec6e2cc8ab.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3dbc9bb3280a504d152840dd73b725d5eb9cd833514b0fa736a1ef3e8a6261b3.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/c50d10bd99eaca96b5539ac0624c43224706405144641c05a63ac2237abce063.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/7dacc1ada88abfccfc2500d435e5139f6af4311be1905f853f9abd989d9d5fa6.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d74245dbfc07cda0c086e04436ea18c347f84256bf667bc846a6d6d8eda5367e.jpg"
+        ],
+        "size": 1133510656,
         "version": null
     },
     "70070000042937": {
@@ -1167067,6 +1167351,41 @@
         "size": 295698432,
         "version": null
     },
+    "70070000042963": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/495c5948afec810148ff84b93c3f283391a56eabb66d79bc3a66f1a5c166860e.jpg",
+        "category": null,
+        "description": "Tras una catástrofe causada por un asteroide, tu nave se estrella en la naturaleza de Marte. Explora los misterios del planeta, planea tu escape y construye un refugio para protegerte.\n\nEste paquete incluye:\n• Mars Survivor\n• Mars Survivor: Red Rifle\n• Mars Survivor: Green Gun\n\nCaracterísticas:\n- recibe cajas premium con chatarra, armadura, armas y materiales\n- usa 1000 gemas adicionales\n- enfrenta los desafíos de Marte\n- explora los secretos del planeta y descubre materiales ocultos\n- construye un refugio y protégete del duro entorno marciano\n- defiéndete de invasiones alienígenas y descubre los secretos de las criaturas marcianas\n- recolecta oxígeno y materiales esenciales de naves antiguas\n- planea tu misión de escape y asegura tu regreso a la Tierra\n- abre cofres épicos para intercambiar o mejorar tu equipo\n\nEmbárcate en expediciones peligrosas para conseguir recursos e información. Lucha contra hordas de criaturas alienígenas y rescata a otros supervivientes. Usa sus habilidades y conocimientos para defender tu base de un enorme ataque enemigo.\n\nConviértete en el último superviviente de Marte, recorre la naturaleza y demuestra tus habilidades de supervivencia.",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Conquista Marte, rechaza las amenazas alienígenas y asegura tu camino hacia la supervivencia.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Mars Survivor: Frozen Edition",
+        "nsuId": 70070000042963,
+        "numberOfPlayers": null,
+        "publisher": "QubicGames",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia de fantasia",
+            "Compras dentro del juego"
+        ],
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/0e127c7698332725249872e9a1445370d7b3fefc1db0deb037b19a4e1751e9bb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/0608924b2fbbb471e023b4cc3d9d6c3d6220b3c6d0577aa9c3e2c810827791bb.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/a2c303e0c8559b231f707f17000d2b0420e6e805b0014a015fa0433d880df846.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/70b745d49121ef0e81715ea65c47d9e9bfbc03ba2bf6514572c59f7b55951744.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/2ae4bfc0bebcf0096accd85ba1d15dfdab695705179c1653c116da473eb4fe57.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/d5437fdacb44d623a417e976fb15a51b43120261b9e82b259e235b1d4d148a37.jpg"
+        ],
+        "size": 689963008,
+        "version": null
+    },
     "70070000042987": {
         "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6b922627f54686524e3950329b366f9e57cf73bd70afdb8906a90761b85dccdb.jpg",
         "category": null,
@@ -1167097,6 +1167416,40 @@
             "https://img-eshop.cdn.nintendo.net/i/bbd012c9e7fa848d1317d830adf37af73cfa407763edfd7d7c6835b3e694b6d2.jpg"
         ],
         "size": 632291328,
+        "version": null
+    },
+    "70070000042994": {
+        "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f478c6b4f1079a65b07659dc7fcb0c80ae33b17d1376b63b655c0bec51a52c27.jpg",
+        "category": null,
+        "description": "Build your own thriving ant colony in a world full of challenges, exploration, and discovery. Gather resources, overcome dangerous encounters, complete exciting missions, and bring your anthill back to life while enjoying a fresh musical atmosphere.\n\nThis bundle includes:\n1. Ants Empire Colony – Explore a rich natural environment, collect valuable resources, rebuild your anthill, and complete 11 missions. Face enemies, overcome challenges, and restore your colony step by step.\n\n2. Ants Empire Colony: New Tune – Replace the standard main menu melody with a brand-new exclusive music track, adding a fresh atmosphere to your adventure.\n\nRebuild your colony, discover everything the natural world has to offer, and enjoy a new musical experience along the way. Every step brings you closer to creating a thriving ant empire!",
+        "developer": null,
+        "frontBoxArt": null,
+        "iconUrl": null,
+        "id": null,
+        "intro": "Rebuild your colony and discover a world full of adventure.",
+        "isDemo": false,
+        "key": null,
+        "languages": null,
+        "name": "Ants Empire Colony – Hidden Kingdom",
+        "nsuId": 70070000042994,
+        "numberOfPlayers": null,
+        "publisher": "Night Shift Games",
+        "rating": 10,
+        "ratingContent": [
+            "Violencia de fantasia"
+        ],
+        "region": null,
+        "releaseDate": 20270101,
+        "rightsId": null,
+        "screenshots": [
+            "https://img-eshop.cdn.nintendo.net/i/152667642e5c89335d1733ced061966ed9cfcf5dfee2dfd46f7376e80f417cac.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/6a4ca162be2c6a842fe1eaf42972810185784cb060e4bc7a62003d5babc15f63.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/150ad7a474eed0b6914a41fd9d8e2812a164a2b9bfa475b11566bf4c5007a774.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/3a999e91f9269fae80da5daf490b61ace55f1420a7422daeef6ac2904526f358.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/8128ea12c861e1bc17e17ab00605861723069c6bb92252226c79515203293fe7.jpg",
+            "https://img-eshop.cdn.nintendo.net/i/9b91bdc69f2b40d6d6ebf1e26a7d202641abe37aa72183d4d45dd2989a5ffc65.jpg"
+        ],
+        "size": 2178940928,
         "version": null
     },
     "70070000043032": {
